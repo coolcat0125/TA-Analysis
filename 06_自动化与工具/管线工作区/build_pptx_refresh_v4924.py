@@ -338,6 +338,20 @@ def main():
         R[(sn, 'CR3')] = lambda fld=fld: [cr([r[fld] for r in allrows[y] if r[fld]], 3) for y in YEARS]
         R[(sn, 'CR5')] = lambda fld=fld: [cr([r[fld] for r in allrows[y] if r[fld]], 5) for y in YEARS]
         R[(sn, 'CR10')] = lambda fld=fld: [cr([r[fld] for r in allrows[y] if r[fld]], 10) for y in YEARS]
+    # v4.9.47 穷尽排查补注册：销量页插入后 38~42 页位漂移，原 28~32 的注册键落空，
+    # S38~S42 五张年度趋势图一直「保留原数据」。按当前页位补注册；S44 加权/等权画像图
+    # 接 sales_linkage JSON（技术画像唯一权威源）。
+    R[(38, 'BEV平均峰值功率')] = lambda: [round(D['bev_pw'].get(y, 0), 2) for y in YEARS]
+    R[(39, 'PHEV平均峰值功率')] = lambda: [round(D['phev_pw'].get(y, 0), 2) for y in YEARS]
+    R[(40, 'BEV')] = lambda: [round(D['bev_cw'].get(y, 0), 1) for y in YEARS]
+    R[(40, 'PHEV')] = lambda: [round(D['phev_cw'].get(y, 0), 1) for y in YEARS]
+    R[(41, 'BEV')] = lambda: [round(D['pq_bev'].get(y, 0), 1) for y in YEARS]
+    R[(41, 'PHEV')] = lambda: [round(D['pq_phev'].get(y, 0), 1) for y in YEARS]
+    R[(42, 'BEV')] = lambda: [round(D['ed_bev'].get(y, 0), 1) for y in YEARS]
+    R[(42, 'PHEV')] = lambda: [round(D['ed_phev'].get(y, 0), 1) for y in YEARS]
+    _aj = json.load(open('audit-output/sales_linkage_analytics_20261019.json', encoding='utf-8'))['tech_sales']
+    R[(44, '销量加权均值')] = lambda: [_aj['weighted'][k] for k in ('续航', '容量', '电耗', '整备', '功率', '能量密度')]
+    R[(44, '公告等权均值')] = lambda: [_aj['unweighted'][k] for k in ('续航', '容量', '电耗', '整备', '功率', '能量密度')]
     top_bat = Counter(r['电芯'] for r in recs if r['电芯']).most_common(10)
     top_mot = Counter(r['电机企'] for r in recs if r['电机企']).most_common(10)
     R[(43, '配套车型数')] = lambda: [t[1] for t in top_bat]
@@ -400,13 +414,15 @@ def main():
                 cnt('BEV', y) + cnt('PHEV', y), cnt('BEV', y - 1) + cnt('PHEV', y - 1))
             for y in YEARS[1:]]  # 总量口径（修复：原为 BEV 单口径）
 
+    CHARTS_ONLY = '--charts-only' in sys.argv
     # ---------- 执行替换 ----------
     cnt = lambda g, y: sum(1 for r in recs if r['组'] == g and r['年'] == y)
     for (sno, nm), fn in R.items():
         REG[(sno, nm)] = fn
     # 类目替换表（需要更新类目的图）
-    NEWCATS = {7: D['seg_bev_cats'], 8: D['seg_phev_cats'],
-               43: [t[0] for t in top_bat], 44: [t[0] for t in top_mot],
+    METRIC_CATS = ['续航(km)', '容量(kWh)', '电耗(kWh/100km)', '整备(kg)', '功率(kW)', '能量密度(Wh/kg)']
+    NEWCATS = {7: D['seg_bev_cats'], 8: D['seg_phev_cats'], 44: METRIC_CATS,
+               43: [t[0] for t in top_bat],  # v4.9.47：旧 44 键（电机 Top10）删除——44 现为加权/等权画像图，重复键会覆盖 METRIC_CATS
                51: SEG[51][0], 52: SEG[52][0], 53: SEG[53][0],
                55: [k for k, _ in S55], 37: DL, 38: DL,
                59: YS[1:], 60: YS[1:]}  # 同比图类目=2022-2026（与 yoy 五值对齐）
@@ -637,36 +653,39 @@ def main():
     ]
     hits = [0] * len(RULES)
     replaced_texts = 0
-    for s in prs.slides:
-        for sh in s.shapes:
-            frames = []
-            if sh.has_text_frame:
-                frames.append(sh.text_frame)
-            if getattr(sh, 'has_table', False):          # P2 的列数文案就在表格里
-                for row in sh.table.rows:
-                    for cell in row.cells:
-                        frames.append(cell.text_frame)
-            for tf in frames:
-                for para in tf.paragraphs:
-                    runs = para.runs
-                    if not runs:
-                        continue
-                    t0 = ''.join(r.text for r in runs)
-                    t1 = t0
-                    for ri, (rx, rep) in enumerate(RULES):
-                        # 命中数按**替换前**原文统计：规则间会互相消耗文本（如 #2 吞掉
-                        # 「5392款」使 #6 无剩余可匹配），按替换后统计会产出假 0 命中；
-                        # 按原文统计才能真实反映"该模式在本稿中是否存在"。
-                        hits[ri] += len(rx.findall(t0))
-                        t1 = rx.sub(rep, t1)
-                    if t1 != t0:
-                        runs[0].text = t1
-                        for r in runs[1:]:
-                            r.text = ''
-                        replaced_texts += 1
+    if not CHARTS_ONLY:
+        for s in prs.slides:
+            for sh in s.shapes:
+                frames = []
+                if sh.has_text_frame:
+                    frames.append(sh.text_frame)
+                if getattr(sh, 'has_table', False):          # P2 的列数文案就在表格里
+                    for row in sh.table.rows:
+                        for cell in row.cells:
+                            frames.append(cell.text_frame)
+                for tf in frames:
+                    for para in tf.paragraphs:
+                        runs = para.runs
+                        if not runs:
+                            continue
+                        t0 = ''.join(r.text for r in runs)
+                        t1 = t0
+                        for ri, (rx, rep) in enumerate(RULES):
+                            # 命中数按**替换前**原文统计：规则间会互相消耗文本（如 #2 吞掉
+                            # 「5392款」使 #6 无剩余可匹配），按替换后统计会产出假 0 命中；
+                            # 按原文统计才能真实反映"该模式在本稿中是否存在"。
+                            hits[ri] += len(rx.findall(t0))
+                            t1 = rx.sub(rep, t1)
+                        if t1 != t0:
+                            runs[0].text = t1
+                            for r in runs[1:]:
+                                r.text = ''
+                            replaced_texts += 1
     replaced['texts'] = replaced_texts
     dead = [(i, RULES[i][0].pattern, hits[i]) for i in range(len(RULES)) if hits[i] == 0]
-    if dead:
+    if dead and CHARTS_ONLY:
+        print(f'  [charts-only] 文本规则段整体跳过（{len(dead)} 条规则未参与，属预期）')
+    elif dead:
         raise AssertionError(
             '口径文案规则 0 命中（替换源与现稿字面量不一致 = 静默漂移）：'
             + '; '.join(f'#{i} {p!r}' for i, p, _ in dead))
