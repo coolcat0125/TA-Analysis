@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "seriesid": 7355,
+ "ah_key": "智界S7",
+ "ah_name": "智界S7",
+ "n_on": 6,
+ "n_off": 16,
+ "url": "https://car.autohome.com.cn/config/series/7355.html",
+ "dims": [
+  {
+   "spec": "2026款 Max (192线激光雷达）",
+   "len": 4971.0,
+   "wb": 2950.0,
+   "width": 1963.0,
+   "height": 1474.0
+  },
+  {
+   "spec": "2026款 改装版",
+   "len": null,
+   "wb": null,
+   "width": null,
+   "height": null
+  },
+  {
+   "spec": "2025款 705km Pro",
+   "len": 4971.0,
+   "wb": 2950.0,
+   "width": 1963.0,
+   "height": 1474.0
+  },
+  {
+   "spec": "2026款 Max (896线激光雷达）",
+   "len": 4971.0,
+   "wb": 2950.0,
+   "width": 1963.0,
+   "height": 1474.0
+  },
+  {
+   "spec": "2026款 Max+ (192线激光雷达）",
+   "len": 4971.0,
+   "wb": 2950.0,
+   "width": 1963.0,
+   "height": 1474.0
+  }
+ ],
+ "group": "chery",
+ "series": "智界S7",
+ "tier": "T2"
+}

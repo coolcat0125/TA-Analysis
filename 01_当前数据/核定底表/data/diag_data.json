@@ -1,13 +1,13 @@
 {
- "run": "2026-10-25",
+ "run": "2026-11-28",
  "group_stats": {
   "byd": {
    "cn": "比亚迪",
-   "rows": 596,
-   "rows_with_len": 550,
+   "rows": 619,
+   "rows_with_len": 566,
    "bad_series": 19,
    "bad_rows": 275,
-   "rate": 0.5
+   "rate": 0.486
   },
   "nio": {
    "cn": "蔚来",
@@ -19,7 +19,7 @@
   },
   "xiaomi": {
    "cn": "小米",
-   "rows": 27,
+   "rows": 28,
    "rows_with_len": 27,
    "bad_series": 0,
    "bad_rows": 0,
@@ -51,15 +51,15 @@
   },
   "gwm": {
    "cn": "长城",
-   "rows": 294,
+   "rows": 296,
    "rows_with_len": 281,
-   "bad_series": 9,
-   "bad_rows": 120,
-   "rate": 0.427
+   "bad_series": 8,
+   "bad_rows": 105,
+   "rate": 0.374
   },
   "changan": {
    "cn": "长安系",
-   "rows": 340,
+   "rows": 343,
    "rows_with_len": 303,
    "bad_series": 10,
    "bad_rows": 107,
@@ -67,7 +67,7 @@
   },
   "gac": {
    "cn": "广汽系",
-   "rows": 351,
+   "rows": 357,
    "rows_with_len": 284,
    "bad_series": 3,
    "bad_rows": 21,
@@ -75,23 +75,23 @@
   },
   "chery": {
    "cn": "奇瑞系",
-   "rows": 413,
-   "rows_with_len": 367,
+   "rows": 428,
+   "rows_with_len": 369,
    "bad_series": 14,
-   "bad_rows": 127,
-   "rate": 0.346
+   "bad_rows": 129,
+   "rate": 0.35
   },
   "geely": {
    "cn": "吉利系",
-   "rows": 545,
-   "rows_with_len": 504,
+   "rows": 549,
+   "rows_with_len": 505,
    "bad_series": 5,
    "bad_rows": 50,
    "rate": 0.099
   },
   "saic": {
    "cn": "上汽系",
-   "rows": 422,
+   "rows": 428,
    "rows_with_len": 371,
    "bad_series": 10,
    "bad_rows": 140,
@@ -625,26 +625,6 @@
   },
   {
    "group": "gwm",
-   "series": "猛龙",
-   "rows": 15,
-   "spread": 340,
-   "lens": [
-    {
-     "len": 4480,
-     "n": 8
-    },
-    {
-     "len": 4630,
-     "n": 6
-    },
-    {
-     "len": 4820,
-     "n": 1
-    }
-   ]
-  },
-  {
-   "group": "gwm",
    "series": "摩卡",
    "rows": 14,
    "spread": 401,
@@ -1101,6 +1081,26 @@
   },
   {
    "group": "chery",
+   "series": "山海L6C-DM",
+   "rows": 7,
+   "spread": 1660,
+   "lens": [
+    {
+     "len": 2970,
+     "n": 1
+    },
+    {
+     "len": 4510,
+     "n": 4
+    },
+    {
+     "len": 4630,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "group": "chery",
    "series": "智界RX",
    "rows": 7,
    "spread": 560,
@@ -1115,22 +1115,6 @@
     },
     {
      "len": 5070,
-     "n": 4
-    }
-   ]
-  },
-  {
-   "group": "chery",
-   "series": "山海L6C-DM",
-   "rows": 5,
-   "spread": 1540,
-   "lens": [
-    {
-     "len": 2970,
-     "n": 1
-    },
-    {
-     "len": 4510,
      "n": 4
     }
    ]
@@ -1537,14 +1521,14 @@
   }
  ],
  "crosscheck": {
-  "pairs": 5387,
-  "len_compared": 4623,
+  "pairs": 5589,
+  "len_compared": 4816,
   "len_mismatch": 0,
   "wb_mismatch": 0,
   "cap_mismatch": 0,
   "mismatch_samples": [],
   "scan411_models": 47,
-  "scan411_in_db": 21
+  "scan411_in_db": 46
  },
  "w7": [
   {
@@ -1567,6 +1551,17 @@
    "wt": 797.0,
    "ratio": 0.172,
    "kg_per_m": 171.8,
+   "in_15_bound": false
+  },
+  {
+   "group": null,
+   "series": null,
+   "batch": 368,
+   "model": "BAW7000UL48BEV",
+   "len": 5850.0,
+   "wt": 775.0,
+   "ratio": 0.132,
+   "kg_per_m": 132.5,
    "in_15_bound": false
   },
   {
@@ -1700,6 +1695,28 @@
    "ratio": 0.656,
    "kg_per_m": 655.6,
    "in_15_bound": true
+  },
+  {
+   "group": "gwm",
+   "series": "长城700",
+   "batch": 411,
+   "model": "CC2040BV23CPHEV",
+   "len": 5070.0,
+   "wt": 3395.0,
+   "ratio": 0.67,
+   "kg_per_m": 669.6,
+   "in_15_bound": true
+  },
+  {
+   "group": "changan",
+   "series": "长安",
+   "batch": 369,
+   "model": "SC7002BAABEV",
+   "len": 4640.0,
+   "wt": 823.0,
+   "ratio": 0.177,
+   "kg_per_m": 177.4,
+   "in_15_bound": false
   },
   {
    "group": "gwm",
@@ -2196,32 +2213,6 @@
     ],
     [
      4982,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T1",
-   "group": "gwm",
-   "series": "猛龙",
-   "board": "哈弗",
-   "rows": 15,
-   "spread": 340,
-   "batches": [
-    373,
-    404
-   ],
-   "lens": [
-    [
-     4480,
-     8
-    ],
-    [
-     4630,
-     6
-    ],
-    [
-     4820,
      1
     ]
    ]
@@ -2999,6 +2990,32 @@
   {
    "tier": "T1",
    "group": "chery",
+   "series": "山海L6C-DM",
+   "board": "捷途",
+   "rows": 7,
+   "spread": 1660,
+   "batches": [
+    381,
+    396
+   ],
+   "lens": [
+    [
+     4510,
+     4
+    ],
+    [
+     4630,
+     2
+    ],
+    [
+     2970,
+     1
+    ]
+   ]
+  },
+  {
+   "tier": "T1",
+   "group": "chery",
    "series": "智界RX",
    "board": "智界",
    "rows": 7,
@@ -3162,28 +3179,6 @@
     ],
     [
      4590,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T1",
-   "group": "chery",
-   "series": "山海L6C-DM",
-   "board": "捷途",
-   "rows": 5,
-   "spread": 1540,
-   "batches": [
-    381,
-    389
-   ],
-   "lens": [
-    [
-     4510,
-     4
-    ],
-    [
-     2970,
      1
     ]
    ]
@@ -3884,6 +3879,28 @@
   },
   {
    "tier": "T2",
+   "group": "byd",
+   "series": "钛7",
+   "board": "比亚迪",
+   "rows": 18,
+   "spread": 69,
+   "batches": [
+    396,
+    409
+   ],
+   "lens": [
+    [
+     4930,
+     16
+    ],
+    [
+     4999,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
    "group": "changan",
    "series": "启源A07",
    "board": "启源",
@@ -4096,24 +4113,6 @@
   },
   {
    "tier": "T2",
-   "group": "byd",
-   "series": "钛7",
-   "board": "方程豹",
-   "rows": 14,
-   "spread": 0,
-   "batches": [
-    396,
-    409
-   ],
-   "lens": [
-    [
-     4930,
-     14
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
    "group": "chery",
    "series": "山海T1",
    "board": "捷途",
@@ -4193,6 +4192,28 @@
     [
      4650,
      1
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
+   "group": "gwm",
+   "series": "猛龙",
+   "board": "哈弗",
+   "rows": 14,
+   "spread": 150,
+   "batches": [
+    373,
+    404
+   ],
+   "lens": [
+    [
+     4480,
+     8
+    ],
+    [
+     4630,
+     6
     ]
    ]
   },
@@ -4560,6 +4581,24 @@
   },
   {
    "tier": "T2",
+   "group": "gwm",
+   "series": "猛龙V7PLUS",
+   "board": "哈弗",
+   "rows": 11,
+   "spread": 0,
+   "batches": [
+    398,
+    404
+   ],
+   "lens": [
+    [
+     4820,
+     11
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
    "group": "saic",
    "series": "星光",
    "board": "五菱",
@@ -4658,6 +4697,32 @@
   },
   {
    "tier": "T2",
+   "group": "geely",
+   "series": "星耀8",
+   "board": "吉利",
+   "rows": 10,
+   "spread": 220,
+   "batches": [
+    393,
+    404
+   ],
+   "lens": [
+    [
+     5040,
+     7
+    ],
+    [
+     4820,
+     2
+    ],
+    [
+     5018,
+     1
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
    "group": "gwm",
    "series": "拿铁",
    "board": "魏牌",
@@ -4670,24 +4735,6 @@
    "lens": [
     [
      4480,
-     10
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
-   "group": "gwm",
-   "series": "猛龙V7PLUS",
-   "board": "哈弗",
-   "rows": 10,
-   "spread": 0,
-   "batches": [
-    398,
-    404
-   ],
-   "lens": [
-    [
-     4820,
      10
     ]
    ]
@@ -4871,32 +4918,6 @@
   },
   {
    "tier": "T2",
-   "group": "geely",
-   "series": "星耀8",
-   "board": "吉利",
-   "rows": 9,
-   "spread": 220,
-   "batches": [
-    393,
-    402
-   ],
-   "lens": [
-    [
-     5040,
-     6
-    ],
-    [
-     4820,
-     2
-    ],
-    [
-     5018,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
    "group": "gwm",
    "series": "大狗",
    "board": "哈弗",
@@ -5024,6 +5045,24 @@
     [
      4390,
      2
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
+   "group": "xiaomi",
+   "series": "小米YU7",
+   "board": "小米",
+   "rows": 9,
+   "spread": 0,
+   "batches": [
+    391,
+    406
+   ],
+   "lens": [
+    [
+     5070,
+     9
     ]
    ]
   },
@@ -5359,24 +5398,6 @@
    "lens": [
     [
      4650,
-     8
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
-   "group": "xiaomi",
-   "series": "小米YU7",
-   "board": "小米",
-   "rows": 8,
-   "spread": 0,
-   "batches": [
-    391,
-    406
-   ],
-   "lens": [
-    [
-     5070,
      8
     ]
    ]
@@ -6287,6 +6308,28 @@
     ],
     [
      4730,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
+   "group": "byd",
+   "series": "比亚迪E7",
+   "board": "比亚迪",
+   "rows": 5,
+   "spread": 240,
+   "batches": [
+    391,
+    403
+   ],
+   "lens": [
+    [
+     4780,
+     3
+    ],
+    [
+     5020,
      2
     ]
    ]
@@ -7357,6 +7400,28 @@
   {
    "tier": "T2",
    "group": "gac",
+   "series": "传祺S7",
+   "board": "传祺",
+   "rows": 4,
+   "spread": 30,
+   "batches": [
+    390,
+    400
+   ],
+   "lens": [
+    [
+     4900,
+     3
+    ],
+    [
+     4870,
+     1
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
+   "group": "gac",
    "series": "昊铂S600",
    "board": "昊铂",
    "rows": 4,
@@ -7883,6 +7948,24 @@
   {
    "tier": "T2",
    "group": "byd",
+   "series": "方程S",
+   "board": "方程豹",
+   "rows": 3,
+   "spread": 0,
+   "batches": [
+    408,
+    408
+   ],
+   "lens": [
+    [
+     5090,
+     3
+    ]
+   ]
+  },
+  {
+   "tier": "T2",
+   "group": "byd",
    "series": "钛9",
    "board": "方程豹",
    "rows": 3,
@@ -8172,24 +8255,6 @@
   {
    "tier": "T2",
    "group": "gac",
-   "series": "向往S7",
-   "board": "传祺",
-   "rows": 3,
-   "spread": 0,
-   "batches": [
-    400,
-    407
-   ],
-   "lens": [
-    [
-     4870,
-     3
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
-   "group": "gac",
    "series": "埃安YPLUS",
    "board": "埃安",
    "rows": 3,
@@ -8237,24 +8302,6 @@
    "lens": [
     [
      5190,
-     3
-    ]
-   ]
-  },
-  {
-   "tier": "T2",
-   "group": "gac",
-   "series": "传祺S7",
-   "board": "传祺",
-   "rows": 3,
-   "spread": 0,
-   "batches": [
-    390,
-    390
-   ],
-   "lens": [
-    [
-     4900,
      3
     ]
    ]
@@ -9037,6 +9084,42 @@
   {
    "tier": "T3",
    "group": "byd",
+   "series": "领汇E5",
+   "board": "领汇",
+   "rows": 2,
+   "spread": 0,
+   "batches": [
+    403,
+    408
+   ],
+   "lens": [
+    [
+     4670,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T3",
+   "group": "byd",
+   "series": "领汇E9",
+   "board": "领汇",
+   "rows": 2,
+   "spread": 0,
+   "batches": [
+    403,
+    403
+   ],
+   "lens": [
+    [
+     4960,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T3",
+   "group": "byd",
    "series": "领汇M9",
    "board": "领汇",
    "rows": 2,
@@ -9048,6 +9131,24 @@
    "lens": [
     [
      5120,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T3",
+   "group": "byd",
+   "series": "方程SGT",
+   "board": "方程豹",
+   "rows": 2,
+   "spread": 0,
+   "batches": [
+    408,
+    408
+   ],
+   "lens": [
+    [
+     5090,
      2
     ]
    ]
@@ -9102,6 +9203,24 @@
    "lens": [
     [
      5160,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T3",
+   "group": "gac",
+   "series": "向往S7",
+   "board": "传祺",
+   "rows": 2,
+   "spread": 0,
+   "batches": [
+    406,
+    407
+   ],
+   "lens": [
+    [
+     4870,
      2
     ]
    ]
@@ -9214,6 +9333,24 @@
    "lens": [
     [
      5280,
+     2
+    ]
+   ]
+  },
+  {
+   "tier": "T3",
+   "group": "gwm",
+   "series": "高山7",
+   "board": "魏牌",
+   "rows": 2,
+   "spread": 0,
+   "batches": [
+    403,
+    403
+   ],
+   "lens": [
+    [
+     5180,
      2
     ]
    ]
@@ -9455,24 +9592,6 @@
   {
    "tier": "T3",
    "group": "geely",
-   "series": "星耀8EMI",
-   "board": "吉利",
-   "rows": 1,
-   "spread": 0,
-   "batches": [
-    404,
-    404
-   ],
-   "lens": [
-    [
-     5040,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T3",
-   "group": "geely",
    "series": "沃尔沃XC60",
    "board": "沃尔沃",
    "rows": 1,
@@ -9526,36 +9645,18 @@
   },
   {
    "tier": "T3",
-   "group": "gwm",
-   "series": "高山7",
-   "board": "魏牌",
+   "group": "geely",
+   "series": "甲醇插电式混合动力运动型乘用车",
+   "board": "吉利",
    "rows": 1,
    "spread": 0,
    "batches": [
-    403,
-    403
+    414,
+    414
    ],
    "lens": [
     [
-     5180,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T3",
-   "group": "gwm",
-   "series": "魏派高山7",
-   "board": "魏牌",
-   "rows": 1,
-   "spread": 0,
-   "batches": [
-    403,
-    403
-   ],
-   "lens": [
-    [
-     5180,
+     4730,
      1
     ]
    ]
@@ -9671,24 +9772,6 @@
   {
    "tier": "T3",
    "group": "xiaomi",
-   "series": "小米YU7GT",
-   "board": "小米",
-   "rows": 1,
-   "spread": 0,
-   "batches": [
-    404,
-    404
-   ],
-   "lens": [
-    [
-     5070,
-     1
-    ]
-   ]
-  },
-  {
-   "tier": "T3",
-   "group": "xiaomi",
    "series": "澎程N90",
    "board": "小米",
    "rows": 1,
@@ -9759,24 +9842,6 @@
     [
      4910,
      1
-    ]
-   ]
-  },
-  {
-   "tier": "T4",
-   "group": "byd",
-   "series": "比亚迪E7",
-   "board": "比亚迪",
-   "rows": 2,
-   "spread": 0,
-   "batches": [
-    391,
-    391
-   ],
-   "lens": [
-    [
-     5020,
-     2
     ]
    ]
   },

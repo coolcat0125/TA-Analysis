@@ -575,38 +575,6 @@
  },
  {
   "tier": "T1",
-  "group": "gwm",
-  "series": "猛龙",
-  "board": "哈弗",
-  "rows": 15,
-  "spread": 340,
-  "batches": [
-   373,
-   404
-  ],
-  "lens": [
-   [
-    4480,
-    8
-   ],
-   [
-    4630,
-    6
-   ],
-   [
-    4820,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T1",
   "group": "changan",
   "series": "深蓝S07",
   "board": "深蓝",
@@ -1571,6 +1539,38 @@
  {
   "tier": "T1",
   "group": "chery",
+  "series": "山海L6C-DM",
+  "board": "捷途",
+  "rows": 7,
+  "spread": 1660,
+  "batches": [
+   381,
+   396
+  ],
+  "lens": [
+   [
+    4510,
+    4
+   ],
+   [
+    4630,
+    2
+   ],
+   [
+    2970,
+    1
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T1",
+  "group": "chery",
   "series": "智界RX",
   "board": "智界",
   "rows": 7,
@@ -1770,34 +1770,6 @@
    ],
    [
     4590,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T1",
-  "group": "chery",
-  "series": "山海L6C-DM",
-  "board": "捷途",
-  "rows": 5,
-  "spread": 1540,
-  "batches": [
-   381,
-   389
-  ],
-  "lens": [
-   [
-    4510,
-    4
-   ],
-   [
-    2970,
     1
    ]
   ],
@@ -2694,6 +2666,34 @@
  },
  {
   "tier": "T2",
+  "group": "byd",
+  "series": "钛7",
+  "board": "比亚迪",
+  "rows": 18,
+  "spread": 69,
+  "batches": [
+   396,
+   409
+  ],
+  "lens": [
+   [
+    4930,
+    16
+   ],
+   [
+    4999,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
   "group": "changan",
   "series": "启源A07",
   "board": "启源",
@@ -2966,30 +2966,6 @@
  },
  {
   "tier": "T2",
-  "group": "byd",
-  "series": "钛7",
-  "board": "方程豹",
-  "rows": 14,
-  "spread": 0,
-  "batches": [
-   396,
-   409
-  ],
-  "lens": [
-   [
-    4930,
-    14
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T2",
   "group": "chery",
   "series": "山海T1",
   "board": "捷途",
@@ -3097,6 +3073,34 @@
   "official_lens": [
    4730
   ]
+ },
+ {
+  "tier": "T2",
+  "group": "gwm",
+  "series": "猛龙",
+  "board": "哈弗",
+  "rows": 14,
+  "spread": 150,
+  "batches": [
+   373,
+   404
+  ],
+  "lens": [
+   [
+    4480,
+    8
+   ],
+   [
+    4630,
+    6
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
  },
  {
   "tier": "T2",
@@ -3564,6 +3568,30 @@
  },
  {
   "tier": "T2",
+  "group": "gwm",
+  "series": "猛龙V7PLUS",
+  "board": "哈弗",
+  "rows": 11,
+  "spread": 0,
+  "batches": [
+   398,
+   404
+  ],
+  "lens": [
+   [
+    4820,
+    11
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
   "group": "saic",
   "series": "星光",
   "board": "五菱",
@@ -3692,19 +3720,27 @@
  },
  {
   "tier": "T2",
-  "group": "gwm",
-  "series": "拿铁",
-  "board": "魏牌",
+  "group": "geely",
+  "series": "星耀8",
+  "board": "吉利",
   "rows": 10,
-  "spread": 0,
+  "spread": 220,
   "batches": [
-   351,
-   376
+   393,
+   404
   ],
   "lens": [
    [
-    4480,
-    10
+    5040,
+    7
+   ],
+   [
+    4820,
+    2
+   ],
+   [
+    5018,
+    1
    ]
   ],
   "coverage": "need_web",
@@ -3717,17 +3753,17 @@
  {
   "tier": "T2",
   "group": "gwm",
-  "series": "猛龙V7PLUS",
-  "board": "哈弗",
+  "series": "拿铁",
+  "board": "魏牌",
   "rows": 10,
   "spread": 0,
   "batches": [
-   398,
-   404
+   351,
+   376
   ],
   "lens": [
    [
-    4820,
+    4480,
     10
    ]
   ],
@@ -3973,38 +4009,6 @@
  },
  {
   "tier": "T2",
-  "group": "geely",
-  "series": "星耀8",
-  "board": "吉利",
-  "rows": 9,
-  "spread": 220,
-  "batches": [
-   393,
-   402
-  ],
-  "lens": [
-   [
-    5040,
-    6
-   ],
-   [
-    4820,
-    2
-   ],
-   [
-    5018,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T2",
   "group": "gwm",
   "series": "大狗",
   "board": "哈弗",
@@ -4164,6 +4168,30 @@
    [
     4390,
     2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
+  "group": "xiaomi",
+  "series": "小米YU7",
+  "board": "小米",
+  "rows": 9,
+  "spread": 0,
+  "batches": [
+   391,
+   406
+  ],
+  "lens": [
+   [
+    5070,
+    9
    ]
   ],
   "coverage": "need_web",
@@ -4603,30 +4631,6 @@
   "lens": [
    [
     4650,
-    8
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T2",
-  "group": "xiaomi",
-  "series": "小米YU7",
-  "board": "小米",
-  "rows": 8,
-  "spread": 0,
-  "batches": [
-   391,
-   406
-  ],
-  "lens": [
-   [
-    5070,
     8
    ]
   ],
@@ -5821,6 +5825,34 @@
    ],
    [
     4730,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
+  "group": "byd",
+  "series": "比亚迪E7",
+  "board": "比亚迪",
+  "rows": 5,
+  "spread": 240,
+  "batches": [
+   391,
+   403
+  ],
+  "lens": [
+   [
+    4780,
+    3
+   ],
+   [
+    5020,
     2
    ]
   ],
@@ -7237,6 +7269,34 @@
  {
   "tier": "T2",
   "group": "gac",
+  "series": "传祺S7",
+  "board": "传祺",
+  "rows": 4,
+  "spread": 30,
+  "batches": [
+   390,
+   400
+  ],
+  "lens": [
+   [
+    4900,
+    3
+   ],
+   [
+    4870,
+    1
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
+  "group": "gac",
   "series": "昊铂S600",
   "board": "昊铂",
   "rows": 4,
@@ -7931,6 +7991,30 @@
  {
   "tier": "T2",
   "group": "byd",
+  "series": "方程S",
+  "board": "方程豹",
+  "rows": 3,
+  "spread": 0,
+  "batches": [
+   408,
+   408
+  ],
+  "lens": [
+   [
+    5090,
+    3
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T2",
+  "group": "byd",
   "series": "钛9",
   "board": "方程豹",
   "rows": 3,
@@ -8320,30 +8404,6 @@
  {
   "tier": "T2",
   "group": "gac",
-  "series": "向往S7",
-  "board": "传祺",
-  "rows": 3,
-  "spread": 0,
-  "batches": [
-   400,
-   407
-  ],
-  "lens": [
-   [
-    4870,
-    3
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T2",
-  "group": "gac",
   "series": "埃安YPLUS",
   "board": "埃安",
   "rows": 3,
@@ -8403,30 +8463,6 @@
   "lens": [
    [
     5190,
-    3
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T2",
-  "group": "gac",
-  "series": "传祺S7",
-  "board": "传祺",
-  "rows": 3,
-  "spread": 0,
-  "batches": [
-   390,
-   390
-  ],
-  "lens": [
-   [
-    4900,
     3
    ]
   ],
@@ -9469,6 +9505,54 @@
  {
   "tier": "T3",
   "group": "byd",
+  "series": "领汇E5",
+  "board": "领汇",
+  "rows": 2,
+  "spread": 0,
+  "batches": [
+   403,
+   408
+  ],
+  "lens": [
+   [
+    4670,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T3",
+  "group": "byd",
+  "series": "领汇E9",
+  "board": "领汇",
+  "rows": 2,
+  "spread": 0,
+  "batches": [
+   403,
+   403
+  ],
+  "lens": [
+   [
+    4960,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T3",
+  "group": "byd",
   "series": "领汇M9",
   "board": "领汇",
   "rows": 2,
@@ -9480,6 +9564,30 @@
   "lens": [
    [
     5120,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T3",
+  "group": "byd",
+  "series": "方程SGT",
+  "board": "方程豹",
+  "rows": 2,
+  "spread": 0,
+  "batches": [
+   408,
+   408
+  ],
+  "lens": [
+   [
+    5090,
     2
    ]
   ],
@@ -9554,6 +9662,30 @@
   "lens": [
    [
     5160,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
+ },
+ {
+  "tier": "T3",
+  "group": "gac",
+  "series": "向往S7",
+  "board": "传祺",
+  "rows": 2,
+  "spread": 0,
+  "batches": [
+   406,
+   407
+  ],
+  "lens": [
+   [
+    4870,
     2
    ]
   ],
@@ -9715,6 +9847,30 @@
   "official_lens": [
    5280
   ]
+ },
+ {
+  "tier": "T3",
+  "group": "gwm",
+  "series": "高山7",
+  "board": "魏牌",
+  "rows": 2,
+  "spread": 0,
+  "batches": [
+   403,
+   403
+  ],
+  "lens": [
+   [
+    5180,
+    2
+   ]
+  ],
+  "coverage": "need_web",
+  "cur_len": null,
+  "url": null,
+  "conf": null,
+  "has_seed": false,
+  "official_lens": []
  },
  {
   "tier": "T3",
@@ -10033,30 +10189,6 @@
  {
   "tier": "T3",
   "group": "geely",
-  "series": "星耀8EMI",
-  "board": "吉利",
-  "rows": 1,
-  "spread": 0,
-  "batches": [
-   404,
-   404
-  ],
-  "lens": [
-   [
-    5040,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T3",
-  "group": "geely",
   "series": "沃尔沃XC60",
   "board": "沃尔沃",
   "rows": 1,
@@ -10128,42 +10260,18 @@
  },
  {
   "tier": "T3",
-  "group": "gwm",
-  "series": "高山7",
-  "board": "魏牌",
+  "group": "geely",
+  "series": "甲醇插电式混合动力运动型乘用车",
+  "board": "吉利",
   "rows": 1,
   "spread": 0,
   "batches": [
-   403,
-   403
+   414,
+   414
   ],
   "lens": [
    [
-    5180,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T3",
-  "group": "gwm",
-  "series": "魏派高山7",
-  "board": "魏牌",
-  "rows": 1,
-  "spread": 0,
-  "batches": [
-   403,
-   403
-  ],
-  "lens": [
-   [
-    5180,
+    4730,
     1
    ]
   ],
@@ -10308,30 +10416,6 @@
   "lens": [
    [
     5860,
-    1
-   ]
-  ],
-  "coverage": "need_web",
-  "cur_len": null,
-  "url": null,
-  "conf": null,
-  "has_seed": false,
-  "official_lens": []
- },
- {
-  "tier": "T3",
-  "group": "xiaomi",
-  "series": "小米YU7GT",
-  "board": "小米",
-  "rows": 1,
-  "spread": 0,
-  "batches": [
-   404,
-   404
-  ],
-  "lens": [
-   [
-    5070,
     1
    ]
   ],

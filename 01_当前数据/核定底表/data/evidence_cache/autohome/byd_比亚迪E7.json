@@ -1,0 +1,35 @@
+{
+ "status": "ok",
+ "seriesid": 8015,
+ "ah_key": "比亚迪e7",
+ "ah_name": "比亚迪e7",
+ "n_on": 6,
+ "n_off": 0,
+ "url": "https://car.autohome.com.cn/config/series/8015.html",
+ "dims": [
+  {
+   "spec": "2025款 450智惠版",
+   "len": 4780.0,
+   "wb": 2820.0,
+   "width": 1900.0,
+   "height": 1515.0
+  },
+  {
+   "spec": "2025款 520智惠版",
+   "len": 4780.0,
+   "wb": 2820.0,
+   "width": 1900.0,
+   "height": 1515.0
+  },
+  {
+   "spec": "2025款 520智行版",
+   "len": 4780.0,
+   "wb": 2820.0,
+   "width": 1900.0,
+   "height": 1515.0
+  }
+ ],
+ "group": "byd",
+ "series": "比亚迪E7",
+ "tier": "T2"
+}

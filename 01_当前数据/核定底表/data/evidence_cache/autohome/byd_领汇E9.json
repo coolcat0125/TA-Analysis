@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "seriesid": 8523,
+ "ah_key": "领汇e9",
+ "ah_name": "领汇e9",
+ "n_on": 4,
+ "n_off": 2,
+ "url": "https://car.autohome.com.cn/config/series/8523.html",
+ "dims": [
+  {
+   "spec": "2026款 535豪华版",
+   "len": 4995.0,
+   "wb": 2920.0,
+   "width": 1940.0,
+   "height": 1495.0
+  },
+  {
+   "spec": "2026款 535豪华领航版",
+   "len": 4995.0,
+   "wb": 2920.0,
+   "width": 1940.0,
+   "height": 1495.0
+  },
+  {
+   "spec": "2026款 605闪充领航版",
+   "len": 4995.0,
+   "wb": 2920.0,
+   "width": 1940.0,
+   "height": 1495.0
+  },
+  {
+   "spec": "2026款 605闪充豪华版",
+   "len": 4995.0,
+   "wb": 2920.0,
+   "width": 1940.0,
+   "height": 1495.0
+  },
+  {
+   "spec": "2026款 605闪充旗舰版",
+   "len": 4995.0,
+   "wb": 2920.0,
+   "width": 1940.0,
+   "height": 1495.0
+  }
+ ],
+ "group": "byd",
+ "series": "领汇E9",
+ "tier": "T3"
+}

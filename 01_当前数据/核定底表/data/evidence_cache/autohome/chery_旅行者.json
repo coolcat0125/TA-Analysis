@@ -1,5 +1,12 @@
 {
- "status": "err:URLError",
+ "status": "no_dims",
+ "seriesid": 5615,
+ "ah_key": "旅行者",
+ "ah_name": "旅行者",
+ "n_on": 0,
+ "n_off": 2,
+ "url": "https://car.autohome.com.cn/config/series/5615.html",
+ "dims": [],
  "group": "chery",
  "series": "旅行者",
  "tier": "T2"

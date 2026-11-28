@@ -1,0 +1,49 @@
+{
+ "status": "ok",
+ "seriesid": 8596,
+ "ah_key": "方程S",
+ "ah_name": "方程S",
+ "n_on": 9,
+ "n_off": 2,
+ "url": "https://car.autohome.com.cn/config/series/8596.html",
+ "dims": [
+  {
+   "spec": "2026款 730KM云辇C后驱版",
+   "len": 5060.0,
+   "wb": 2960.0,
+   "width": 1967.0,
+   "height": 1483.0
+  },
+  {
+   "spec": "2026款 SL",
+   "len": null,
+   "wb": null,
+   "width": null,
+   "height": null
+  },
+  {
+   "spec": "2026款 S 基本型",
+   "len": null,
+   "wb": null,
+   "width": null,
+   "height": null
+  },
+  {
+   "spec": "2026款 900KM云辇M后驱版",
+   "len": 5060.0,
+   "wb": 2960.0,
+   "width": 1967.0,
+   "height": 1483.0
+  },
+  {
+   "spec": "2026款 900KM云辇A后驱版",
+   "len": 5060.0,
+   "wb": 2960.0,
+   "width": 1967.0,
+   "height": 1458.0
+  }
+ ],
+ "group": "byd",
+ "series": "方程S",
+ "tier": "T2"
+}

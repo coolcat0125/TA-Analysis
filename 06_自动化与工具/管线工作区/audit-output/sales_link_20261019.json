@@ -11,17 +11,17 @@
   "sales_source_kind": "official",
   "sales_source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-  "base_rows": 5475,
-  "base_table_sha256": "35bdcdc1fdb7c45d7b8b4cd239dd30d08fb5be4c68056d81abc7f2270f526e09",
+  "base_rows": 5594,
+  "base_table_sha256": "d880889108779846f646696afca8a09addfdbedea4a36987b8e4a5aad6b4db86",
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
   "dry_run": false,
   "batch_range": [
    341,
-   412
+   414
   ],
-  "batch_count": 72,
-  "batch_range_note": "末批 412 为**公示口径**（无正式发文字号，未正式公告）；交付物封面/说明页引用批次范围时须标注",
+  "batch_count": 73,
+  "batch_range_note": "批次范围取自底表「批次」列实读",
   "suggest_enabled": false,
   "suggest_calls": 0,
   "suggest_failures": [],
@@ -45,28 +45,28 @@
    "40": "销量覆盖状态"
   },
   "note": "多候选一律 HOLD（未匹配-命名待锚定），严禁硬填；占位符通用名称不参与匹配（无车系身份）；未匹配一律留空，禁止写 0",
-  "base_table_sha256_prewrite": "35bdcdc1fdb7c45d7b8b4cd239dd30d08fb5be4c68056d81abc7f2270f526e09",
+  "base_table_sha256_prewrite": "7b20b1db10510cbf6bdf6e5e9099c797be0015aba9887777e3ca27bd54766aba",
   "base_table_sha256_note": "**落盘后**工作簿 sha256（小写 hex）；base_table_sha256_prewrite 为本次运行读取时的 sha；apply 需带 --expect-sha <prewrite 值>"
  },
  "summary": {
-  "total_rows": 5475,
+  "total_rows": 5594,
   "matched_rows": 2218,
   "matched_rows_channel": {
-   "unmatched": 2341,
+   "unmatched": 2347,
    "A_exact": 1203,
    "B_brand": 936,
-   "placeholder": 317,
+   "placeholder": 430,
    "A2_split": 270,
    "C_substr": 232,
    "hold": 96,
    "empty": 60,
    "multi_series_cell": 20
   },
-  "distinct_generic": 1322,
+  "distinct_generic": 1326,
   "distinct_seriesid_anchored": 348,
   "coverage": {
-   "row": 40.5114,
-   "series": 26.5649,
+   "row": 39.6496,
+   "series": 26.5446,
    "current_board": 68.6131,
    "current_board_sales": 73.0453,
    "self_consistent_ratio": 91.3386
@@ -75,31 +75,31 @@
    "在售-已匹配": 2218,
    "在售-零销量": 0,
    "未匹配-命名待锚定": 116,
-   "未匹配-已停产或未上量": 2764,
-   "无车系身份": 377,
+   "未匹配-已停产或未上量": 2770,
+   "无车系身份": 490,
    "未匹配-无车系ID": 0
   },
   "buckets": {
-   "无车系身份": 377,
-   "未匹配-已停产或未上量": 2764,
+   "无车系身份": 490,
+   "未匹配-已停产或未上量": 2770,
    "未匹配-命名待锚定": 116,
    "未匹配-无车系ID": 0
   },
   "status_rows_all": {
-   "未匹配-已停产或未上量": 2764,
+   "未匹配-已停产或未上量": 2770,
    "在售-已匹配": 2218,
    "未匹配-命名待锚定": 116,
-   "无车系身份": 377
+   "无车系身份": 490
   },
   "match_channel_counts": {
-   "unmatched": 727,
+   "unmatched": 728,
    "A_exact": 202,
    "B_brand": 177,
    "A2_split": 112,
    "C_substr": 59,
    "hold": 22,
+   "placeholder": 13,
    "multi_series_cell": 11,
-   "placeholder": 10,
    "empty": 2
   },
   "a2_base_channels": {
@@ -108,21 +108,21 @@
   "match_stats": {
    "matched_rows": 2218,
    "channel_counts": {
-    "unmatched": 727,
+    "unmatched": 728,
     "A_exact": 202,
     "B_brand": 177,
     "A2_split": 112,
     "C_substr": 59,
     "hold": 22,
+    "placeholder": 13,
     "multi_series_cell": 11,
-    "placeholder": 10,
     "empty": 2
    },
    "channel_counts_rows": {
-    "unmatched": 2341,
+    "unmatched": 2347,
     "A_exact": 1203,
     "B_brand": 936,
-    "placeholder": 317,
+    "placeholder": 430,
     "A2_split": 270,
     "C_substr": 232,
     "hold": 96,
@@ -132,12 +132,12 @@
    "a2_base_channels": {
     "null": 112
    },
-   "generic_all": 1322,
-   "generic_noident": 12,
-   "generic_denom": 1310,
+   "generic_all": 1326,
+   "generic_noident": 15,
+   "generic_denom": 1311,
    "generic_anchored": 550,
    "generic_hold": 33,
-   "generic_unmatched": 727,
+   "generic_unmatched": 728,
    "distinct_seriesid_anchored": 348,
    "union_series": 507
   },
@@ -154,21 +154,34 @@
    "2026-09": 411
   },
   "union_series": 507,
-  "ledger_rows": 0,
+  "ledger_rows": 8,
   "ledger_per_cell": 0,
-  "ledger_aggregate": 0,
-  "new_col_cells": 0,
+  "ledger_aggregate": 8,
+  "new_col_cells": 119,
   "ledger_rows_canonical": 6662,
   "ledger_per_cell_canonical": 6654,
   "ledger_aggregate_canonical": 8,
-  "new_col_cells_canonical": 8116,
+  "new_col_cells_canonical": 8235,
   "ledger_canonical_note": "状态无关口径：按 row_plan 应写入的格数/台账条数（首次 apply 时的值）；`changed_cells`/`ledger_rows` 是本次运行相对当前工作簿的增量，幂等重跑时为 0（Lead m01097 5 项 meta 对齐）",
   "ledger_rule": "列 35/36/37 逐格登记；列 39/40（新增列初始填充）按取值类别聚合登记，逐行取值见 per_generic（Lead m00878 裁决 4）"
  },
  "per_generic": [
   {
    "generic": "纯电动轿车",
-   "rows": 131,
+   "rows": 158,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
+  },
+  {
+   "generic": "纯电动多用途乘用车",
+   "rows": 90,
    "channel": "placeholder",
    "seriesid": null,
    "seriesname": null,
@@ -181,7 +194,7 @@
   },
   {
    "generic": "插电式混合动力多用途乘用车",
-   "rows": 70,
+   "rows": 80,
    "channel": "placeholder",
    "seriesid": null,
    "seriesname": null,
@@ -223,19 +236,6 @@
    "note": ""
   },
   {
-   "generic": "纯电动多用途乘用车",
-   "rows": 44,
-   "channel": "placeholder",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "整格为占位符/动力类型泄漏值"
-  },
-  {
    "generic": "AION Y",
    "rows": 41,
    "channel": "A_exact",
@@ -254,7 +254,7 @@
   },
   {
    "generic": "插电式混合动力轿车",
-   "rows": 40,
+   "rows": 41,
    "channel": "placeholder",
    "seriesid": null,
    "seriesname": null,
@@ -298,6 +298,19 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
+  },
+  {
+   "generic": "插电式增程混合动力多用途乘用车",
+   "rows": 30,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "理想牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "哪吒N01",
@@ -551,19 +564,6 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
-  },
-  {
-   "generic": "插电式增程混合动力多用途乘用车",
-   "rows": 19,
-   "channel": "placeholder",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "理想牌",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "001",
@@ -1071,6 +1071,19 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
+  },
+  {
+   "generic": "换电式纯电动多用途乘用车",
+   "rows": 14,
+   "channel": "unmatched",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "10 个月并集内无匹配"
   },
   {
    "generic": "比亚迪唐",
@@ -1693,6 +1706,19 @@
    "note": ""
   },
   {
+   "generic": "换电式纯电动轿车",
+   "rows": 11,
+   "channel": "unmatched",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "枫叶牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "10 个月并集内无匹配"
+  },
+  {
    "generic": "比亚迪海狮05",
    "rows": 11,
    "channel": "unmatched",
@@ -1847,32 +1873,6 @@
    "candidates": [],
    "candidate_sids": [],
    "trademark": "埃安(AION)牌",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
-  },
-  {
-   "generic": "换电式纯电动多用途乘用车",
-   "rows": 10,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
-  },
-  {
-   "generic": "换电式纯电动轿车",
-   "rows": 10,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "枫叶牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -3069,6 +3069,19 @@
    "note": ""
   },
   {
+   "generic": "插电式增程混合动力轿车",
+   "rows": 7,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
+  },
+  {
    "generic": "星愿、星愿UP",
    "rows": 7,
    "channel": "A2_split",
@@ -3225,6 +3238,19 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
+  },
+  {
+   "generic": "纯电动运动型乘用车",
+   "rows": 7,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "腾势Z9 GT",
@@ -5026,19 +5052,6 @@
    "note": "10 个月并集内无匹配"
   },
   {
-   "generic": "插电式增程混合动力轿车",
-   "rows": 5,
-   "channel": "placeholder",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "整格为占位符/动力类型泄漏值"
-  },
-  {
    "generic": "方程豹豹5",
    "rows": 5,
    "channel": "B_brand",
@@ -6724,6 +6737,45 @@
    "note": "10 个月并集内无匹配"
   },
   {
+   "generic": "插电式增程混合动力运动型乘用车",
+   "rows": 4,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "北京牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
+  },
+  {
+   "generic": "插电式混合动力乘用车",
+   "rows": 4,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "东风日产牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
+  },
+  {
+   "generic": "插电式混合动力越野乘用车",
+   "rows": 4,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "日产(NISSAN)牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
+  },
+  {
    "generic": "方程豹豹8",
    "rows": 4,
    "channel": "B_brand",
@@ -7009,19 +7061,6 @@
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
-  },
-  {
-   "generic": "纯电动运动型乘用车",
-   "rows": 4,
-   "channel": "placeholder",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "羿驰05S",
@@ -8968,6 +9007,19 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
+  },
+  {
+   "generic": "插电式混合动力运动型乘用车",
+   "rows": 3,
+   "channel": "placeholder",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "日产(NISSAN)牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "揽月C-DM",
@@ -12260,19 +12312,6 @@
    "n_cands": 1,
    "chan_before": null,
    "note": ""
-  },
-  {
-   "generic": "插电式混合动力越野乘用车",
-   "rows": 2,
-   "channel": "placeholder",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "长城牌",
-   "n_cands": 1,
-   "chan_before": null,
-   "note": "整格为占位符/动力类型泄漏值"
   },
   {
    "generic": "摩卡",
@@ -18734,6 +18773,19 @@
    "note": "10 个月并集内无匹配"
   },
   {
+   "generic": "甲醇插电式混合动力运动型乘用车",
+   "rows": 1,
+   "channel": "unmatched",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
+   "trademark": "吉利牌",
+   "n_cands": 1,
+   "chan_before": null,
+   "note": "10 个月并集内无匹配"
+  },
+  {
    "generic": "电动屋L300,电动屋S300",
    "rows": 1,
    "channel": "unmatched",
@@ -21598,9 +21650,12 @@
   "插电式增程混合动力多用途乘用车",
   "插电式增程混合动力越野乘用车",
   "插电式增程混合动力轿车",
+  "插电式增程混合动力运动型乘用车",
+  "插电式混合动力乘用车",
   "插电式混合动力多用途乘用车",
   "插电式混合动力越野乘用车",
   "插电式混合动力轿车",
+  "插电式混合动力运动型乘用车",
   "纯电动多用途乘用车",
   "纯电动轿车",
   "纯电动运动型乘用车"

@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "copyright": "Copyright © 2026 David YE",
-  "generated_at_utc": "2026-11-02T15:17:42+00:00",
+  "generated_at_utc": "2026-11-28T01:55:36+00:00",
   "input": {
     "filename": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-    "sha256": "35bdcdc1fdb7c45d7b8b4cd239dd30d08fb5be4c68056d81abc7f2270f526e09",
+    "sha256": "7b20b1db10510cbf6bdf6e5e9099c797be0015aba9887777e3ca27bd54766aba",
     "worksheet": "NEV公告参数汇总"
   },
   "dataset": {
-    "records": 5475,
+    "records": 5594,
     "columns": 45,
     "headers": [
       "批次",
@@ -129,63 +129,64 @@
       "409": 111,
       "410": 70,
       "411": 46,
-      "412": 58
+      "412": 58,
+      "414": 119
     }
   },
   "coverage": {
     "整备质量": {
       "header": "整备质量(kg)",
-      "populated": 5140,
-      "coverage": 0.938813,
-      "missing": 335
+      "populated": 5222,
+      "coverage": 0.9335,
+      "missing": 372
     },
     "纯电续航": {
       "header": "纯电续航里程(km)",
-      "populated": 5361,
-      "coverage": 0.979178,
-      "missing": 114
+      "populated": 5416,
+      "coverage": 0.96818,
+      "missing": 178
     },
     "电池容量": {
       "header": "电池容量(kWh)",
-      "populated": 5289,
-      "coverage": 0.966027,
-      "missing": 186
+      "populated": 5341,
+      "coverage": 0.954773,
+      "missing": 253
     },
     "电池能量密度": {
       "header": "电池能量密度(Wh/kg)",
       "populated": 4274,
-      "coverage": 0.780639,
-      "missing": 1201
+      "coverage": 0.764033,
+      "missing": 1320
     },
     "百公里电耗": {
       "header": "百公里电耗(kWh/100km)",
       "populated": 5231,
-      "coverage": 0.955434,
-      "missing": 244
+      "coverage": 0.935109,
+      "missing": 363
     },
     "前电机功率": {
       "header": "前电机功率/扭矩",
-      "populated": 4727,
-      "coverage": 0.863379,
-      "missing": 748
+      "populated": 4833,
+      "coverage": 0.863961,
+      "missing": 761
     },
     "电机总功率": {
       "header": "电机总功率/扭矩",
-      "populated": 5326,
-      "coverage": 0.972785,
-      "missing": 149
+      "populated": 5432,
+      "coverage": 0.97104,
+      "missing": 162
     },
     "后电机功率": {
       "header": "后电机功率/扭矩",
-      "populated": 2173,
-      "coverage": 0.396895,
-      "missing": 3302
+      "populated": 2208,
+      "coverage": 0.394709,
+      "missing": 3386
     },
     "发动机排量": {
       "header": "发动机排量(mL)",
-      "populated": 4984,
-      "coverage": 0.91032,
-      "missing": 491
+      "populated": 5023,
+      "coverage": 0.897926,
+      "missing": 571
     }
   },
   "range_checks": {
@@ -194,7 +195,7 @@
         300.0,
         10000.0
       ],
-      "numeric_values": 5140,
+      "numeric_values": 5222,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -203,7 +204,7 @@
         5.0,
         2000.0
       ],
-      "numeric_values": 5361,
+      "numeric_values": 5416,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -212,7 +213,7 @@
         1.0,
         300.0
       ],
-      "numeric_values": 5289,
+      "numeric_values": 5341,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -239,7 +240,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 4727,
+      "numeric_values": 4833,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -248,7 +249,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 5326,
+      "numeric_values": 5432,
       "outliers": 2,
       "sample_outliers": [
         {
@@ -268,7 +269,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 2173,
+      "numeric_values": 2208,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -277,9 +278,15 @@
         300.0,
         8000.0
       ],
-      "numeric_values": 1655,
-      "outliers": 0,
-      "sample_outliers": []
+      "numeric_values": 1694,
+      "outliers": 1,
+      "sample_outliers": [
+        {
+          "excel_row": 5510,
+          "value": 0,
+          "parsed": 0.0
+        }
+      ]
     }
   },
   "quality_gates": {

@@ -67,6 +67,19 @@ def load_main_and_extra():
             '车长(mm)', '电芯供应商', '电池包供应商', '是否增程(EREV)']
     for k in need:
         assert k in I, f'主表缺列 {k}'
+    # 公示批判定数据驱动（v4.9.47）：批次时间表「公告日期」为空 = 公示口径
+    # （此前硬编码 ==412，414 公示 119 行会被误标「正式」计入统计）
+    wbt = wb['批次时间表']
+    thdr = [str(c.value or '').strip() for c in next(wbt.iter_rows(min_row=1, max_row=1))]
+    tbi, tdi = thdr.index('批次'), thdr.index('公告日期')
+    gs_batches = set()
+    for tr in wbt.iter_rows(min_row=2, values_only=True):
+        if tr[tbi] is None or not str(tr[tdi] or '').strip():
+            try:
+                gs_batches.add(int(num(tr[tbi])))
+            except Exception:
+                pass
+    print(f'公示批（公告日期为空）: {sorted(gs_batches)}')
     out = []
     for r in rows:
         if not r[I['产品型号']]:
@@ -74,7 +87,7 @@ def load_main_and_extra():
         erev = str(r[I['是否增程(EREV)']] or '').strip() in ('是', 'Y', 'y', 'true', 'True')
         out.append({
             'batch': int(num(r[I['批次']]) or 0),
-            'status': '公示' if str(num(r[I['批次']])) == '412' else '正式',
+            'status': '公示' if int(num(r[I['批次']]) or 0) in gs_batches else '正式',
             'model': str(r[I['产品型号']]).strip(), 'mark': str(r[I['产品商标']] or ''),
             'ent': str(r[I['企业名称']] or ''), 'name': str(r[I['车型名称']] or ''),
             'common_raw': str(r[I['通用名称']] or ''), 'pname': str(r[I['产品名称']] or ''),

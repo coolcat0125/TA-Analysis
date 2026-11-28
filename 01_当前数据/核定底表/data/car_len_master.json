@@ -12,7 +12,7 @@
    3256
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|秦PLUS": {
   "group": "byd",
@@ -27,7 +27,7 @@
    4765
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豹06": {
   "group": "byd",
@@ -43,7 +43,7 @@
    4870
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋PLUS": {
   "group": "byd",
@@ -58,7 +58,7 @@
    4785
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|小蚂蚁": {
   "group": "chery",
@@ -73,7 +73,7 @@
    3200
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|好猫": {
   "group": "gwm",
@@ -88,7 +88,7 @@
    4235
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|闪电猫": {
   "group": "gwm",
@@ -101,7 +101,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|比亚迪": {
   "group": "byd",
@@ -114,7 +114,7 @@
   "note": "通用名称仅为品牌词，无法归属具体车系",
   "alts": [],
   "cross": "泛名",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|糯玉米": {
   "group": "changan",
@@ -127,7 +127,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|STERRAES": {
   "group": "chery",
@@ -140,7 +140,7 @@
   "note": "星纪元ES 4945×1978×1480；公告众数4590×18全污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋PRO": {
   "group": "byd",
@@ -153,7 +153,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己LS6": {
   "group": "saic",
@@ -166,7 +166,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势D9": {
   "group": "byd",
@@ -179,7 +179,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豚": {
   "group": "byd",
@@ -195,7 +195,7 @@
    4290
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安V919": {
   "group": "changan",
@@ -208,7 +208,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星愿": {
   "group": "geely",
@@ -221,7 +221,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|智界R7": {
   "group": "chery",
@@ -236,20 +236,7 @@
    4956
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
- },
- "gwm|猛龙": {
-  "group": "gwm",
-  "series": "猛龙",
-  "len": 4912.0,
-  "wb": 2850.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/8545.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝S07": {
   "group": "changan",
@@ -262,7 +249,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|摩卡": {
   "group": "gwm",
@@ -275,7 +262,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪009": {
   "group": "geely",
@@ -288,7 +275,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海鸥": {
   "group": "byd",
@@ -303,7 +290,7 @@
    3780
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安G318": {
   "group": "changan",
@@ -319,7 +306,7 @@
    5085
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海狮05": {
   "group": "byd",
@@ -335,7 +322,7 @@
    4726
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|奇瑞X3": {
   "group": "chery",
@@ -348,7 +335,7 @@
   "note": "风云X3 4327 / X3 PLUS 4380；公告3090~5150全污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|蓝山": {
   "group": "gwm",
@@ -364,7 +351,7 @@
    5300
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|缤果": {
   "group": "saic",
@@ -377,7 +364,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己L6": {
   "group": "saic",
@@ -392,7 +379,7 @@
    4937
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|元PLUS": {
   "group": "byd",
@@ -405,7 +392,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝SL03": {
   "group": "changan",
@@ -418,7 +405,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔12": {
   "group": "changan",
@@ -431,7 +418,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝S09": {
   "group": "changan",
@@ -444,7 +431,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AION UT": {
   "group": "gac",
@@ -457,7 +444,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|高山": {
   "group": "gwm",
@@ -473,7 +460,7 @@
    5149
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|元UP": {
   "group": "byd",
@@ -486,7 +473,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|仰望U7": {
   "group": "byd",
@@ -501,7 +488,7 @@
    5360
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|启源A06": {
   "group": "changan",
@@ -514,7 +501,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝L07": {
   "group": "changan",
@@ -527,7 +514,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|白猫": {
   "group": "gwm",
@@ -540,7 +527,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|比亚迪E3": {
   "group": "byd",
@@ -553,7 +540,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|iCAR03": {
   "group": "chery",
@@ -566,7 +553,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|纵横G700": {
   "group": "chery",
@@ -579,7 +566,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|昊铂GT": {
   "group": "gac",
@@ -592,7 +579,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|翼真L380": {
   "group": "geely",
@@ -605,7 +592,7 @@
   "note": "XSPACE=L380申报名；公告4700×6污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|#5": {
   "group": "geely",
@@ -618,7 +605,7 @@
   "note": "smart#5量产4705；公告4560/4900双污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通EV90": {
   "group": "saic",
@@ -631,7 +618,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|五菱": {
   "group": "saic",
@@ -644,7 +631,7 @@
   "note": "通用名称仅为品牌词，无法归属具体车系",
   "alts": [],
   "cross": "泛名",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|比亚迪E2": {
   "group": "byd",
@@ -657,7 +644,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势Z9GT": {
   "group": "byd",
@@ -672,7 +659,20 @@
    5195
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "chery|山海L6C-DM": {
+  "group": "chery",
+  "series": "山海L6C-DM",
+  "len": 4630.0,
+  "wb": 2720.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/7238.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "chery|智界RX": {
   "group": "chery",
@@ -685,7 +685,7 @@
   "note": "智界RX 5020×2007×1585；公告5070污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋L": {
   "group": "byd",
@@ -700,7 +700,7 @@
    4840
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势Z9": {
   "group": "byd",
@@ -713,7 +713,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|坦克500": {
   "group": "gwm",
@@ -728,7 +728,7 @@
    4878
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏M03": {
   "group": "xpeng",
@@ -743,7 +743,7 @@
    4780
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|元": {
   "group": "byd",
@@ -756,7 +756,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安Q06E": {
   "group": "changan",
@@ -769,20 +769,7 @@
   "note": "启源Q06 4837×1970×1670；公告4970污染",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
- },
- "chery|山海L6C-DM": {
-  "group": "chery",
-  "series": "山海L6C-DM",
-  "len": 4630.0,
-  "wb": 2720.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/7238.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云A9": {
   "group": "chery",
@@ -795,7 +782,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|奇瑞QQ3": {
   "group": "chery",
@@ -808,7 +795,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利M9": {
   "group": "geely",
@@ -821,7 +808,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|坦克400": {
   "group": "gwm",
@@ -836,7 +823,7 @@
    4985
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|扬光PRO": {
   "group": "saic",
@@ -849,7 +836,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势N9": {
   "group": "byd",
@@ -862,7 +849,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T6": {
   "group": "chery",
@@ -875,7 +862,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|TIGGO8C-DM": {
   "group": "chery",
@@ -890,7 +877,7 @@
    4700
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想MEGA": {
   "group": "liauto",
@@ -905,7 +892,7 @@
    5350
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|宏光": {
   "group": "saic",
@@ -920,7 +907,7 @@
    3256
   ],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|揽月C-DM": {
   "group": "chery",
@@ -933,7 +920,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|传祺E9": {
   "group": "gac",
@@ -946,7 +933,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|IMAX8DMH": {
   "group": "saic",
@@ -959,7 +946,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|星光730": {
   "group": "saic",
@@ -972,7 +959,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|山海L9": {
   "group": "chery",
@@ -985,7 +972,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|蔚来ET7": {
   "group": "nio",
@@ -998,7 +985,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|蔚来ES7": {
   "group": "nio",
@@ -1011,7 +998,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|萤火虫": {
   "group": "nio",
@@ -1024,7 +1011,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AION Y": {
   "group": "gac",
@@ -1037,7 +1024,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AION S": {
   "group": "gac",
@@ -1050,7 +1037,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AION V": {
   "group": "gac",
@@ -1065,7 +1052,7 @@
    4605
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|汉": {
   "group": "byd",
@@ -1080,7 +1067,7 @@
    4995
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|唐": {
   "group": "byd",
@@ -1093,7 +1080,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪001": {
   "group": "geely",
@@ -1108,7 +1095,7 @@
    4970
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想ONE": {
   "group": "liauto",
@@ -1123,7 +1110,7 @@
    5020
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极星2": {
   "group": "geely",
@@ -1136,7 +1123,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|iCARV27": {
   "group": "chery",
@@ -1149,7 +1136,7 @@
   "note": "无备胎4909/含备胎5055；公告4920×21自洽(差11mm口径)",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|QQ冰淇淋": {
   "group": "chery",
@@ -1162,7 +1149,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|精灵#1": {
   "group": "geely",
@@ -1175,7 +1162,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|黑猫": {
   "group": "gwm",
@@ -1188,7 +1175,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海狮06": {
   "group": "byd",
@@ -1201,7 +1188,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "byd|钛7": {
+  "group": "byd",
+  "series": "钛7",
+  "len": 4999.0,
+  "wb": 2920.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8171.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "changan|启源A07": {
   "group": "changan",
@@ -1214,7 +1214,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|STERRAET": {
   "group": "chery",
@@ -1227,7 +1227,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星耀7": {
   "group": "geely",
@@ -1240,7 +1240,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "tesla|Model Y": {
   "group": "tesla",
@@ -1253,7 +1253,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|熊猫MINI": {
   "group": "geely",
@@ -1270,7 +1270,7 @@
    3135
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|远程SV": {
   "group": "geely",
@@ -1283,7 +1283,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|枭龙MAX": {
   "group": "gwm",
@@ -1298,7 +1298,7 @@
    4758
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "tesla|Model 3": {
   "group": "tesla",
@@ -1311,7 +1311,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏P7": {
   "group": "xpeng",
@@ -1324,7 +1324,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏P5": {
   "group": "xpeng",
@@ -1337,20 +1337,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "byd|钛7": {
-  "group": "byd",
-  "series": "钛7",
-  "len": 4999.0,
-  "wb": 2920.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/8171.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|山海T1": {
   "group": "chery",
@@ -1363,7 +1350,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安HYPERGT": {
   "group": "gac",
@@ -1376,7 +1363,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|HYPERHT": {
   "group": "gac",
@@ -1389,7 +1376,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星舰7": {
   "group": "geely",
@@ -1402,7 +1389,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "gwm|猛龙": {
+  "group": "gwm",
+  "series": "猛龙",
+  "len": 4912.0,
+  "wb": 2850.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8545.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "liauto|理想L8": {
   "group": "liauto",
@@ -1417,7 +1417,7 @@
    5080
   ],
   "cross": "代际多值(在售5135/公告众数5080)",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xiaomi|小米SU7": {
   "group": "xiaomi",
@@ -1430,7 +1430,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豹07": {
   "group": "byd",
@@ -1445,7 +1445,7 @@
    5080
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|睿行EM60": {
   "group": "changan",
@@ -1458,7 +1458,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔11": {
   "group": "changan",
@@ -1471,7 +1471,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T11": {
   "group": "chery",
@@ -1484,7 +1484,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃EX90": {
   "group": "geely",
@@ -1497,7 +1497,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏G9": {
   "group": "xpeng",
@@ -1510,7 +1510,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|秦L": {
   "group": "byd",
@@ -1523,7 +1523,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安": {
   "group": "changan",
@@ -1536,7 +1536,7 @@
   "note": "通用名称仅为品牌词，无法归属具体车系",
   "alts": [],
   "cross": "泛名",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪9X": {
   "group": "geely",
@@ -1549,7 +1549,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星耀6": {
   "group": "geely",
@@ -1562,7 +1562,7 @@
   "note": "银河星耀6 4806×1886×1490（EF纯电/EM-i插混同车身）",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想L7": {
   "group": "liauto",
@@ -1575,7 +1575,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|飞凡F7": {
   "group": "saic",
@@ -1588,7 +1588,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏X9": {
   "group": "xpeng",
@@ -1603,7 +1603,7 @@
    5293
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪007": {
   "group": "geely",
@@ -1618,7 +1618,7 @@
    4865
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利E5": {
   "group": "geely",
@@ -1631,85 +1631,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "saic|星光": {
-  "group": "saic",
-  "series": "星光",
-  "len": 4980.0,
-  "wb": 2950.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/8468.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
- },
- "byd|钛3": {
-  "group": "byd",
-  "series": "钛3",
-  "len": 4605.0,
-  "wb": 2745.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/7356.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
- },
- "changan|跨越星光": {
-  "group": "changan",
-  "series": "跨越星光",
-  "len": 5095.0,
-  "wb": 3300.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/8233.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
- },
- "chery|山海T2": {
-  "group": "chery",
-  "series": "山海T2",
-  "len": 4785,
-  "wb": 2800,
-  "conf": "B",
-  "src": "人工仲裁(媒体)",
-  "url": "https://www.bitauto.my/zh/wiki/捷途山海T2",
-  "note": "标准4785/加长5034；公告4730为2024原版",
-  "alts": [],
-  "cross": "人工仲裁",
-  "verified": "2026-10-25"
- },
- "gac|AIONSAIONS": {
-  "group": "gac",
-  "series": "AIONSAIONS",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
-  "note": "",
-  "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
- },
- "gwm|拿铁": {
-  "group": "gwm",
-  "series": "拿铁",
-  "len": 4668.0,
-  "wb": 2745.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/6138.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|猛龙V7PLUS": {
   "group": "gwm",
@@ -1722,7 +1644,98 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "saic|星光": {
+  "group": "saic",
+  "series": "星光",
+  "len": 4980.0,
+  "wb": 2950.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8468.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
+ },
+ "byd|钛3": {
+  "group": "byd",
+  "series": "钛3",
+  "len": 4605.0,
+  "wb": 2745.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/7356.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
+ },
+ "changan|跨越星光": {
+  "group": "changan",
+  "series": "跨越星光",
+  "len": 5095.0,
+  "wb": 3300.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8233.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
+ },
+ "chery|山海T2": {
+  "group": "chery",
+  "series": "山海T2",
+  "len": 4785,
+  "wb": 2800,
+  "conf": "B",
+  "src": "人工仲裁(媒体)",
+  "url": "https://www.bitauto.my/zh/wiki/捷途山海T2",
+  "note": "标准4785/加长5034；公告4730为2024原版",
+  "alts": [],
+  "cross": "人工仲裁",
+  "verified": "2026-11-28"
+ },
+ "gac|AIONSAIONS": {
+  "group": "gac",
+  "series": "AIONSAIONS",
+  "len": null,
+  "wb": null,
+  "conf": null,
+  "src": "未核定",
+  "url": null,
+  "note": "",
+  "alts": [],
+  "cross": "无值",
+  "verified": "2026-11-28"
+ },
+ "geely|星耀8": {
+  "group": "geely",
+  "series": "星耀8",
+  "len": 5018,
+  "wb": 2928,
+  "conf": "B",
+  "src": "人工仲裁(汽车之家配置)",
+  "url": "https://car.autohome.com.cn/config/series/8042.html",
+  "note": "银河星耀8 5018×1918×1480；公告5040/4820污染",
+  "alts": [],
+  "cross": "人工仲裁",
+  "verified": "2026-11-28"
+ },
+ "gwm|拿铁": {
+  "group": "gwm",
+  "series": "拿铁",
+  "len": 4668.0,
+  "wb": 2745.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/6138.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "gwm|魏牌V8X": {
   "group": "gwm",
@@ -1738,7 +1751,7 @@
    5040
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|飞凡R7": {
   "group": "saic",
@@ -1753,7 +1766,7 @@
    4900
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏G6": {
   "group": "xpeng",
@@ -1768,7 +1781,7 @@
    4758
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|睿行EM80": {
   "group": "changan",
@@ -1783,7 +1796,7 @@
    4805
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|跨越星V7EV": {
   "group": "changan",
@@ -1796,7 +1809,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|iCARV23": {
   "group": "chery",
@@ -1809,7 +1822,7 @@
   "note": "V23 4220×1915×1845；公告4620×7污染(差400)",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|HYCANZ03": {
   "group": "gac",
@@ -1822,7 +1835,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安I60": {
   "group": "gac",
@@ -1835,7 +1848,7 @@
   "note": "AION i60 4685×1854×1660；公告4690/4685并存",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪X": {
   "group": "geely",
@@ -1848,20 +1861,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "geely|星耀8": {
-  "group": "geely",
-  "series": "星耀8",
-  "len": 5018,
-  "wb": 2928,
-  "conf": "B",
-  "src": "人工仲裁(汽车之家配置)",
-  "url": "https://car.autohome.com.cn/config/series/8042.html",
-  "note": "银河星耀8 5018×1918×1480；公告5040/4820污染",
-  "alts": [],
-  "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|大狗": {
   "group": "gwm",
@@ -1874,7 +1874,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想L9": {
   "group": "liauto",
@@ -1889,7 +1889,7 @@
    5218
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|五菱AIREV": {
   "group": "saic",
@@ -1904,7 +1904,7 @@
    2974
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|扬光": {
   "group": "saic",
@@ -1917,7 +1917,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣威D6": {
   "group": "saic",
@@ -1930,7 +1930,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|悦也PLUS": {
   "group": "saic",
@@ -1943,7 +1943,22 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "xiaomi|小米YU7": {
+  "group": "xiaomi",
+  "series": "小米YU7",
+  "len": 5015.0,
+  "wb": 3000.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/7793.html",
+  "note": "",
+  "alts": [
+   4999
+  ],
+  "cross": "分歧",
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏G3I": {
   "group": "xpeng",
@@ -1956,7 +1971,7 @@
   "note": "G3i 4495(G3 4450)",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豹": {
   "group": "byd",
@@ -1969,7 +1984,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|护卫舰07": {
   "group": "byd",
@@ -1982,7 +1997,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|跨越星V5EV": {
   "group": "changan",
@@ -1995,7 +2010,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|启源A05": {
   "group": "changan",
@@ -2008,7 +2023,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|智界S7": {
   "group": "chery",
@@ -2021,7 +2036,7 @@
   "note": "智界S7 4971×1963×1474；奇瑞S7系商标奇瑞牌的同一车",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|瑶光C-DM": {
   "group": "chery",
@@ -2034,7 +2049,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T9C-DM": {
   "group": "chery",
@@ -2049,7 +2064,7 @@
    4795
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|山海L7PLUSC-DM": {
   "group": "chery",
@@ -2062,7 +2077,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安RT": {
   "group": "gac",
@@ -2075,7 +2090,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|昊铂HT": {
   "group": "gac",
@@ -2088,7 +2103,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利L6": {
   "group": "geely",
@@ -2101,7 +2116,7 @@
   "note": "银河L6 4782×1875×1489",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极越01": {
   "group": "geely",
@@ -2114,7 +2129,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利E8": {
   "group": "geely",
@@ -2127,7 +2142,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪007GT": {
   "group": "geely",
@@ -2143,7 +2158,7 @@
    4865
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利A7": {
   "group": "geely",
@@ -2158,7 +2173,7 @@
    4918
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己LS7": {
   "group": "saic",
@@ -2171,22 +2186,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "xiaomi|小米YU7": {
-  "group": "xiaomi",
-  "series": "小米YU7",
-  "len": 5015.0,
-  "wb": 3000.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/7793.html",
-  "note": "",
-  "alts": [
-   4999
-  ],
-  "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|P7+": {
   "group": "xpeng",
@@ -2201,7 +2201,7 @@
    5056
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|驱逐舰05": {
   "group": "byd",
@@ -2214,7 +2214,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势N7": {
   "group": "byd",
@@ -2227,7 +2227,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势N8": {
   "group": "byd",
@@ -2240,7 +2240,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|唐L": {
   "group": "byd",
@@ -2253,7 +2253,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋ULTRA": {
   "group": "byd",
@@ -2266,7 +2266,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AIONSPIO": {
   "group": "gac",
@@ -2279,7 +2279,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|HYCANV09": {
   "group": "gac",
@@ -2292,7 +2292,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利E": {
   "group": "geely",
@@ -2305,7 +2305,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|#3": {
   "group": "geely",
@@ -2318,7 +2318,7 @@
   "note": "smart#3 4400×1844×1556(运动套件4542)",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|ELETRE": {
   "group": "geely",
@@ -2331,7 +2331,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克08": {
   "group": "geely",
@@ -2346,7 +2346,7 @@
    4820
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星享V6E": {
   "group": "geely",
@@ -2359,7 +2359,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克Z10": {
   "group": "geely",
@@ -2372,7 +2372,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪7X": {
   "group": "geely",
@@ -2385,7 +2385,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|哈弗H6": {
   "group": "gwm",
@@ -2401,7 +2401,7 @@
    4703
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|KIWIEV": {
   "group": "saic",
@@ -2414,7 +2414,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大拿": {
   "group": "saic",
@@ -2427,7 +2427,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|星光S": {
   "group": "saic",
@@ -2440,7 +2440,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通1": {
   "group": "saic",
@@ -2453,7 +2453,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|秦": {
   "group": "byd",
@@ -2468,7 +2468,7 @@
    4765
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|驱逐舰07": {
   "group": "byd",
@@ -2481,7 +2481,7 @@
   "note": "车展亮相4980×1890×1495；量产更名海豹07DM-i；公告5020存疑",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|秦PRO": {
   "group": "byd",
@@ -2494,7 +2494,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|逸动EV460": {
   "group": "changan",
@@ -2507,7 +2507,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|UNI-V": {
   "group": "changan",
@@ -2522,7 +2522,7 @@
    4720
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔07": {
   "group": "changan",
@@ -2535,7 +2535,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔07L": {
   "group": "changan",
@@ -2548,7 +2548,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|旅行者C-DM": {
   "group": "chery",
@@ -2563,7 +2563,7 @@
    4795
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云A8": {
   "group": "chery",
@@ -2576,7 +2576,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|奇瑞X3L": {
   "group": "chery",
@@ -2589,7 +2589,7 @@
   "note": "风云X3L 4545×1950×1815；公告4700×6存疑",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|星途ET7": {
   "group": "chery",
@@ -2602,7 +2602,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安AIONLX": {
   "group": "gac",
@@ -2615,7 +2615,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|合创Z03": {
   "group": "gac",
@@ -2628,7 +2628,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃C40": {
   "group": "geely",
@@ -2641,7 +2641,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极越07": {
   "group": "geely",
@@ -2654,7 +2654,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪8X": {
   "group": "geely",
@@ -2667,7 +2667,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|欧拉5": {
   "group": "gwm",
@@ -2682,7 +2682,7 @@
    4471
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想I6": {
   "group": "liauto",
@@ -2695,7 +2695,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|NANOEV": {
   "group": "saic",
@@ -2708,7 +2708,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣威D7": {
   "group": "saic",
@@ -2721,7 +2721,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|名爵MGS5": {
   "group": "saic",
@@ -2734,7 +2734,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己LS9": {
   "group": "saic",
@@ -2747,7 +2747,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏GX": {
   "group": "xpeng",
@@ -2760,7 +2760,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏G9L": {
   "group": "xpeng",
@@ -2773,7 +2773,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋MAX": {
   "group": "byd",
@@ -2786,7 +2786,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|豹5": {
   "group": "byd",
@@ -2799,7 +2799,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "byd|比亚迪E7": {
+  "group": "byd",
+  "series": "比亚迪E7",
+  "len": 4780.0,
+  "wb": 2820.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8015.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "byd|汉L": {
   "group": "byd",
@@ -2812,7 +2825,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|秦MAX": {
   "group": "byd",
@@ -2825,7 +2838,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|大唐": {
   "group": "byd",
@@ -2838,7 +2851,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豹08": {
   "group": "byd",
@@ -2851,7 +2864,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海狮08": {
   "group": "byd",
@@ -2864,7 +2877,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|之星9": {
   "group": "changan",
@@ -2877,7 +2890,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|奔奔E-STAR国民版": {
   "group": "changan",
@@ -2890,7 +2903,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝S7": {
   "group": "changan",
@@ -2903,7 +2916,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安E07": {
   "group": "changan",
@@ -2916,7 +2929,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|深蓝S05": {
   "group": "changan",
@@ -2929,7 +2942,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|启源Q05": {
   "group": "changan",
@@ -2942,7 +2955,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|逸动": {
   "group": "changan",
@@ -2957,7 +2970,7 @@
    4770
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|奇瑞EQ5": {
   "group": "chery",
@@ -2970,7 +2983,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|ARRIZOE": {
   "group": "chery",
@@ -2985,7 +2998,7 @@
    4572
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T9L": {
   "group": "chery",
@@ -2998,7 +3011,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|智界V9": {
   "group": "chery",
@@ -3011,7 +3024,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|环游者": {
   "group": "chery",
@@ -3026,7 +3039,7 @@
    4605
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|昊铂HL": {
   "group": "gac",
@@ -3039,7 +3052,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安N60": {
   "group": "gac",
@@ -3052,7 +3065,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|传祺AIONS": {
   "group": "gac",
@@ -3065,20 +3078,20 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|AION LX": {
   "group": "gac",
   "series": "AION LX",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
+  "len": 4835.0,
+  "wb": 2920.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/5262.html",
   "note": "",
   "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "geely|吉利EVPRO": {
   "group": "geely",
@@ -3091,7 +3104,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃XC40": {
   "group": "geely",
@@ -3104,7 +3117,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星越L": {
   "group": "geely",
@@ -3119,7 +3132,7 @@
    4770
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|路特斯EMEYA": {
   "group": "geely",
@@ -3132,7 +3145,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极氪MIX": {
   "group": "geely",
@@ -3145,7 +3158,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃ES90": {
   "group": "geely",
@@ -3158,7 +3171,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|芭蕾猫": {
   "group": "gwm",
@@ -3171,7 +3184,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|大狗PLUS": {
   "group": "gwm",
@@ -3184,7 +3197,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|欧拉IQ": {
   "group": "gwm",
@@ -3197,7 +3210,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想L6": {
   "group": "liauto",
@@ -3212,7 +3225,7 @@
    4925
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想I8": {
   "group": "liauto",
@@ -3225,7 +3238,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通MIFA9": {
   "group": "saic",
@@ -3238,7 +3251,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣光EV": {
   "group": "saic",
@@ -3253,7 +3266,7 @@
    4490
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|缤果S": {
   "group": "saic",
@@ -3266,7 +3279,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海狮07EV": {
   "group": "byd",
@@ -3279,7 +3292,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|豹8": {
   "group": "byd",
@@ -3292,7 +3305,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海狮07": {
   "group": "byd",
@@ -3305,7 +3318,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势N8L": {
   "group": "byd",
@@ -3318,7 +3331,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|海豹06GT": {
   "group": "byd",
@@ -3331,7 +3344,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|UNI-K": {
   "group": "changan",
@@ -3344,7 +3357,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安CS75PLUS": {
   "group": "changan",
@@ -3357,7 +3370,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔6": {
   "group": "changan",
@@ -3370,7 +3383,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|启源A05L": {
   "group": "changan",
@@ -3383,7 +3396,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|奇瑞EC1": {
   "group": "chery",
@@ -3396,7 +3409,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|大圣": {
   "group": "chery",
@@ -3409,7 +3422,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|山海L7C-DM": {
   "group": "chery",
@@ -3422,7 +3435,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T10C-DM": {
   "group": "chery",
@@ -3435,7 +3448,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|TIGGO9C-DM": {
   "group": "chery",
@@ -3448,7 +3461,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|iCAR03T": {
   "group": "chery",
@@ -3461,7 +3474,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云A8L": {
   "group": "chery",
@@ -3476,7 +3489,7 @@
    4780
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T8C-DM": {
   "group": "chery",
@@ -3489,7 +3502,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|旅行者": {
   "group": "chery",
@@ -3502,7 +3515,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安AIONSPLUS": {
   "group": "gac",
@@ -3515,7 +3528,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|合创A06": {
   "group": "gac",
@@ -3528,7 +3541,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|传祺M8": {
   "group": "gac",
@@ -3541,7 +3554,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "gac|传祺S7": {
+  "group": "gac",
+  "series": "传祺S7",
+  "len": 4895.0,
+  "wb": 2875.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8849.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "gac|昊铂S600": {
   "group": "gac",
@@ -3554,7 +3580,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|启境GT7": {
   "group": "gac",
@@ -3567,7 +3593,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|枫叶60S": {
   "group": "geely",
@@ -3580,7 +3606,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|09PHEV": {
   "group": "geely",
@@ -3593,7 +3619,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利L7": {
   "group": "geely",
@@ -3606,7 +3632,7 @@
   "note": "银河L7 4710×1905×1685",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克07": {
   "group": "geely",
@@ -3621,7 +3647,7 @@
    4866
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|远程V7E": {
   "group": "geely",
@@ -3634,7 +3660,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星舰7EV": {
   "group": "geely",
@@ -3647,7 +3673,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|星舰7EF": {
   "group": "geely",
@@ -3660,7 +3686,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利TT": {
   "group": "geely",
@@ -3673,7 +3699,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|圆梦": {
   "group": "gwm",
@@ -3686,7 +3712,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|神兽": {
   "group": "gwm",
@@ -3699,7 +3725,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|枭龙": {
   "group": "gwm",
@@ -3714,7 +3740,7 @@
    4758
   ],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|哈弗H10": {
   "group": "gwm",
@@ -3727,7 +3753,7 @@
   "note": "HX=H10双名；5070×4全库一致；2026新车型公开资料少",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己L7": {
   "group": "saic",
@@ -3740,7 +3766,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通MIFA7": {
   "group": "saic",
@@ -3753,7 +3779,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通EV70": {
   "group": "saic",
@@ -3766,7 +3792,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通MILA": {
   "group": "saic",
@@ -3779,7 +3805,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|飞凡RC7": {
   "group": "saic",
@@ -3792,7 +3818,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|云海": {
   "group": "saic",
@@ -3807,7 +3833,7 @@
    4541
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|之光EV": {
   "group": "saic",
@@ -3820,7 +3846,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|名爵MG4X": {
   "group": "saic",
@@ -3833,7 +3859,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|比亚迪M3": {
   "group": "byd",
@@ -3846,7 +3872,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|仰望U9": {
   "group": "byd",
@@ -3859,7 +3885,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋": {
   "group": "byd",
@@ -3872,7 +3898,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|夏": {
   "group": "byd",
@@ -3885,7 +3911,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|大汉": {
   "group": "byd",
@@ -3898,7 +3924,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|腾势Z": {
   "group": "byd",
@@ -3913,7 +3939,20 @@
    4780
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "byd|方程S": {
+  "group": "byd",
+  "series": "方程S",
+  "len": 5060.0,
+  "wb": 2960.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8596.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "byd|钛9": {
   "group": "byd",
@@ -3926,7 +3965,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|宋LGT": {
   "group": "byd",
@@ -3939,7 +3978,7 @@
   "note": "宋L GT 4840×1950×1560",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|奔奔E-STAR": {
   "group": "changan",
@@ -3952,7 +3991,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安CS55PLUS": {
   "group": "changan",
@@ -3968,7 +4007,7 @@
    4515
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安C798": {
   "group": "changan",
@@ -3981,7 +4020,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安L06": {
   "group": "changan",
@@ -3994,7 +4033,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|UNI-Z": {
   "group": "changan",
@@ -4007,7 +4046,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔06T": {
   "group": "changan",
@@ -4020,7 +4059,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|无界PRO": {
   "group": "chery",
@@ -4033,7 +4072,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|开瑞E5": {
   "group": "chery",
@@ -4046,7 +4085,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|ARRIZO8C-DM": {
   "group": "chery",
@@ -4059,7 +4098,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|iCARV25": {
   "group": "chery",
@@ -4072,7 +4111,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|ARRIZO5E": {
   "group": "chery",
@@ -4085,7 +4124,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|TIGGOE": {
   "group": "chery",
@@ -4098,7 +4137,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安SPIO": {
   "group": "gac",
@@ -4111,7 +4150,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|传祺ES9": {
   "group": "gac",
@@ -4124,20 +4163,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "gac|向往S7": {
-  "group": "gac",
-  "series": "向往S7",
-  "len": 4900.0,
-  "wb": 2880.0,
-  "conf": "B",
-  "src": "汽车之家在售",
-  "url": "https://car.autohome.com.cn/config/series/7928.html",
-  "note": "",
-  "alts": [],
-  "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|埃安YPLUS": {
   "group": "gac",
@@ -4150,7 +4176,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|越7": {
   "group": "gac",
@@ -4165,7 +4191,7 @@
    5045
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|启境GX7": {
   "group": "gac",
@@ -4178,20 +4204,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
- },
- "gac|传祺S7": {
-  "group": "gac",
-  "series": "传祺S7",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
-  "note": "",
-  "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|嘉际": {
   "group": "geely",
@@ -4204,7 +4217,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|英伦TX": {
   "group": "geely",
@@ -4217,7 +4230,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|博瑞": {
   "group": "geely",
@@ -4230,7 +4243,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克09": {
   "group": "geely",
@@ -4243,7 +4256,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|XC60T8": {
   "group": "geely",
@@ -4256,7 +4269,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃S60T8": {
   "group": "geely",
@@ -4269,7 +4282,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克06": {
   "group": "geely",
@@ -4282,7 +4295,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|极星4": {
   "group": "geely",
@@ -4295,7 +4308,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃EX30": {
   "group": "geely",
@@ -4308,7 +4321,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克Z20": {
   "group": "geely",
@@ -4321,7 +4334,7 @@
   "note": "Z20 4460(后继领克20 4495)；补种子URL证据",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克900": {
   "group": "geely",
@@ -4336,7 +4349,7 @@
    5280
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃XC70": {
   "group": "geely",
@@ -4349,7 +4362,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|豪越R7": {
   "group": "geely",
@@ -4362,7 +4375,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利M7": {
   "group": "geely",
@@ -4375,7 +4388,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|远程M7E": {
   "group": "geely",
@@ -4388,7 +4401,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|战舰700": {
   "group": "geely",
@@ -4401,7 +4414,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利FY11": {
   "group": "geely",
@@ -4414,7 +4427,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|玛奇朵PHEV": {
   "group": "gwm",
@@ -4427,7 +4440,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|朋克猫": {
   "group": "gwm",
@@ -4440,7 +4453,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|机甲龙": {
   "group": "gwm",
@@ -4453,7 +4466,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|魏牌V9X": {
   "group": "gwm",
@@ -4468,7 +4481,7 @@
    5299
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|魏牌V9": {
   "group": "gwm",
@@ -4483,7 +4496,7 @@
    5299
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|欧拉ORA7": {
   "group": "gwm",
@@ -4496,7 +4509,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|蔚来ES8": {
   "group": "nio",
@@ -4511,7 +4524,7 @@
    5099
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|蔚来ES6": {
   "group": "nio",
@@ -4524,7 +4537,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣威ERX5": {
   "group": "saic",
@@ -4537,7 +4550,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|木兰": {
   "group": "saic",
@@ -4550,7 +4563,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|征程EV": {
   "group": "saic",
@@ -4563,7 +4576,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通MIFA6": {
   "group": "saic",
@@ -4576,7 +4589,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|CYBERSTER": {
   "group": "saic",
@@ -4589,7 +4602,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣威D5X": {
   "group": "saic",
@@ -4602,7 +4615,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|G50MAXPHEV": {
   "group": "saic",
@@ -4615,7 +4628,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|名爵MG4EV": {
   "group": "saic",
@@ -4630,7 +4643,7 @@
    4287
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|享境S9": {
   "group": "saic",
@@ -4643,7 +4656,7 @@
   "note": "公开名华境S 5235×1999×1800；公告5250为公示值",
   "alts": [],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|智己LS8": {
   "group": "saic",
@@ -4656,7 +4669,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|星光L": {
   "group": "saic",
@@ -4669,7 +4682,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|名爵MG07": {
   "group": "saic",
@@ -4682,7 +4695,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|家越07": {
   "group": "saic",
@@ -4695,7 +4708,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|扬光L": {
   "group": "saic",
@@ -4708,7 +4721,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏G7": {
   "group": "xpeng",
@@ -4723,7 +4736,7 @@
    4892
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏L03": {
   "group": "xpeng",
@@ -4736,7 +4749,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xpeng|小鹏L05": {
   "group": "xpeng",
@@ -4749,7 +4762,33 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "byd|领汇E5": {
+  "group": "byd",
+  "series": "领汇E5",
+  "len": 4805.0,
+  "wb": 2718.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8525.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
+ },
+ "byd|领汇E9": {
+  "group": "byd",
+  "series": "领汇E9",
+  "len": 4995.0,
+  "wb": 2920.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/8523.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "byd|领汇M9": {
   "group": "byd",
@@ -4762,7 +4801,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "byd|方程SGT": {
+  "group": "byd",
+  "series": "方程SGT",
+  "len": null,
+  "wb": null,
+  "conf": null,
+  "src": "未核定",
+  "url": null,
+  "note": "",
+  "alts": [],
+  "cross": "无值",
+  "verified": "2026-11-28"
  },
  "byd|腾势Z9S": {
   "group": "byd",
@@ -4775,7 +4827,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|阿维塔T09": {
   "group": "changan",
@@ -4788,7 +4840,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|向往M8": {
   "group": "gac",
@@ -4804,7 +4856,20 @@
    5251
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "gac|向往S7": {
+  "group": "gac",
+  "series": "向往S7",
+  "len": 4900.0,
+  "wb": 2880.0,
+  "conf": "B",
+  "src": "汽车之家在售",
+  "url": "https://car.autohome.com.cn/config/series/7928.html",
+  "note": "",
+  "alts": [],
+  "cross": "一致",
+  "verified": "2026-11-28"
  },
  "gac|埃安RAY7": {
   "group": "gac",
@@ -4817,7 +4882,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|#6": {
   "group": "geely",
@@ -4830,7 +4895,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克20": {
   "group": "geely",
@@ -4845,7 +4910,7 @@
    4460
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克07GT": {
   "group": "geely",
@@ -4860,7 +4925,7 @@
    4866
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|吉利M8": {
   "group": "geely",
@@ -4873,7 +4938,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|领克900L": {
   "group": "geely",
@@ -4886,7 +4951,20 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
+ },
+ "gwm|高山7": {
+  "group": "gwm",
+  "series": "高山7",
+  "len": null,
+  "wb": null,
+  "conf": null,
+  "src": "未核定",
+  "url": null,
+  "note": "",
+  "alts": [],
+  "cross": "无值",
+  "verified": "2026-11-28"
  },
  "gwm|长城ORA5": {
   "group": "gwm",
@@ -4899,7 +4977,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "liauto|理想I9": {
   "group": "liauto",
@@ -4912,7 +4990,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|缤果PRO": {
   "group": "saic",
@@ -4925,7 +5003,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|星光M": {
   "group": "saic",
@@ -4938,7 +5016,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xiaomi|澎程N70": {
   "group": "xiaomi",
@@ -4951,7 +5029,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "byd|领汇E3": {
   "group": "byd",
@@ -4964,7 +5042,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|长安Q06R": {
   "group": "changan",
@@ -4977,7 +5055,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "changan|东风风神": {
   "group": "changan",
@@ -4990,7 +5068,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|风云T7": {
   "group": "chery",
@@ -5003,7 +5081,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "chery|ARRIZO7CDM": {
   "group": "chery",
@@ -5016,7 +5094,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|昊铂A800": {
   "group": "gac",
@@ -5029,7 +5107,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gac|向往E8": {
   "group": "gac",
@@ -5042,7 +5120,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|路特斯FORME": {
   "group": "geely",
@@ -5055,20 +5133,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
- },
- "geely|星耀8EMI": {
-  "group": "geely",
-  "series": "星耀8EMI",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
-  "note": "",
-  "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|沃尔沃XC60": {
   "group": "geely",
@@ -5081,7 +5146,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|精灵#2": {
   "group": "geely",
@@ -5096,7 +5161,7 @@
    2751
   ],
   "cross": "人工仲裁",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "geely|远程M8E": {
   "group": "geely",
@@ -5109,11 +5174,11 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
- "gwm|高山7": {
-  "group": "gwm",
-  "series": "高山7",
+ "geely|甲醇插电式混合动力运动型乘用车": {
+  "group": "geely",
+  "series": "甲醇插电式混合动力运动型乘用车",
   "len": null,
   "wb": null,
   "conf": null,
@@ -5122,20 +5187,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
- },
- "gwm|魏派高山7": {
-  "group": "gwm",
-  "series": "魏派高山7",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
-  "note": "",
-  "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|猛龙PLUS": {
   "group": "gwm",
@@ -5148,7 +5200,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|高山9": {
   "group": "gwm",
@@ -5161,7 +5213,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "nio|蔚来ES9": {
   "group": "nio",
@@ -5174,7 +5226,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|大通TF7": {
   "group": "saic",
@@ -5187,7 +5239,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣光": {
   "group": "saic",
@@ -5204,7 +5256,7 @@
    5055
   ],
   "cross": "分歧",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "saic|荣光L": {
   "group": "saic",
@@ -5217,20 +5269,7 @@
   "note": "",
   "alts": [],
   "cross": "无值",
-  "verified": "2026-10-25"
- },
- "xiaomi|小米YU7GT": {
-  "group": "xiaomi",
-  "series": "小米YU7GT",
-  "len": null,
-  "wb": null,
-  "conf": null,
-  "src": "未核定",
-  "url": null,
-  "note": "",
-  "alts": [],
-  "cross": "无值",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "xiaomi|澎程N90": {
   "group": "xiaomi",
@@ -5243,7 +5282,7 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  },
  "gwm|长城700": {
   "group": "gwm",
@@ -5256,6 +5295,6 @@
   "note": "",
   "alts": [],
   "cross": "一致",
-  "verified": "2026-10-25"
+  "verified": "2026-11-28"
  }
 }

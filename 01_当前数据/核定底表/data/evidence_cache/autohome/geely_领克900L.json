@@ -1,8 +1,26 @@
 {
- "status": "no_candidate",
- "queries": [
-  "领克900L",
-  "领克领克900L"
+ "status": "ok",
+ "seriesid": 8861,
+ "ah_key": "领克900L",
+ "ah_name": "领克900L",
+ "n_on": 0,
+ "n_off": 4,
+ "url": "https://car.autohome.com.cn/config/series/8861.html",
+ "dims": [
+  {
+   "spec": "2027款 320长续航Halo",
+   "len": 5280.0,
+   "wb": 3170.0,
+   "width": 1999.0,
+   "height": 1810.0
+  },
+  {
+   "spec": "2027款 320长续航Ultra",
+   "len": 5280.0,
+   "wb": 3170.0,
+   "width": 1999.0,
+   "height": 1810.0
+  }
  ],
  "group": "geely",
  "series": "领克900L",

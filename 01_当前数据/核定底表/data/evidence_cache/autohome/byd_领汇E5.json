@@ -1,0 +1,35 @@
+{
+ "status": "ok",
+ "seriesid": 8525,
+ "ah_key": "领汇e5",
+ "ah_name": "领汇e5",
+ "n_on": 5,
+ "n_off": 0,
+ "url": "https://car.autohome.com.cn/config/series/8525.html",
+ "dims": [
+  {
+   "spec": "2026款 450 畅行版",
+   "len": 4805.0,
+   "wb": 2718.0,
+   "width": 1837.0,
+   "height": 1530.0
+  },
+  {
+   "spec": "2026款 530 舒享版",
+   "len": 4805.0,
+   "wb": 2718.0,
+   "width": 1837.0,
+   "height": 1530.0
+  },
+  {
+   "spec": "2026款 450 出租版",
+   "len": 4805.0,
+   "wb": 2718.0,
+   "width": 1837.0,
+   "height": 1530.0
+  }
+ ],
+ "group": "byd",
+ "series": "领汇E5",
+ "tier": "T3"
+}

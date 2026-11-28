@@ -1,8 +1,19 @@
 {
- "status": "no_candidate",
- "queries": [
-  "传祺S7",
-  "传祺传祺S7"
+ "status": "ok",
+ "seriesid": 8849,
+ "ah_key": "传祺S7",
+ "ah_name": "传祺S7",
+ "n_on": 0,
+ "n_off": 1,
+ "url": "https://car.autohome.com.cn/config/series/8849.html",
+ "dims": [
+  {
+   "spec": "2027款 基本型",
+   "len": 4895.0,
+   "wb": 2875.0,
+   "width": 1950.0,
+   "height": 1780.0
+  }
  ],
  "group": "gac",
  "series": "传祺S7",

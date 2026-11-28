@@ -1,0 +1,258 @@
+Parsing saved 414 list pages...
+  b414_list_p1.html: rows=100
+  b414_list_p10.html: rows=100
+  b414_list_p11.html: rows=100
+  b414_list_p12.html: rows=100
+  b414_list_p13.html: rows=76
+  b414_list_p2.html: rows=100
+  b414_list_p3.html: rows=100
+  b414_list_p4.html: rows=100
+  b414_list_p5.html: rows=100
+  b414_list_p6.html: rows=100
+  b414_list_p7.html: rows=100
+  b414_list_p8.html: rows=100
+  b414_list_p9.html: rows=100
+  total rows = 1276
+  NEV passenger rows = 119
+    - ZN2030WBFPHEVC | 插电式混合动力越野乘用车 | 郑州日产汽车有限公司 | 日产(NISSAN)牌
+    - FZ6430BEVA10E | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - FZ6430BEVA10G | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - FZ7000BEVA05F | 纯电动轿车 | 零跑汽车有限公司 | 零跑牌
+    - FZ6430BEVA10F | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - FZ7000BEVA05E | 纯电动轿车 | 零跑汽车有限公司 | 零跑牌
+    - HQ6471DCHEV107M | 甲醇插电式混合动力运动型乘用车 | 浙江豪情汽车制造有限公司 | 吉利牌
+    - ZN2030WBFPHEVB | 插电式混合动力越野乘用车 | 郑州日产汽车有限公司 | 日产(NISSAN)牌
+    - SQR7001BEVM1FA | 纯电动轿车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - JL7001BEV110 | 纯电动轿车 | 浙江豪情汽车制造有限公司 | 精灵(smart)牌
+    - SQR6486CHEVT1J4 | 插电式混合动力多用途乘用车 | 奇瑞汽车股份有限公司 | 捷途牌
+    - SAL7001AC01ABEV | 纯电动轿车 | 光束汽车有限公司 | 光束(MINI)牌
+    - FZ6520BEVWD11D | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - SQR6500BEVEHYB | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 智界牌
+    - JX6460EUHBEV | 换电式纯电动多用途乘用车 | 江西江铃集团新能源汽车有限公司 | 羿驰牌
+    - EQ6533VBEVB | 纯电动多用途乘用车 | 东风汽车股份有限公司 | 东风牌
+    - EQ6533VLBEVB | 纯电动多用途乘用车 | 东风汽车股份有限公司 | 东风牌
+    - FZ6530REEVWD19G | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - FZ6530REEVWD19K | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - CSA6516BFSHEV1 | 插电式增程混合动力运动型乘用车 | 上海汽车集团股份有限公司 | 尚界牌
+    - EQ6531AB5F2BEV | 纯电动多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+    - AHC6510SHEVX0D | 插电式增程混合动力多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - NJL6470BEV3 | 纯电动多用途乘用车 | 南京金龙客车制造有限公司 | 创维牌
+    - HSE6460BEVM3E | 纯电动多用途乘用车 | 河南森源电动汽车有限公司 | 埃尚牌
+    - SH6532T1BEV-8 | 纯电动多用途乘用车 | 上汽大通汽车有限公司 | 大通牌
+    - ZN6460VAEPHEV | 插电式混合动力运动型乘用车 | 郑州日产汽车有限公司 | 日产(NISSAN)牌
+    - BJ6496VLBEV | 纯电动运动型乘用车 | 北京奔驰汽车有限公司 | 梅赛德斯-奔驰(Mercedes-Ben...
+    - CC6531BD23FPHEV | 插电式混合动力多用途乘用车 | 长城汽车股份有限公司 | 魏牌牌
+    - CSA7156TFCHEV1 | 插电式混合动力轿车 | 上海汽车集团股份有限公司 | 名爵牌
+    - BYD7003ASBEV2 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - BYD7003ASBEV1 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - ZN6460V1EPHEV | 插电式混合动力运动型乘用车 | 郑州日产汽车有限公司 | 日产(NISSAN)牌
+    - HQ6471BEV105 | 纯电动多用途乘用车 | 浙江豪情汽车制造有限公司 | 吉利牌
+    - MR6511BEV100 | 纯电动多用途乘用车 | 浙江吉利汽车有限公司 | 极氪牌
+    - BJ6480A50SEV | 换电式纯电动多用途乘用车 | 北汽蓝谷麦格纳汽车有限公司 | 极狐(ARCFOX)牌
+    - SQR6486CHEVT1J5 | 插电式混合动力多用途乘用车 | 奇瑞汽车股份有限公司 | 捷途牌
+    - AHC6510BEVX0B | 纯电动多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - BJ6500C311BEV | 纯电动多用途乘用车 | 北京汽车股份有限公司 | 北京牌
+    - FZ6520REEVWD11A | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - FZ6520BEVWD11C | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - AHC6510BEVX0D | 纯电动多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - AHC6510BEVX0C | 纯电动多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - SQR7000BEVE03C | 纯电动轿车 | 奇瑞汽车股份有限公司 | 星途牌
+    - SQR6440BEVT13T | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - FZ6520REEVWD11B | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BJ6500C31SEV | 换电式纯电动多用途乘用车 | 北京汽车股份有限公司 | 北京牌
+    - CSA7006TBEV2 | 纯电动轿车 | 上海汽车集团股份有限公司 | 名爵牌
+    - SQR6440BEVT13T1 | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - XMA7001MBEVA8 | 纯电动轿车 | 小米汽车科技有限公司 | 小米牌
+    - BJ6500C314RPHEV | 插电式混合动力多用途乘用车 | 北京汽车股份有限公司 | 北京牌
+    - BJ6500A60SEV | 换电式纯电动多用途乘用车 | 北汽蓝谷麦格纳汽车有限公司 | 极狐(ARCFOX)牌
+    - BJ6500A607BEV | 纯电动多用途乘用车 | 北汽蓝谷麦格纳汽车有限公司 | 极狐(ARCFOX)牌
+    - FZ6530REEVWD99D | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BJ6500A606BEV | 纯电动多用途乘用车 | 北汽蓝谷麦格纳汽车有限公司 | 极狐(ARCFOX)牌
+    - FZ6530BEVWD99C | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BH7151SHEVDCAS | 插电式增程混合动力轿车 | 北京现代汽车有限公司 | 北京现代牌
+    - CSA7006TBEV3 | 纯电动轿车 | 上海汽车集团股份有限公司 | 名爵牌
+    - BMW6517BMBEV | 纯电动多用途乘用车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - BJ7001A51SEV | 换电式纯电动轿车 | 北汽蓝谷麦格纳汽车有限公司 | 极狐(ARCFOX)牌
+    - SAL7001AC00ABEV | 纯电动轿车 | 光束汽车有限公司 | 光束(MINI)牌
+    - EQ6531AB5F2PHEV | 插电式混合动力多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+    - FZ6530BEVWD19J | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BMW6517AMBEV | 纯电动多用途乘用车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - SQR6500BEVEHX8 | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 智界牌
+    - FZ6530BEVWD19H | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - SQR6460BEVT1ED | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - HSE7001BEVG5C | 纯电动轿车 | 河南森源电动汽车有限公司 | 埃尚牌
+    - SQR6460BEVT1Q2 | 纯电动多用途乘用车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - GTM64616MGBEV | 纯电动多用途乘用车 | 广汽丰田汽车有限公司 | 丰田(TOYOTA)牌
+    - GTM64616PFBEV | 纯电动多用途乘用车 | 广汽丰田汽车有限公司 | 丰田(TOYOTA)牌
+    - GTM64616HGBEV | 纯电动多用途乘用车 | 广汽丰田汽车有限公司 | 丰田(TOYOTA)牌
+    - GTM64616LGBEV | 纯电动多用途乘用车 | 广汽丰田汽车有限公司 | 丰田(TOYOTA)牌
+    - BMW6495BBBEV | 纯电动多用途乘用车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - BYD7000BVBEV7 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - BMW6495CBBEV | 纯电动多用途乘用车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - FZ6510REEVWC19C | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - DFL7150NAPA2PHEV | 插电式混合动力轿车 | 东风汽车有限公司 | 东风日产牌
+    - DFL7150NAPA1PHEV | 插电式混合动力轿车 | 东风汽车有限公司 | 东风日产牌
+    - SQR6481CHEVT287 | 插电式混合动力多用途乘用车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - JKC6470B0C5BEV | 纯电动多用途乘用车 | 鑫源汽车有限公司 | 鑫源牌
+    - SVW651211CRV | 插电式增程混合动力多用途乘用车 | 上汽大众汽车有限公司 | 奥迪(AUDI)牌
+    - FZ6500REEVWC11LB | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BMW6495ACBEV | 纯电动多用途乘用车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - CC6500DL01HCBEV | 纯电动多用途乘用车 | 长城汽车股份有限公司 | 魏牌牌
+    - DFM7005S1F0BEV | 纯电动轿车 | 东风汽车集团有限公司 | 东风牌
+    - BJ7000T66WBEV | 纯电动轿车 | 北京汽车股份有限公司 | 北京牌
+    - CSA7005TBEV3 | 纯电动轿车 | 上海汽车集团股份有限公司 | 名爵牌
+    - FZ6500BEVC11LA | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - EQ6522AE5F2PHEV | 插电式混合动力多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+    - ZN6480VAEPHEVE | 插电式混合动力运动型乘用车 | 郑州日产汽车有限公司 | 日产(NISSAN)牌
+    - BJ6500K70RSHEV | 插电式增程混合动力运动型乘用车 | 北京汽车集团越野车有限公司 | 北京牌
+    - BYD7000AXBEV4 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - AHC6510BEVX0A | 纯电动多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - FZ6510REEVWC19A | 插电式增程混合动力多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - BYD7000AXBEV5 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - BYD7000BVBEV6 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - AHC6510SHEVX0E | 插电式增程混合动力多用途乘用车 | 广汽埃安新能源汽车股份有限公司 | 启境牌
+    - CSA6485RBEV3 | 纯电动运动型乘用车 | 上海汽车集团股份有限公司 | 荣威牌
+    - BJ6500K701RSHEV | 插电式增程混合动力运动型乘用车 | 北京汽车集团越野车有限公司 | 北京牌
+    - CSA6516BFSHEV2 | 插电式增程混合动力运动型乘用车 | 上海汽车集团股份有限公司 | 尚界牌
+    - SQR6482CHEVT1N1 | 插电式混合动力多用途乘用车 | 奇瑞汽车股份有限公司 | 捷途牌
+    - SC6530AAAABEV | 纯电动运动型乘用车 | 重庆长安汽车股份有限公司 | 阿维塔（AVATR）牌
+    - SAL7001AB00ABEV | 纯电动轿车 | 光束汽车有限公司 | 光束(MINI)牌
+    - SKE6502DBEVR1 | 纯电动多用途乘用车 | 赛力斯汽车有限公司 | 赛豆牌
+    - YZ6540BEV | 纯电动多用途乘用车 | 重汽(重庆)轻型汽车有限公司 | 渝州牌
+    - YZ6511BEV | 纯电动多用途乘用车 | 重汽(重庆)轻型汽车有限公司 | 渝州牌
+    - FZ6510BEVC19B | 纯电动多用途乘用车 | 零跑汽车有限公司 | 零跑牌
+    - EQ7000AC1F1BEV | 纯电动轿车 | 东风汽车集团有限公司 | 岚图牌
+    - BMW7000BCBEV | 纯电动轿车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - BMW7000BBBEV | 纯电动轿车 | 华晨宝马汽车有限公司 | 宝马(BMW)牌
+    - DFM7001S1F9BEV | 纯电动轿车 | 东风汽车集团有限公司 | 东风牌
+    - SC7150AABF6HEV | 插电式混合动力轿车 | 重庆铃耀汽车有限公司 | 长安牌
+    - BYD7000AXBEV1 | 纯电动轿车 | 比亚迪汽车工业有限公司 | 比亚迪牌
+    - BH7150SHEVDCAS | 插电式增程混合动力轿车 | 北京现代汽车有限公司 | 北京现代牌
+    - SC7150AABG6HEV | 插电式混合动力轿车 | 重庆铃耀汽车有限公司 | 长安牌
+    - EQ6530AH5F2PHEV | 插电式混合动力多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+    - SQR7000BEVM1FA | 纯电动轿车 | 奇瑞汽车股份有限公司 | 奇瑞牌
+    - EQ6530AH5F2BEV | 纯电动多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+    - EQ6531AH5F2PHEV | 插电式混合动力多用途乘用车 | 东风汽车集团有限公司 | 岚图牌
+Enriching details...
+  414 detail 1/119 ZN2030WBFPHEVC
+  414 detail 2/119 FZ6430BEVA10E
+  414 detail 3/119 FZ6430BEVA10G
+  414 detail 4/119 FZ7000BEVA05F
+  414 detail 5/119 FZ6430BEVA10F
+  414 detail 6/119 FZ7000BEVA05E
+  414 detail 7/119 HQ6471DCHEV107M
+  414 detail 8/119 ZN2030WBFPHEVB
+  414 detail 9/119 SQR7001BEVM1FA
+  414 detail 10/119 JL7001BEV110
+  414 detail 11/119 SQR6486CHEVT1J4
+  414 detail 12/119 SAL7001AC01ABEV
+  414 detail 13/119 FZ6520BEVWD11D
+  414 detail 14/119 SQR6500BEVEHYB
+  414 detail 15/119 JX6460EUHBEV
+  414 detail 16/119 EQ6533VBEVB
+  414 detail 17/119 EQ6533VLBEVB
+  414 detail 18/119 FZ6530REEVWD19G
+  414 detail 19/119 FZ6530REEVWD19K
+  414 detail 20/119 CSA6516BFSHEV1
+  414 detail 21/119 EQ6531AB5F2BEV
+  414 detail 22/119 AHC6510SHEVX0D
+  414 detail 23/119 NJL6470BEV3
+  414 detail 24/119 HSE6460BEVM3E
+  414 detail 25/119 SH6532T1BEV-8
+  414 detail 26/119 ZN6460VAEPHEV
+  414 detail 27/119 BJ6496VLBEV
+  414 detail 28/119 CC6531BD23FPHEV
+  414 detail 29/119 CSA7156TFCHEV1
+  414 detail 30/119 BYD7003ASBEV2
+  414 detail 31/119 BYD7003ASBEV1
+  414 detail 32/119 ZN6460V1EPHEV
+  414 detail 33/119 HQ6471BEV105
+  414 detail 34/119 MR6511BEV100
+  414 detail 35/119 BJ6480A50SEV
+  414 detail 36/119 SQR6486CHEVT1J5
+  414 detail 37/119 AHC6510BEVX0B
+  414 detail 38/119 BJ6500C311BEV
+  414 detail 39/119 FZ6520REEVWD11A
+  414 detail 40/119 FZ6520BEVWD11C
+  414 detail 41/119 AHC6510BEVX0D
+  414 detail 42/119 AHC6510BEVX0C
+  414 detail 43/119 SQR7000BEVE03C
+  414 detail 44/119 SQR6440BEVT13T
+  414 detail 45/119 FZ6520REEVWD11B
+  414 detail 46/119 BJ6500C31SEV
+  414 detail 47/119 CSA7006TBEV2
+  414 detail 48/119 SQR6440BEVT13T1
+  414 detail 49/119 XMA7001MBEVA8
+  414 detail 50/119 BJ6500C314RPHEV
+  414 detail 51/119 BJ6500A60SEV
+  414 detail 52/119 BJ6500A607BEV
+  414 detail 53/119 FZ6530REEVWD99D
+  414 detail 54/119 BJ6500A606BEV
+  414 detail 55/119 FZ6530BEVWD99C
+  414 detail 56/119 BH7151SHEVDCAS
+  414 detail 57/119 CSA7006TBEV3
+  414 detail 58/119 BMW6517BMBEV
+  414 detail 59/119 BJ7001A51SEV
+  414 detail 60/119 SAL7001AC00ABEV
+  414 detail 61/119 EQ6531AB5F2PHEV
+  414 detail 62/119 FZ6530BEVWD19J
+  414 detail 63/119 BMW6517AMBEV
+  414 detail 64/119 SQR6500BEVEHX8
+  414 detail 65/119 FZ6530BEVWD19H
+  414 detail 66/119 SQR6460BEVT1ED
+  414 detail 67/119 HSE7001BEVG5C
+  414 detail 68/119 SQR6460BEVT1Q2
+  414 detail 69/119 GTM64616MGBEV
+  414 detail 70/119 GTM64616PFBEV
+  414 detail 71/119 GTM64616HGBEV
+  414 detail 72/119 GTM64616LGBEV
+  414 detail 73/119 BMW6495BBBEV
+  414 detail 74/119 BYD7000BVBEV7
+  414 detail 75/119 BMW6495CBBEV
+  414 detail 76/119 FZ6510REEVWC19C
+  414 detail 77/119 DFL7150NAPA2PHEV
+  414 detail 78/119 DFL7150NAPA1PHEV
+  414 detail 79/119 SQR6481CHEVT287
+  414 detail 80/119 JKC6470B0C5BEV
+  414 detail 81/119 SVW651211CRV
+  414 detail 82/119 FZ6500REEVWC11LB
+  414 detail 83/119 BMW6495ACBEV
+  414 detail 84/119 CC6500DL01HCBEV
+  414 detail 85/119 DFM7005S1F0BEV
+  414 detail 86/119 BJ7000T66WBEV
+  414 detail 87/119 CSA7005TBEV3
+  414 detail 88/119 FZ6500BEVC11LA
+  414 detail 89/119 EQ6522AE5F2PHEV
+  414 detail 90/119 ZN6480VAEPHEVE
+  414 detail 91/119 BJ6500K70RSHEV
+  414 detail 92/119 BYD7000AXBEV4
+  414 detail 93/119 AHC6510BEVX0A
+  414 detail 94/119 FZ6510REEVWC19A
+  414 detail 95/119 BYD7000AXBEV5
+  414 detail 96/119 BYD7000BVBEV6
+  414 detail 97/119 AHC6510SHEVX0E
+  414 detail 98/119 CSA6485RBEV3
+  414 detail 99/119 BJ6500K701RSHEV
+  414 detail 100/119 CSA6516BFSHEV2
+  414 detail 101/119 SQR6482CHEVT1N1
+  414 detail 102/119 SC6530AAAABEV
+  414 detail 103/119 SAL7001AB00ABEV
+  414 detail 104/119 SKE6502DBEVR1
+  414 detail 105/119 YZ6540BEV
+  414 detail 106/119 YZ6511BEV
+  414 detail 107/119 FZ6510BEVC19B
+  414 detail 108/119 EQ7000AC1F1BEV
+  414 detail 109/119 BMW7000BCBEV
+  414 detail 110/119 BMW7000BBBEV
+  414 detail 111/119 DFM7001S1F9BEV
+  414 detail 112/119 SC7150AABF6HEV
+  414 detail 113/119 BYD7000AXBEV1
+  414 detail 114/119 BH7150SHEVDCAS
+  414 detail 115/119 SC7150AABG6HEV
+  414 detail 116/119 EQ6530AH5F2PHEV
+  414 detail 117/119 SQR7000BEVM1FA
+  414 detail 118/119 EQ6530AH5F2BEV
+  414 detail 119/119 EQ6531AH5F2PHEV
+  details ok 119/119
+  tax93 PHEV rows = 29
+Wrote D:\#AI\00 Project\17 TA analysis\01-主仓库\TA-Analysis\06_自动化与工具\管线工作区\scan_412zs_414gs_20261128\data\list_414_all.json / list_414_nev_passenger.json / details_414.json

@@ -19,10 +19,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))          # ...\核定底表\sc
 BASE = os.path.dirname(HERE)                               # ...\核定底表
 DATA = os.path.join(BASE, 'data')
 
-SRC_XLSX = os.path.join(ROOT17, '01-主仓库', 'TA-Analysis',
-                        'NEV公告参数汇总表_合并版（341~412批）.xlsx')
-SCAN_DIR = os.path.join(ROOT17, '01-主仓库', 'TA-Analysis',
-                        '公告批次扫描_411-412_20261017')
+SRC_XLSX = os.path.join(ROOT17, '01-主仓库', 'TA-Analysis', '06_自动化与工具', '管线工作区',
+                        'NEV公告参数汇总表_合并版（341~412批）.xlsx')  # v4.9.47：底表随 00_交付总目录 重组迁入管线工作区
+SCAN_DIR = os.path.join(ROOT17, '01-主仓库', 'TA-Analysis', '06_自动化与工具', '管线工作区',
+                        '公告批次扫描_411-412_20261017')  # v4.9.47：随仓库重组迁移
 SCAN_XLSX = os.path.join(SCAN_DIR, 'outputs',
                          '01a147a8-938a-7ff3-a15c-94b7fcac7a5e',
                          '411-412公告NEV车型扫描底表.xlsx')

@@ -681,6 +681,65 @@
   "series": "护卫舰07",
   "tier": "T2"
  },
+ "byd|方程S": {
+  "status": "ok",
+  "seriesid": 8596,
+  "ah_key": "方程S",
+  "ah_name": "方程S",
+  "n_on": 9,
+  "n_off": 2,
+  "url": "https://car.autohome.com.cn/config/series/8596.html",
+  "dims": [
+   {
+    "spec": "2026款 730KM云辇C后驱版",
+    "len": 5060.0,
+    "wb": 2960.0,
+    "width": 1967.0,
+    "height": 1483.0
+   },
+   {
+    "spec": "2026款 SL",
+    "len": null,
+    "wb": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "spec": "2026款 S 基本型",
+    "len": null,
+    "wb": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "spec": "2026款 900KM云辇M后驱版",
+    "len": 5060.0,
+    "wb": 2960.0,
+    "width": 1967.0,
+    "height": 1483.0
+   },
+   {
+    "spec": "2026款 900KM云辇A后驱版",
+    "len": 5060.0,
+    "wb": 2960.0,
+    "width": 1967.0,
+    "height": 1458.0
+   }
+  ],
+  "group": "byd",
+  "series": "方程S",
+  "tier": "T2"
+ },
+ "byd|方程SGT": {
+  "status": "no_candidate",
+  "queries": [
+   "方程SGT",
+   "方程豹方程SGT"
+  ],
+  "group": "byd",
+  "series": "方程SGT",
+  "tier": "T3"
+ },
  "byd|比亚迪": {
   "status": "ok",
   "seriesid": 5499,
@@ -820,6 +879,41 @@
   "group": "byd",
   "series": "比亚迪E3",
   "tier": "T1"
+ },
+ "byd|比亚迪E7": {
+  "status": "ok",
+  "seriesid": 8015,
+  "ah_key": "比亚迪e7",
+  "ah_name": "比亚迪e7",
+  "n_on": 6,
+  "n_off": 0,
+  "url": "https://car.autohome.com.cn/config/series/8015.html",
+  "dims": [
+   {
+    "spec": "2025款 450智惠版",
+    "len": 4780.0,
+    "wb": 2820.0,
+    "width": 1900.0,
+    "height": 1515.0
+   },
+   {
+    "spec": "2025款 520智惠版",
+    "len": 4780.0,
+    "wb": 2820.0,
+    "width": 1900.0,
+    "height": 1515.0
+   },
+   {
+    "spec": "2025款 520智行版",
+    "len": 4780.0,
+    "wb": 2820.0,
+    "width": 1900.0,
+    "height": 1515.0
+   }
+  ],
+  "group": "byd",
+  "series": "比亚迪E7",
+  "tier": "T2"
  },
  "byd|比亚迪M3": {
   "status": "no_candidate",
@@ -2188,6 +2282,90 @@
   "series": "领汇E3",
   "tier": "T3"
  },
+ "byd|领汇E5": {
+  "status": "ok",
+  "seriesid": 8525,
+  "ah_key": "领汇e5",
+  "ah_name": "领汇e5",
+  "n_on": 5,
+  "n_off": 0,
+  "url": "https://car.autohome.com.cn/config/series/8525.html",
+  "dims": [
+   {
+    "spec": "2026款 450 畅行版",
+    "len": 4805.0,
+    "wb": 2718.0,
+    "width": 1837.0,
+    "height": 1530.0
+   },
+   {
+    "spec": "2026款 530 舒享版",
+    "len": 4805.0,
+    "wb": 2718.0,
+    "width": 1837.0,
+    "height": 1530.0
+   },
+   {
+    "spec": "2026款 450 出租版",
+    "len": 4805.0,
+    "wb": 2718.0,
+    "width": 1837.0,
+    "height": 1530.0
+   }
+  ],
+  "group": "byd",
+  "series": "领汇E5",
+  "tier": "T3"
+ },
+ "byd|领汇E9": {
+  "status": "ok",
+  "seriesid": 8523,
+  "ah_key": "领汇e9",
+  "ah_name": "领汇e9",
+  "n_on": 4,
+  "n_off": 2,
+  "url": "https://car.autohome.com.cn/config/series/8523.html",
+  "dims": [
+   {
+    "spec": "2026款 535豪华版",
+    "len": 4995.0,
+    "wb": 2920.0,
+    "width": 1940.0,
+    "height": 1495.0
+   },
+   {
+    "spec": "2026款 535豪华领航版",
+    "len": 4995.0,
+    "wb": 2920.0,
+    "width": 1940.0,
+    "height": 1495.0
+   },
+   {
+    "spec": "2026款 605闪充领航版",
+    "len": 4995.0,
+    "wb": 2920.0,
+    "width": 1940.0,
+    "height": 1495.0
+   },
+   {
+    "spec": "2026款 605闪充豪华版",
+    "len": 4995.0,
+    "wb": 2920.0,
+    "width": 1940.0,
+    "height": 1495.0
+   },
+   {
+    "spec": "2026款 605闪充旗舰版",
+    "len": 4995.0,
+    "wb": 2920.0,
+    "width": 1940.0,
+    "height": 1495.0
+   }
+  ],
+  "group": "byd",
+  "series": "领汇E9",
+  "tier": "T3"
+ },
  "byd|领汇M9": {
   "status": "ok",
   "seriesid": 8524,
@@ -2952,6 +3130,16 @@
   "group": "changan",
   "series": "深蓝S09",
   "tier": "T1"
+ },
+ "changan|深蓝S7": {
+  "status": "no_candidate",
+  "queries": [
+   "深蓝S7",
+   "长安深蓝S7"
+  ],
+  "group": "changan",
+  "series": "深蓝S7",
+  "tier": "T2"
  },
  "changan|深蓝SL03": {
   "status": "ok",
@@ -4932,7 +5120,14 @@
   "tier": "T1"
  },
  "chery|旅行者": {
-  "status": "err:URLError",
+  "status": "no_dims",
+  "seriesid": 5615,
+  "ah_key": "旅行者",
+  "ah_name": "旅行者",
+  "n_on": 0,
+  "n_off": 2,
+  "url": "https://car.autohome.com.cn/config/series/5615.html",
+  "dims": [],
   "group": "chery",
   "series": "旅行者",
   "tier": "T2"
@@ -5107,6 +5302,55 @@
   "group": "chery",
   "series": "智界RX",
   "tier": "T1"
+ },
+ "chery|智界S7": {
+  "status": "ok",
+  "seriesid": 7355,
+  "ah_key": "智界S7",
+  "ah_name": "智界S7",
+  "n_on": 6,
+  "n_off": 16,
+  "url": "https://car.autohome.com.cn/config/series/7355.html",
+  "dims": [
+   {
+    "spec": "2026款 Max (192线激光雷达）",
+    "len": 4971.0,
+    "wb": 2950.0,
+    "width": 1963.0,
+    "height": 1474.0
+   },
+   {
+    "spec": "2026款 改装版",
+    "len": null,
+    "wb": null,
+    "width": null,
+    "height": null
+   },
+   {
+    "spec": "2025款 705km Pro",
+    "len": 4971.0,
+    "wb": 2950.0,
+    "width": 1963.0,
+    "height": 1474.0
+   },
+   {
+    "spec": "2026款 Max (896线激光雷达）",
+    "len": 4971.0,
+    "wb": 2950.0,
+    "width": 1963.0,
+    "height": 1474.0
+   },
+   {
+    "spec": "2026款 Max+ (192线激光雷达）",
+    "len": 4971.0,
+    "wb": 2950.0,
+    "width": 1963.0,
+    "height": 1474.0
+   }
+  ],
+  "group": "chery",
+  "series": "智界S7",
+  "tier": "T2"
  },
  "chery|智界V9": {
   "status": "ok",
@@ -5616,6 +5860,34 @@
   ],
   "group": "chery",
   "series": "风云T9L",
+  "tier": "T2"
+ },
+ "gac|AION LX": {
+  "status": "ok",
+  "seriesid": 5262,
+  "ah_key": "AION LX",
+  "ah_name": "AION LX",
+  "n_on": 0,
+  "n_off": 21,
+  "url": "https://car.autohome.com.cn/config/series/5262.html",
+  "dims": [
+   {
+    "spec": "2022款 Plus 80 智尊版",
+    "len": 4835.0,
+    "wb": 2920.0,
+    "width": 1935.0,
+    "height": 1685.0
+   },
+   {
+    "spec": "2022款 Plus 80D 旗舰版",
+    "len": 4835.0,
+    "wb": 2920.0,
+    "width": 1935.0,
+    "height": 1685.0
+   }
+  ],
+  "group": "gac",
+  "series": "AION LX",
   "tier": "T2"
  },
  "gac|AION S": {
@@ -6191,10 +6463,21 @@
   "tier": "T2"
  },
  "gac|传祺S7": {
-  "status": "no_candidate",
-  "queries": [
-   "传祺S7",
-   "传祺传祺S7"
+  "status": "ok",
+  "seriesid": 8849,
+  "ah_key": "传祺S7",
+  "ah_name": "传祺S7",
+  "n_on": 0,
+  "n_off": 1,
+  "url": "https://car.autohome.com.cn/config/series/8849.html",
+  "dims": [
+   {
+    "spec": "2027款 基本型",
+    "len": 4895.0,
+    "wb": 2875.0,
+    "width": 1950.0,
+    "height": 1780.0
+   }
   ],
   "group": "gac",
   "series": "传祺S7",
@@ -7302,12 +7585,12 @@
  },
  "geely|吉利E": {
   "status": "no_dims",
-  "seriesid": 2149,
-  "ah_key": "吉利EV7",
-  "ah_name": "吉利EV7",
+  "seriesid": 8604,
+  "ah_key": "吉利Eva Cab",
+  "ah_name": "吉利Eva Cab",
   "n_on": 0,
   "n_off": 1,
-  "url": "https://car.autohome.com.cn/config/series/2149.html",
+  "url": "https://car.autohome.com.cn/config/series/8604.html",
   "dims": [],
   "group": "geely",
   "series": "吉利E",
@@ -7639,6 +7922,16 @@
   "group": "geely",
   "series": "星愿UP",
   "tier": "T1"
+ },
+ "geely|星耀6": {
+  "status": "no_candidate",
+  "queries": [
+   "星耀6",
+   "吉利星耀6"
+  ],
+  "group": "geely",
+  "series": "星耀6",
+  "tier": "T2"
  },
  "geely|星耀6EF": {
   "status": "no_candidate",
@@ -8632,6 +8925,16 @@
   "series": "熊猫MINI",
   "tier": "T2"
  },
+ "geely|甲醇插电式混合动力运动型乘用车": {
+  "status": "no_candidate",
+  "queries": [
+   "甲醇插电式混合动力运动型乘用车",
+   "吉利甲醇插电式混合动力运动型乘用车"
+  ],
+  "group": "geely",
+  "series": "甲醇插电式混合动力运动型乘用车",
+  "tier": "T3"
+ },
  "geely|精灵#1": {
   "status": "ok",
   "seriesid": 6369,
@@ -9312,10 +9615,28 @@
   "tier": "T2"
  },
  "geely|领克900L": {
-  "status": "no_candidate",
-  "queries": [
-   "领克900L",
-   "领克领克900L"
+  "status": "ok",
+  "seriesid": 8861,
+  "ah_key": "领克900L",
+  "ah_name": "领克900L",
+  "n_on": 0,
+  "n_off": 4,
+  "url": "https://car.autohome.com.cn/config/series/8861.html",
+  "dims": [
+   {
+    "spec": "2027款 320长续航Halo",
+    "len": 5280.0,
+    "wb": 3170.0,
+    "width": 1999.0,
+    "height": 1810.0
+   },
+   {
+    "spec": "2027款 320长续航Ultra",
+    "len": 5280.0,
+    "wb": 3170.0,
+    "width": 1999.0,
+    "height": 1810.0
+   }
   ],
   "group": "geely",
   "series": "领克900L",
