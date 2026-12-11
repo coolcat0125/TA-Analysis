@@ -1,17 +1,17 @@
 {
- "generatedAt": "2026-11-28T02:44:23.153708+00:00",
+ "generatedAt": "2026-12-11T14:37:43.105317+00:00",
  "input": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
- "records": 5594,
+ "records": 5612,
  "critical": {},
  "warn": {
   "W2": 1,
-  "W4": 43,
+  "W4": 42,
   "W7": 2,
   "W5": 27,
   "W6": 159
  },
  "criticalTotal": 0,
- "warnTotal": 232,
+ "warnTotal": 231,
  "w2ConfirmedSuppressed": 13,
  "w2SuppressedDetail": [
   {
@@ -186,10 +186,6 @@
    },
    {
     "批次": "412",
-    "型号": "BJ6500A60RSSHEV"
-   },
-   {
-    "批次": "412",
     "型号": "JX6503P-L6PHEV"
    },
    {
@@ -255,6 +251,10 @@
    {
     "批次": "414",
     "型号": "BJ6500K701RSHEV"
+   },
+   {
+    "批次": "414",
+    "型号": "CSA6516BFSHEV2"
    }
   ],
   "W5": [
