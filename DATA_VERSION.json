@@ -1,0 +1,12 @@
+{
+  "version": "v4.9.48",
+  "as_of": "2026-12-10",
+  "source_commit": "f3f10966dbddfb47825d98096b092e6b2895cf12",
+  "rows": 5612,
+  "columns": 45,
+  "first": 341,
+  "last": 414,
+  "official_through": 413,
+  "provisional": [414],
+  "reported_warnings": 231
+}
