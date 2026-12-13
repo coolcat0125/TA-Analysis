@@ -25,7 +25,8 @@ jobs:
           shopt -s nullglob
           books=(00_交付总目录/01_数据总表/NEV公告参数汇总表*.xlsx)
           [[ ${#books[@]} == 1 ]] || { echo "Expected one published workbook"; exit 1; }
-          python 06_自动化与工具/管线工作区/audit_data.py --input "${books[0]}" --strict
+          python 06_自动化与工具/管线工作区/audit_data.py --input "${books[0]}" --gates 06_自动化与工具/管线工作区/quality_gates.json --strict
+      - run: python .github/check_release.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

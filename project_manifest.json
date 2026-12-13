@@ -1,0 +1,12 @@
+{
+  "version": "v4.9.48",
+  "first": 341,
+  "official": 413,
+  "preview": 414,
+  "records": 5612,
+  "columns": 45,
+  "missing_model_limit": 5,
+  "published": "00_交付总目录/01_数据总表/NEV公告参数汇总表（341~412批）.xlsx",
+  "source": "06_自动化与工具/管线工作区/NEV公告参数汇总表_合并版（341~412批）.xlsx",
+  "sha256": "8298a957536bd61b84caa7376eef9adbb8fc325d2fb23541989bf272b4b4a480"
+}
