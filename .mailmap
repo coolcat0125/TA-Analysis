@@ -1,0 +1,7 @@
+# 归并历史提交中的多种作者身份（不改写历史，仅统一展示）
+David YEAH <coolcat_0125@163.com> <agent@local>
+David YEAH <coolcat_0125@163.com> <lead@local>
+David YEAH <coolcat_0125@163.com> <lead@dsh.local>
+David YEAH <coolcat_0125@163.com> coolcat0125 <coolcat_0125@163.com>
+David YEAH <coolcat_0125@163.com> David YE <coolcat_0125@163.com>
+David YEAH <coolcat_0125@163.com> <coolcat0125@users.noreply.github.com>
