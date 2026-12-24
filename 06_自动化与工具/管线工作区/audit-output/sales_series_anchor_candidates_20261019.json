@@ -7,12 +7,12 @@
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "scope": "2026-09 新能源榜车系中未与底表建立 seriesid 关联者",
   "board_series": 411,
-  "board_linked_series": 282,
-  "linked_seriesid_union": 348,
-  "unlinked_series": 129,
-  "unlinked_sales": 294363,
-  "traced_series": 88,
-  "traced_sales": 223077,
+  "board_linked_series": 285,
+  "linked_seriesid_union": 351,
+  "unlinked_series": 126,
+  "unlinked_sales": 282156,
+  "traced_series": 87,
+  "traced_sales": 211132,
   "note": "只出证据、不写底表；底表本轮仍按 `未匹配-命名待锚定` 披露。多候选一律 须人工裁决，严禁自动定值（AGENTS 2026-09-17 泛化名撞名跨品牌事故）。",
   "verdict_defs": {
    "可锚定": "唯一候选且品牌三重签名通过、底表名为榜名后缀且前缀含品牌词",
@@ -21,17 +21,17 @@
    "无候选": "底表无痕迹，或痕迹候选品牌签名不通过（跨品牌误配风险）"
   },
   "base_rows": 5612,
-  "base_table_sha256": "0ade7c57e8ab6bb3514f198a12ce2cfbab3266e894f3fb9adb7054d92b5e450c",
+  "base_table_sha256": "25c1f43e9fccd06b208f7aed3698545da3d2bb329812bb5b4f18a1c96552e8b5",
   "dry_run": false
  },
  "verdict_counts": {
-  "跨代疑云": 28,
+  "跨代疑云": 27,
   "须人工裁决": 46,
-  "无候选": 51,
+  "无候选": 49,
   "可锚定": 4
  },
  "verdict_counts_traced": {
-  "跨代疑云": 28,
+  "跨代疑云": 27,
   "须人工裁决": 46,
   "无候选": 10,
   "可锚定": 4
@@ -347,108 +347,6 @@
    "verdict_basis": "底表无任何名称痕迹"
   },
   {
-   "seriesname": "零跑A05",
-   "salecount": 11945,
-   "seriesid": "8569",
-   "priceinfo": "6.39-9.09万",
-   "rank": 22,
-   "traced": true,
-   "base_candidates": [
-    {
-     "generic_name": "A05",
-     "rows": 12,
-     "excel_rows": [
-      1523,
-      1697,
-      1698,
-      2039,
-      2515,
-      2516,
-      2585,
-      2586,
-      4022,
-      4023,
-      4094,
-      4176
-     ],
-     "企业名称": "重庆长安汽车股份有限公司",
-     "产品商标": "零跑牌",
-     "细分市场": "Car-B",
-     "动力类型": "BEV",
-     "批次": 405,
-     "公告年月": "2026-04",
-     "年份": 2026,
-     "整备质量": 1310,
-     "轴距": 2605,
-     "车长": 4480,
-     "纯电续航": 405,
-     "电池容量": 39.8,
-     "product_models": [
-      "FZ7000BEVA05A",
-      "FZ7000BEVA05B",
-      "FZ7000BEVA05C",
-      "FZ7000BEVA05D"
-     ],
-     "brand_ok": true,
-     "brand_state": "confirmed",
-     "brand_groups": [
-      {
-       "产品商标": "零跑牌",
-       "企业名称": "重庆长安汽车股份有限公司",
-       "rows": 4,
-       "brand_ok": true,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "长安",
-        "零跑"
-       ],
-       "excel_rows": [
-        4022,
-        4023,
-        4094,
-        4176
-       ]
-      },
-      {
-       "产品商标": "长安牌",
-       "企业名称": "重庆长安汽车股份有限公司",
-       "rows": 8,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "长安"
-       ],
-       "excel_rows": [
-        1523,
-        1697,
-        1698,
-        2039,
-        2515,
-        2516,
-        2585,
-        2586
-       ]
-      }
-     ],
-     "suffix_of_board": [
-      "a05"
-     ],
-     "weak_forms": [],
-     "base_anchored_sid": null,
-     "base_anchored_elsewhere": false,
-     "signature_match": {
-      "brand_ok": true,
-      "brand_state": "confirmed",
-      "model_family_ok": true,
-      "generation_hint": "底表名为纯数字/字母碎片（a05），非车系名 → 假锚定风险"
-     },
-     "family_note": "底表名 norm=「a05」为榜名后缀，前缀=「零跑」→ 前缀含品牌词：真锚定"
-    }
-   ],
-   "verdict": "跨代疑云",
-   "verdict_basis": "底表名为纯数字/字母碎片（a05），非车系名 → 假锚定风险"
-  },
-  {
    "seriesname": "AION i60",
    "salecount": 10478,
    "seriesid": "8245",
@@ -706,6 +604,59 @@
    "rank": 41,
    "traced": true,
    "base_candidates": [
+    {
+     "generic_name": "ES",
+     "rows": 1,
+     "excel_rows": [
+      5519
+     ],
+     "企业名称": "奇瑞汽车股份有限公司",
+     "产品商标": "星途牌",
+     "细分市场": "",
+     "动力类型": "BEV",
+     "批次": 414,
+     "公告年月": "2026-12",
+     "年份": 2026,
+     "整备质量": 2032,
+     "轴距": 3000,
+     "车长": 4945,
+     "纯电续航": 855,
+     "电池容量": 99.57,
+     "product_models": [
+      "SQR7000BEVE03C"
+     ],
+     "brand_ok": false,
+     "brand_state": "conflict",
+     "brand_groups": [
+      {
+       "产品商标": "星途牌",
+       "企业名称": "奇瑞汽车股份有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "奇瑞",
+        "星途"
+       ],
+       "excel_rows": [
+        5519
+       ]
+      }
+     ],
+     "suffix_of_board": [],
+     "weak_forms": [
+      "es"
+     ],
+     "base_anchored_sid": "7035",
+     "base_anchored_elsewhere": true,
+     "signature_match": {
+      "brand_ok": false,
+      "brand_state": "conflict",
+      "model_family_ok": false,
+      "generation_hint": "底表名为纯数字/字母碎片（es），非车系名 → 假锚定风险"
+     },
+     "family_note": "仅弱包含（es），非后缀关系 → 假锚定风险（如 07⊂极氪007GT）"
+    },
     {
      "generic_name": "ES9",
      "rows": 1,
@@ -3930,14 +3881,15 @@
    "base_candidates": [
     {
      "generic_name": "8X",
-     "rows": 6,
+     "rows": 7,
      "excel_rows": [
       3900,
       3901,
       3902,
       3982,
       3983,
-      3984
+      3984,
+      5510
      ],
      "企业名称": "浙江极氪智能科技有限公司",
      "产品商标": "极氪牌",
@@ -3978,6 +3930,20 @@
         3982,
         3983,
         3984
+       ]
+      },
+      {
+       "产品商标": "极氪牌",
+       "企业名称": "浙江吉利汽车有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "吉利",
+        "极氪"
+       ],
+       "excel_rows": [
+        5510
        ]
       }
      ],
@@ -4056,14 +4022,15 @@
     },
     {
      "generic_name": "V8X",
-     "rows": 6,
+     "rows": 7,
      "excel_rows": [
       4118,
       4119,
       5401,
       5446,
       5448,
-      5449
+      5449,
+      5560
      ],
      "企业名称": "长城汽车股份有限公司",
      "产品商标": "魏牌牌",
@@ -4078,6 +4045,7 @@
      "纯电续航": 665,
      "电池容量": 100,
      "product_models": [
+      "CC6500DL01HCBEV",
       "CC6510DG21HABEV",
       "CC6520DG20APHEV",
       "CC6520DG20BPHEV",
@@ -4089,7 +4057,7 @@
       {
        "产品商标": "魏牌牌",
        "企业名称": "长城汽车股份有限公司",
-       "rows": 4,
+       "rows": 5,
        "brand_ok": true,
        "brand_alias_hit": [
         "魏牌|长城"
@@ -4102,7 +4070,8 @@
         5401,
         5446,
         5448,
-        5449
+        5449,
+        5560
        ]
       },
       {
@@ -7308,13 +7277,14 @@
    "base_candidates": [
     {
      "generic_name": "岚图追光",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1580,
       1712,
       1755,
       2576,
-      3360
+      3360,
+      5584
      ],
      "企业名称": "东风汽车集团有限公司",
      "产品商标": "岚图牌",
@@ -7329,6 +7299,7 @@
      "纯电续航": 101,
      "电池容量": 25.57,
      "product_models": [
+      "EQ7000AC1F1BEV",
       "EQ7002AL1F2BEV",
       "EQ7150AL1F2CHEV",
       "EQ7151AL1F2CHEV",
@@ -7340,7 +7311,7 @@
       {
        "产品商标": "岚图牌",
        "企业名称": "东风汽车集团有限公司",
-       "rows": 4,
+       "rows": 5,
        "brand_ok": true,
        "brand_alias_hit": [
         "岚图|东风"
@@ -7353,7 +7324,8 @@
         1580,
         1712,
         1755,
-        2576
+        2576,
+        5584
        ]
       },
       {
@@ -7881,9 +7853,10 @@
    "base_candidates": [
     {
      "generic_name": "埃尚A100C",
-     "rows": 1,
+     "rows": 2,
      "excel_rows": [
-      3311
+      3311,
+      5543
      ],
      "企业名称": "河南森源电动汽车有限公司",
      "产品商标": "予风牌",
@@ -7913,6 +7886,17 @@
        "excel_rows": [
         3311
        ]
+      },
+      {
+       "产品商标": "埃尚牌",
+       "企业名称": "河南森源电动汽车有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [],
+       "excel_rows": [
+        5543
+       ]
       }
      ],
      "suffix_of_board": [],
@@ -7928,6 +7912,56 @@
       "generation_hint": ""
      },
      "family_note": "仅弱包含（埃尚a100c），非后缀关系 → 假锚定风险（如 07⊂极氪007GT）"
+    },
+    {
+     "generic_name": "埃尚M6",
+     "rows": 1,
+     "excel_rows": [
+      5500
+     ],
+     "企业名称": "河南森源电动汽车有限公司",
+     "产品商标": "埃尚牌",
+     "细分市场": "",
+     "动力类型": "BEV",
+     "批次": 414,
+     "公告年月": "2026-12",
+     "年份": 2026,
+     "整备质量": "1520/1550",
+     "轴距": 2800,
+     "车长": 4570,
+     "纯电续航": 450,
+     "电池容量": 50.23,
+     "product_models": [
+      "HSE6460BEVM3E"
+     ],
+     "brand_ok": false,
+     "brand_state": "unknown",
+     "brand_groups": [
+      {
+       "产品商标": "埃尚牌",
+       "企业名称": "河南森源电动汽车有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [],
+       "excel_rows": [
+        5500
+       ]
+      }
+     ],
+     "suffix_of_board": [],
+     "weak_forms": [
+      "埃尚m6"
+     ],
+     "base_anchored_sid": null,
+     "base_anchored_elsewhere": false,
+     "signature_match": {
+      "brand_ok": false,
+      "brand_state": "unknown",
+      "model_family_ok": false,
+      "generation_hint": ""
+     },
+     "family_note": "仅弱包含（埃尚m6），非后缀关系 → 假锚定风险（如 07⊂极氪007GT）"
     }
    ],
    "verdict": "须人工裁决",
@@ -8891,17 +8925,6 @@
    "verdict_basis": "多个候选品牌签名通过（αT5,T5、阿尔法T）"
   },
   {
-   "seriesname": "东风风神E80",
-   "salecount": 135,
-   "seriesid": "8782",
-   "priceinfo": "16.08-16.88万",
-   "rank": 293,
-   "traced": false,
-   "base_candidates": [],
-   "verdict": "无候选",
-   "verdict_basis": "底表无任何名称痕迹"
-  },
-  {
    "seriesname": "途观L插电混动",
    "salecount": 134,
    "seriesid": "4746",
@@ -8918,17 +8941,6 @@
    "seriesid": "7520",
    "priceinfo": "17.98-23.88万",
    "rank": 295,
-   "traced": false,
-   "base_candidates": [],
-   "verdict": "无候选",
-   "verdict_basis": "底表无任何名称痕迹"
-  },
-  {
-   "seriesname": "星途ES",
-   "salecount": 127,
-   "seriesid": "7035",
-   "priceinfo": "17.99-20.99万",
-   "rank": 296,
    "traced": false,
    "base_candidates": [],
    "verdict": "无候选",
@@ -10743,6 +10755,59 @@
    "traced": true,
    "base_candidates": [
     {
+     "generic_name": "ES",
+     "rows": 1,
+     "excel_rows": [
+      5519
+     ],
+     "企业名称": "奇瑞汽车股份有限公司",
+     "产品商标": "星途牌",
+     "细分市场": "",
+     "动力类型": "BEV",
+     "批次": 414,
+     "公告年月": "2026-12",
+     "年份": 2026,
+     "整备质量": 2032,
+     "轴距": 3000,
+     "车长": 4945,
+     "纯电续航": 855,
+     "电池容量": 99.57,
+     "product_models": [
+      "SQR7000BEVE03C"
+     ],
+     "brand_ok": false,
+     "brand_state": "unknown",
+     "brand_groups": [
+      {
+       "产品商标": "星途牌",
+       "企业名称": "奇瑞汽车股份有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "奇瑞",
+        "星途"
+       ],
+       "excel_rows": [
+        5519
+       ]
+      }
+     ],
+     "suffix_of_board": [],
+     "weak_forms": [
+      "es"
+     ],
+     "base_anchored_sid": "7035",
+     "base_anchored_elsewhere": true,
+     "signature_match": {
+      "brand_ok": false,
+      "brand_state": "unknown",
+      "model_family_ok": false,
+      "generation_hint": "底表名为纯数字/字母碎片（es），非车系名 → 假锚定风险"
+     },
+     "family_note": "仅弱包含（es），非后缀关系 → 假锚定风险（如 07⊂极氪007GT）"
+    },
+    {
      "generic_name": "ES5",
      "rows": 2,
      "excel_rows": [
@@ -11910,6 +11975,58 @@
       "brand_state": "confirmed",
       "model_family_ok": true,
       "generation_hint": "底表名为纯数字/字母碎片（e07），非车系名 → 假锚定风险"
+     },
+     "family_note": "底表名 norm=「e07」为榜名后缀，前缀=「长安启源」→ 前缀含品牌词：真锚定"
+    },
+    {
+     "generic_name": "风云A8,E07,风云A7,风云A8L",
+     "rows": 1,
+     "excel_rows": [
+      5593
+     ],
+     "企业名称": "奇瑞汽车股份有限公司",
+     "产品商标": "奇瑞牌",
+     "细分市场": "",
+     "动力类型": "BEV",
+     "批次": 414,
+     "公告年月": "2026-12",
+     "年份": 2026,
+     "整备质量": "1650/1699",
+     "轴距": 2770,
+     "车长": null,
+     "纯电续航": 560,
+     "电池容量": 60.16,
+     "product_models": [
+      "SQR7000BEVM1FA"
+     ],
+     "brand_ok": false,
+     "brand_state": "conflict",
+     "brand_groups": [
+      {
+       "产品商标": "奇瑞牌",
+       "企业名称": "奇瑞汽车股份有限公司",
+       "rows": 1,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "奇瑞"
+       ],
+       "excel_rows": [
+        5593
+       ]
+      }
+     ],
+     "suffix_of_board": [
+      "e07"
+     ],
+     "weak_forms": [],
+     "base_anchored_sid": "7154",
+     "base_anchored_elsewhere": true,
+     "signature_match": {
+      "brand_ok": false,
+      "brand_state": "conflict",
+      "model_family_ok": true,
+      "generation_hint": "数字片段不一致：底表「80778」vs 榜名「07」→ 跨代/假锚定疑云（如 EZ-6 vs EZ-60）"
      },
      "family_note": "底表名 norm=「e07」为榜名后缀，前缀=「长安启源」→ 前缀含品牌词：真锚定"
     }
