@@ -46,6 +46,7 @@ def sha256(path: Path) -> str:
 # Exact verified row sets (row_num -> expected model code for double-anchor safety!)
 G1_BEV_AS_PHEV = {
     4021: "FZ6530BEVWD99A",
+    4080: "CA7009B0EVB",
     4085: "CSA7002EBEVA",
     4086: "CSA7002EBEVC",
     4087: "CSA7002EBEVE",
@@ -158,6 +159,9 @@ def build_edits(ws, idx):
         if r == 4368:
             add(r, "产品名称", "纯电动多用途乘用车", "G1_动力类型错标", "410_tax2 L25 官方原文确证为纯电动多用途乘用车")
             add(r, "产品类型", "纯电动多用途乘用车", "G1_动力类型错标", "410_tax2 L25 官方原文确证为纯电动多用途乘用车")
+        if r == 4080:
+            add(r, "产品名称", "纯电动轿车", "G1_动力类型错标", "406_tax2 官方原文确证为纯电动轿车(650km/70.5kWh)")
+            add(r, "产品类型", "纯电动轿车", "G1_动力类型错标", "406_tax2 官方原文确证为纯电动轿车(650km/70.5kWh)")
 
     # G1b: R4215 MG 07 PHEV product name wrong
     check_model(4215, "CSA7155TFCHEV1")
