@@ -415,16 +415,16 @@ NUM_RANGES = {
     'c':  ((2, 250), (1, 120)),          # 电池容量 kWh
     'ed': ((50, 400), (30, 400)),        # 能量密度 Wh/kg
     'ec': ((3, 40), (3, 40)),            # 百公里电耗
-    'fp': ((5, 1500), (5, 800)),         # 前电机功率 kW（v4.4.0，原峰值口径）
-    'tp': ((5, 1500), (5, 800)),         # 电机总功率 kW（前+后）
+    'fp': ((5, 2500), (5, 1200)),         # 前电机功率 kW（覆盖真实超跑/高性能车型）
+    'tp': ((5, 2500), (5, 1200)),         # 电机总功率 kW（前+后，含仰望U9X 2220kW、仰望U7 1000kW）
     'ft': ((20, 30000), (20, 30000)),    # 前电机扭矩 Nm
     'rt': ((20, 30000), (20, 30000)),    # 后电机扭矩 Nm
     'tq': ((20, 30000), (20, 30000)),    # 扭矩 Nm（兼容保留）
     'fo': (None, (0.1, 20)),             # 综合油耗 L/100km（BEV不适用）
     'dv': (None, (300, 6000)),           # 排量 mL（BEV不适用）
     'ep': (None, (10, 600)),             # 发动机功率 kW（BEV不适用）
-    'ab': ((1800, 4200), (1800, 4200)),  # 轴距 mm（乘用车合理区间）
-    'lg': ((2600, 6600), (2600, 6600)),  # 车长 mm（预留列，补数后启用）
+    'ab': ((1600, 4200), (1600, 4200)),  # 轴距 mm（覆盖微型车如知豆D2 1765mm）
+    'lg': ((2600, 6600), (2600, 6600)),  # 车长 mm（同步物理范围校验）
 }
 
 
@@ -484,6 +484,7 @@ def load_records(path):
             'fo': clean_num(cell(row, '综合油耗(L/100km)')),
             'dv': clean_num(cell(row, '发动机排量(mL)')),
             'ep': clean_num(cell(row, '发动机功率(kW)')),
+            'lg': clean_num(cell(row, '车长(mm)')),
         }
         # 兼容：旧口径扭矩列缺失时退回总功率/扭矩第二段
         if raw['ft'] is None and tq is not None and not cell(row, '后电机功率/扭矩'):
@@ -514,7 +515,7 @@ def load_records(path):
             clean_str(row[2]),           # bd 产品商标
             norm_tax(row[10]),           # tx 是否减免购置税
             val['ab'],                   # ab 轴距mm（分布格局 Length 视角现用口径）
-            clean_num(cell(row, '车长(mm)')),  # lg 车长mm（占位列）
+            val['lg'],                   # lg 车长mm（已纳入物理范围校验）
             clean_str(cell(row, '通用名称')),   # gn 通用名称（散点悬浮/明细表展示）
             val['rt'], rp, drive,        # rt 后电机扭矩 / rp 后电机功率 / drive 两驱0·四驱1
             str(cell(row, '产品名称') or ''),   # pn 公告产品名称（公告分类口径，供核验展示）
@@ -566,16 +567,18 @@ def build_meta(records, src_name):
     batches = sorted({r[0] for r in records})
     segs = sorted({r[2] for r in records if r[2]}, key=seg_key)
     types = sorted({r[1] for r in records})
+    bmin = batches[0] if batches else 0
+    bmax = batches[-1] if batches else 0
     return {
         'total': len(records),
-        'batchMin': batches[0] if batches else 0,
-        'batchMax': batches[-1] if batches else 0,
+        'batchMin': bmin,
+        'batchMax': bmax,
         'batchCount': len(batches),
         'batches': batches,
         'segments': segs,
         'types': types,
         'generatedAt': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'),
-        'sourceFile': os.path.basename(src_name),
+        'sourceFile': f'NEV公告参数汇总表（{bmin}~{bmax}批 · 正式定稿）',
         'fields': FIELDS,
     }
 
@@ -605,17 +608,22 @@ HTML_HEAD = r'''<!DOCTYPE html>
 body.theme-light{
   --bg:#F4F2ED; --bg2:#EDEAE3; --card:#FFFFFF; --card2:#F7F5F0;
   --border:#E0DCD2; --border2:#C9C3B6;
-  --text:#2B3A4A; --dim:#5F6B7C; --faint:#98A1B0;
+  --text:#2B3A4A; --dim:#5F6B7C; --faint:#7C8797;
   --grid:#E8E4DA;
   --ttbg:rgba(255,255,255,.98); --ttbd:#D5D0C4;
   --shadow:0 6px 24px rgba(80,70,55,.12);
+  background:#F4F2ED; color:#2B3A4A;
 }
+body.theme-light header,body.theme-light .tabs,body.theme-light .insight{color:#2B3A4A}
+body.theme-light .h-meta{color:#4D596A}
+body.theme-light .h-meta b{color:#1E2A38}
+body.theme-light .insight{background:linear-gradient(135deg,rgba(217,119,87,.09),rgba(107,155,209,.08))}
 body.theme-light .kpi-v{color:#1E2A38}
 body.theme-light ::-webkit-scrollbar-thumb{background:#C9C3B6}
 body.theme-light ::-webkit-scrollbar-track{background:#EDEAE3}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.6;min-height:100vh;transition:background .3s,color .3s}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:14px;line-height:1.6;min-height:100vh}
 body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
   background:radial-gradient(ellipse 90% 55% at 50% -12%,rgba(217,119,87,.09),transparent 60%),
              linear-gradient(rgba(128,128,128,.03) 1px,transparent 1px),
@@ -642,8 +650,48 @@ header::after{content:'';position:absolute;left:0;bottom:-1px;width:120px;height
   color:var(--clay);padding:2px 10px;border-radius:20px;font-size:11.5px;margin-left:8px;letter-spacing:1px}
 
 /* ---------- Filter bar ---------- */
-.filterbar{position:sticky;top:0;z-index:50;background:var(--bg);border:1px solid var(--border);border-radius:12px;
-  padding:14px 18px;margin:22px 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap;box-shadow:var(--shadow)}
+.filterbar{position:sticky;top:0;z-index:50;background:rgba(20,24,31,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid var(--border);border-radius:12px;
+  padding:12px 16px;margin:22px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;box-shadow:var(--shadow)}
+body.theme-light .filterbar{background:rgba(244,242,237,.93)}
+.g-search{position:relative;display:flex;align-items:center}
+.g-search input{background:var(--card2);color:var(--text);border:1px solid var(--border2);border-radius:7px;
+  padding:6px 26px 6px 10px;font-size:12.5px;width:206px;outline:none;transition:border-color .2s,width .2s;font-family:var(--sans)}
+.g-search input:focus{border-color:var(--clay);width:236px}
+.g-search input::placeholder{color:var(--faint)}
+.g-search .gs-clr{position:absolute;right:6px;background:none;border:none;color:var(--faint);cursor:pointer;
+  font-size:14px;line-height:1;padding:2px;display:none}
+.g-search .gs-clr.show{display:inline-block}
+.g-search .gs-clr:hover{color:var(--rose)}
+.dist-bar{display:flex;align-items:center;gap:10px;margin:0 0 14px;flex-wrap:wrap}
+.tool-btn.on{color:#D4A94E;border-color:#D4A94E;background:rgba(212,169,78,.12);font-weight:600}
+/* ---------- 表格行悬停与每页条数 ---------- */
+#tblDetail tbody tr{cursor:pointer;transition:background .12s}
+#tblDetail tbody tr:hover td{background:rgba(217,119,87,.09)}
+.tbl-bar select{padding:5px 8px;font-size:12px}
+/* ---------- 车型参数详情弹窗 ---------- */
+#specMask{position:fixed;inset:0;z-index:200;background:rgba(8,10,15,.64);backdrop-filter:blur(4px);
+  display:none;align-items:center;justify-content:center;padding:20px}
+#specMask.open{display:flex}
+body.theme-light #specMask{background:rgba(43,58,74,.38)}
+.spec-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;box-shadow:var(--shadow);
+  width:min(760px,96vw);max-height:88vh;display:flex;flex-direction:column;overflow:hidden;animation:fadeUp .2s}
+.spec-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 22px 14px;border-bottom:1px solid var(--border)}
+.spec-title{font-size:19px;font-weight:600;color:var(--text);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.spec-badge{font-size:11.5px;padding:2px 9px;border-radius:20px;font-family:var(--mono);font-weight:600}
+.spec-badge.bev{background:rgba(217,119,87,.16);color:#D97757;border:1px solid rgba(217,119,87,.45)}
+.spec-badge.phev{background:rgba(107,155,209,.16);color:#6B9BD1;border:1px solid rgba(107,155,209,.45)}
+.spec-sub{color:var(--dim);font-size:12.5px;margin-top:4px;font-family:var(--mono)}
+.spec-close{background:var(--card2);border:1px solid var(--border2);color:var(--dim);width:32px;height:32px;border-radius:8px;
+  cursor:pointer;font-size:18px;line-height:1;flex:0 0 auto;transition:all .15s}
+.spec-close:hover{color:var(--rose);border-color:var(--rose)}
+.spec-body{padding:16px 22px 22px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.spec-sec-t{font-size:12px;letter-spacing:1px;color:var(--clay);font-weight:600;margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid var(--border)}
+.spec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px 14px}
+.spec-kv .k{font-size:11.5px;color:var(--faint)}
+.spec-kv .v{font-size:13.5px;color:var(--text);font-family:var(--mono);word-break:break-word;margin-top:1px}
+.spec-kv .v.na{color:var(--faint)}
+.spec-kv.wide{grid-column:1 / -1}
 body::before{z-index:0}
 .f-group{display:flex;align-items:center;gap:10px}
 .f-label{color:var(--faint);font-size:12px;letter-spacing:1px;white-space:nowrap}
@@ -687,7 +735,9 @@ select:hover,select:focus{border-color:var(--clay)}
 .ms-item .c{margin-left:auto;color:var(--faint);font-family:var(--mono);font-size:11px}
 
 /* ---------- KPI ---------- */
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:26px}
+.kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:22px}
+@media(max-width:1180px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kpi{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;
   position:relative;overflow:hidden;transition:transform .2s,border-color .2s;opacity:0;animation:rise .5s forwards}
 .kpi:nth-child(1){animation-delay:.05s}.kpi:nth-child(2){animation-delay:.1s}
@@ -702,12 +752,12 @@ select:hover,select:focus{border-color:var(--clay)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 /* ---------- Tabs ---------- */
-.tabs{display:flex;gap:2px;border-bottom:1px solid var(--border);margin-bottom:24px;flex-wrap:nowrap;overflow-x:auto}
-.tab{background:transparent;border:none;color:var(--dim);font-size:16.5px;padding:12px 22px;cursor:pointer;
-  position:relative;transition:color .18s;font-family:var(--sans);letter-spacing:.5px;white-space:nowrap;flex:0 0 auto}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--border);margin-bottom:20px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+.tab{background:transparent;border:none;color:var(--dim);font-size:14.5px;padding:10px 15px;cursor:pointer;
+  position:relative;transition:color .18s;font-family:var(--sans);letter-spacing:.3px;white-space:nowrap;flex:0 0 auto}
 .tab:hover{color:var(--text)}
 .tab.on{color:var(--clay);font-weight:600}
-.tab.on::after{content:'';position:absolute;left:14px;right:14px;bottom:-1px;height:2px;background:var(--clay)}
+.tab.on::after{content:'';position:absolute;left:10px;right:10px;bottom:-1px;height:2px;background:var(--clay)}
 
 /* ---------- Panels & cards ---------- */
 .panel{display:none}
@@ -914,7 +964,11 @@ body.show-gaps .card.gap-hidden-note{display:none}
       <option value="na">未填报</option>
     </select>
   </div>
-  <button class="tool-btn" id="btnGap" title="显示/隐藏存在批次断档（源数据缺失）的图表">◇ 缺口图表 <span id="gapBtnLabel">0</span></button>
+  <div class="f-group g-search">
+    <input id="globalSearch" placeholder="搜索企业 / 车型 / 型号…" autocomplete="off" title="实时联动全部页签与 KPI">
+    <button class="gs-clr" id="gsClr" title="清空检索">×</button>
+  </div>
+  <button class="tool-btn" id="btnGap" title="显示/隐藏存在批次断档（源数据缺失）的图表" style="display:none">◇ 缺口图表 (<span id="gapBtnLabel">0</span>)</button>
   <div class="f-group">
     <span class="f-label">细分市场</span>
     <div class="mselect" id="segSelect">
@@ -996,6 +1050,10 @@ body.show-gaps .card.gap-hidden-note{display:none}
 <!-- ============ Panel D 分布格局 ============ -->
 <section class="panel" id="pDist">
   <div class="insight"><div class="ic">§</div><div class="tx" id="insightDTx"></div></div>
+  <div class="dist-bar">
+    <button class="tool-btn" id="btnHiLatest" title="在全部散点图中以金色描边高亮最新批次车型">★ 高亮最新批（第 __BMAX__ 批）</button>
+    <span style="color:var(--faint);font-size:12px">提示：支持滚轮缩放、右上角框选/还原/导出 PNG，点击任意散点查看完整车型参数</span>
+  </div>
   <div class="grid" id="distGrid"></div>
 </section>
 
@@ -1132,7 +1190,12 @@ body.show-gaps .card.gap-hidden-note{display:none}
     <div class="card c-s12">
       <div class="c-h"><div class="c-t">车型明细查询</div><div class="c-s">当前筛选范围内检索 · 点击列头排序 · 缺失值以 – 呈现</div></div>
       <div class="tbl-bar">
-        <input id="tblSearch" placeholder="搜索企业 / 商标 / 产品型号…" autocomplete="off">
+        <input id="tblSearch" placeholder="搜索企业 / 商标 / 通用名称 / 产品型号…" autocomplete="off">
+        <select id="tblPer" title="每页显示条数">
+          <option value="20" selected>20 条/页</option>
+          <option value="50">50 条/页</option>
+          <option value="100">100 条/页</option>
+        </select>
         <span id="tblInfo"></span>
         <button class="pg-btn" id="tblPrev">← 上一页</button>
         <button class="pg-btn" id="tblNext">下一页 →</button>
@@ -1172,6 +1235,18 @@ body.show-gaps .card.gap-hidden-note{display:none}
 
 </div>
 <button id="toTop" title="返回顶部">↑</button>
+<div id="specMask" role="dialog" aria-modal="true" aria-labelledby="specTitle">
+  <div class="spec-card">
+    <div class="spec-head">
+      <div>
+        <div class="spec-title" id="specTitle">—</div>
+        <div class="spec-sub" id="specSub">—</div>
+      </div>
+      <button class="spec-close" id="specClose" title="关闭 (Esc)">×</button>
+    </div>
+    <div class="spec-body" id="specBody"></div>
+  </div>
+</div>
 
 <script>__ECHARTS_LIB__</script>
 <script>__ECHARTSGL_LIB__</script>
@@ -1214,7 +1289,9 @@ refreshTT();
 
 function toggleTheme(){
   THEME = THEME==='dark'?'light':'dark';
-  document.body.classList.toggle('theme-light', THEME==='light');
+  const isL = THEME==='light';
+  document.documentElement.style.background = isL ? '#F4F2ED' : '#14181F';
+  document.body.classList.toggle('theme-light', isL);
   document.getElementById('btnTheme').textContent = THEME==='dark'?'☀':'☾';
   refreshTT();
   updateAll();
@@ -1281,10 +1358,11 @@ function segKey(s){
 
 /* ==================== 状态 ==================== */
 /* segs：已勾选（纳入统计）的细分市场集合；segAll=true 表示全选（不过滤） */
-const state = {bFrom:META.batchMin, bTo:META.batchMax, type:'ALL', segs:new Set(), segAll:true, sales:'ALL'};
+const state = {bFrom:META.batchMin, bTo:META.batchMax, type:'ALL', segs:new Set(), segAll:true, sales:'ALL', q:'', hiLatest:false};
 
 /* ==================== 数据工具（缺失不计入统计） ==================== */
 function filtered(){
+  const q = (state.q||'').trim().toLowerCase();
   return RAW.filter(r=>{
     if(r[I.b] < state.bFrom || r[I.b] > state.bTo) return false;
     if(state.type!=='ALL' && r[I.t]!==state.type) return false;
@@ -1303,8 +1381,17 @@ function filtered(){
         if(state.sales==='lt3k' && v>=3000) return false;
       }
     }
+    if(q && ![I.e,I.bd,I.gn,I.m].some(k=>r[k]&&String(r[k]).toLowerCase().includes(q))) return false;
     return true;
   });
+}
+function median(rows,idx){
+  const arr=[];
+  for(const r of rows){const v=r[idx];if(v!=null&&isFinite(v))arr.push(v);}
+  if(!arr.length) return null;
+  arr.sort((a,b)=>a-b);
+  const m=arr.length>>1;
+  return arr.length%2?arr[m]:(arr[m-1]+arr[m])/2;
 }
 /* 分组计数：跳过未填报（不计入统计与百分比） */
 function groupCount(rows,idx,topN){
@@ -1377,7 +1464,7 @@ function mkFitPair(name, vals, color, extra){
     silent:false,tooltip:{formatter:p=>`${p.seriesName}<br/>${p.name}：<b>${p.value}</b>（趋势线）`}},extra||{});
   return [base,fit];
 }
-/* 散点趋势线（最小二乘），独立系列加入图例可开关；name 参数用于分组/分参数命名 */
+/* 散点趋势线（最小二乘 + R²），独立系列加入图例可开关；name 参数用于分组/分参数命名 */
 function trendSeries(pts, color, name){
   if(!pts||pts.length<3) return null;
   const n=pts.length;
@@ -1386,12 +1473,53 @@ function trendSeries(pts, color, name){
   const den=n*sxx-sx*sx;
   if(!den) return null;
   const slope=(n*sxy-sx*sy)/den, icept=(sy-slope*sx)/n;
+  const my=sy/n;
+  let ssRes=0, ssTot=0;
+  for(const p of pts){ const yh=slope*p[0]+icept; ssRes+=(p[1]-yh)*(p[1]-yh); ssTot+=(p[1]-my)*(p[1]-my); }
+  const r2 = ssTot>0 ? Math.max(0, 1 - ssRes/ssTot) : 0;
   const xs=pts.map(p=>p[0]);
   const x1=Math.min(...xs), x2=Math.max(...xs);
-  const formula=`${name||'趋势线'} · 线性趋势：y = ${slope.toFixed(3)}x + ${icept.toFixed(1)}`;
+  const formula=`${name||'趋势线'}：y = ${slope.toFixed(3)}x + ${icept.toFixed(1)} · R² = ${r2.toFixed(3)} (n=${n})`;
   return {name:name||'趋势线',type:'line',data:[[x1,+(slope*x1+icept).toFixed(1)],[x2,+(slope*x2+icept).toFixed(1)]],
-    showSymbol:false,smooth:false,lineStyle:{color,width:2,type:'dashed',opacity:.65},
+    showSymbol:false,smooth:false,lineStyle:{color,width:2,type:'dashed',opacity:.68},
     itemStyle:{color},tooltip:{formatter:()=>formula},__formula:formula,z:9};
+}
+/* 散点图缩放与导出工具箱（主题自适应） */
+function scatterExtras(fileName){
+  const col = TC().axis;
+  return {
+    dataZoom:[
+      {type:'inside',xAxisIndex:0,filterMode:'none'},
+      {type:'inside',yAxisIndex:0,filterMode:'none'}
+    ],
+    toolbox:{
+      right:8,top:0,itemSize:13,
+      iconStyle:{borderColor:col},
+      emphasis:{iconStyle:{borderColor:'#D97757'}},
+      feature:{
+        dataZoom:{title:{zoom:'框选缩放',back:'取消缩放'}},
+        restore:{title:'还原视图'},
+        saveAsImage:{title:'导出高清PNG',pixelRatio:2,name:fileName||'NEV散点图',backgroundColor:document.body.classList.contains('theme-light')?'#FFFFFF':'#1C222D'}
+      }
+    }
+  };
+}
+/* 结构化散点 Tooltip */
+function scatterTip(p, xLabel, xUnit, yLabel, yUnit){
+  const r = p.data.rec;
+  const isBev = r ? r[I.t]==='BEV' : String(p.seriesName).includes('BEV');
+  const tagC = isBev ? '#D97757' : '#6B9BD1';
+  const tagT = r ? (isBev?'BEV':'PHEV/EREV') : p.seriesName;
+  const title = brandName(p);
+  let h = `<span style="display:inline-block;padding:1px 6px;border-radius:10px;background:${tagC}22;color:${tagC};font-weight:600;font-size:11px;margin-right:6px">${tagT}</span><b>${escH(title)}</b>`;
+  if(r){
+    h += `<div style="color:${TC().axis};font-size:11.5px;margin:3px 0 4px">${r[I.m]?escH(r[I.m])+' · ':''}第 ${r[I.b]} 批${r[I.s]?' · '+escH(r[I.s]):''}${r[I.e]?'<br>'+escH(r[I.e]):''}</div>`;
+  }else{
+    h += '<br>';
+  }
+  h += `${xLabel}：<b>${p.data.value[0]} ${xUnit||''}</b><br>${yLabel}：<b>${p.data.value[1]} ${yUnit||''}</b>`;
+  if(r) h += `<div style="color:${TC().axis};font-size:10.5px;margin-top:4px;opacity:.75">点击查看完整车型参数</div>`;
+  return h;
 }
 
 /* ==================== 图表实例池 ==================== */
@@ -1424,8 +1552,12 @@ function markGap(id, labels){
   const el=document.getElementById(id); if(el&&el.closest('.card')) el.closest('.card').classList.add('gap-hidden');
 }
 function updateGapBtn(){
-  const lab=document.getElementById('gapBtnLabel'); if(lab) lab.textContent=`缺口图表 (${GAP_IDS.size})`;
-  const gb=document.getElementById('btnGap'); if(gb) gb.classList.toggle('on', document.body.classList.contains('show-gaps'));
+  const lab=document.getElementById('gapBtnLabel'); if(lab) lab.textContent=GAP_IDS.size;
+  const gb=document.getElementById('btnGap');
+  if(gb){
+    gb.style.display = GAP_IDS.size ? '' : 'none';
+    gb.classList.toggle('on', document.body.classList.contains('show-gaps'));
+  }
 }
 function initGapBtn(){
   const gb=document.getElementById('btnGap'); if(!gb) return;
@@ -1440,12 +1572,13 @@ function showToast(msg){
   _toastEl.innerHTML=msg; _toastEl.classList.add('show');
   clearTimeout(_toastT); _toastT=setTimeout(()=>_toastEl.classList.remove('show'),4200);
 }
-/* 为散点图绑定「点击趋势线显示公式」（幂等，仅绑一次） */
+/* 为散点图绑定「点击趋势线显示公式 / 点击数据点弹出车型参数详情」（幂等，仅绑一次） */
 function bindTrendClick(chartId){
   const inst=chart(chartId); if(!inst||inst.__tc) return; inst.__tc=true;
   inst.on('click', p=>{
-    const m=TREND_REGS[chartId]; if(!m) return;
-    const f=m[p.seriesName]; if(f) showToast(f);
+    const m=TREND_REGS[chartId];
+    if(m && m[p.seriesName]){ showToast(m[p.seriesName]); return; }
+    if(p.data && p.data.rec){ openSpecModal(p.data.rec); }
   });
 }
 /* 散点 tooltip 车型名：产品商标 + 通用名称 */
@@ -1494,10 +1627,10 @@ function updateKPIs(rows){
   document.getElementById('kd_覆盖批次').textContent = `范围 ${state.bFrom}~${state.bTo}`;
   document.getElementById('kd_公告企业').textContent = `BEV ${bev} / PHEV/EREV ${n-bev}`;
   document.getElementById('kd_BEV 占比').textContent = `PHEV/EREV ${(n? (n-bev)/n*100:0).toFixed(1)}%`;
-  const rB = avg(rows.filter(r=>r[I.t]==='BEV'),I.r), rP = avg(rows.filter(r=>r[I.t]==='PHEV'),I.r);
-  document.getElementById('kd_平均纯电续航').textContent = (rB||rP)?`BEV ${(rB||0).toFixed(0)} / PHEV/EREV ${(rP||0).toFixed(0)}`:'暂无数据';
-  const pB = avg(rows.filter(r=>r[I.t]==='BEV'),I.tp), pP = avg(rows.filter(r=>r[I.t]==='PHEV'),I.tp);
-  document.getElementById('kd_平均电机总功率').textContent = (pB||pP)?`BEV ${(pB||0).toFixed(0)} / PHEV/EREV ${(pP||0).toFixed(0)}`:'暂无数据';
+  const rB = avg(rows.filter(r=>r[I.t]==='BEV'),I.r), rP = avg(rows.filter(r=>r[I.t]==='PHEV'),I.r), rMed = median(rows,I.r);
+  document.getElementById('kd_平均纯电续航').textContent = (rB||rP)?`BEV ${(rB||0).toFixed(0)} / PHEV ${(rP||0).toFixed(0)} · 中位 ${rMed!=null?rMed.toFixed(0):'-'} km`:'暂无数据';
+  const pB = avg(rows.filter(r=>r[I.t]==='BEV'),I.tp), pP = avg(rows.filter(r=>r[I.t]==='PHEV'),I.tp), pMed = median(rows,I.tp);
+  document.getElementById('kd_平均电机总功率').textContent = (pB||pP)?`BEV ${(pB||0).toFixed(0)} / PHEV ${(pP||0).toFixed(0)} · 中位 ${pMed!=null?pMed.toFixed(0):'-'} kW`:'暂无数据';
 }
 
 /* ==================== Panel 1 ==================== */
@@ -1645,9 +1778,9 @@ function chPtq(rows){
   for(const r of rows){
     if(r[I.drive]==null||!r[I.tq]) continue;
     if(r[I.drive]===0 && r[I.fp]&&r[I.tq]){
-      grp.two.push({value:[r[I.fp],r[I.tq]], n:r[I.gn], b:r[I.bd]});
+      grp.two.push({value:[r[I.fp],r[I.tq]], n:r[I.gn], b:r[I.bd], rec:r});
     }else if(r[I.drive]===1 && r[I.tp]){
-      grp.four.push({value:[r[I.tp],r[I.tq]], n:r[I.gn], b:r[I.bd]});
+      grp.four.push({value:[r[I.tp],r[I.tq]], n:r[I.gn], b:r[I.bd], rec:r});
     }
   }
   const trT = trendSeries(grp.two.map(p=>p.value),'#D97757','两驱趋势线');
@@ -1661,20 +1794,20 @@ function chPtq(rows){
     {name:'四驱（双电机）',type:'scatter',data:grp.four,symbolSize:7,symbol:'diamond',itemStyle:{color:`rgba(124,92,191,${TC().scatterA})`},large:true,largeThreshold:800}
   ];
   trends.forEach(t=>fin.push(t));
-  chart('chPtq').setOption({
+  chart('chPtq').setOption(Object.assign({
     tooltip:Object.assign({trigger:'item',
       formatter:p=>{
         const t=trends.find(x=>x.name===p.seriesName);
         if(t) return t.tooltip.formatter();
         const four=p.seriesName.indexOf('四驱')===0;
-        return `${p.seriesName} · 品牌车型：<b>${brandName(p)}</b><br>${four?'系统总功率':'前电机功率'} <b>${p.data.value[0]}</b> kW<br>${four?'系统总扭矩':'前电机扭矩'} <b>${p.data.value[1]}</b> Nm`;
+        return scatterTip(p, four?'系统总功率':'前电机功率', 'kW', four?'系统总扭矩':'前电机扭矩', 'Nm');
       }},TT),
     legend:LG({data:['两驱（单电机）','四驱（双电机）',...trends.map(t=>t.name)]}),
     grid:GRID(),
     xAxis:Object.assign({type:'value',name:'功率 kW',nameLocation:'middle',nameGap:26,nameTextStyle:{color:TC().axis},scale:true},AXS()),
-    yAxis:Object.assign({type:'value',name:'扭矩 Nm',nameTextStyle:{color:TC().axis},scale:true},AXS()),
+    yAxis:Object.assign({type:'value',name:'扭矩 Nm',nameTextStyle:{color:TC().axis},scale:true,min:0},AXS()),
     series:fin
-  },true);
+  }, scatterExtras('NEV_功率扭矩散点')),true);
 }
 function chPwTrend(rows){
   const bs = byBatch(rows);
@@ -1766,21 +1899,21 @@ function chDv(rows){
   },true);
 }
 function chDvEp(rows){
-  const pts = rows.filter(r=>r[I.dv]!=null&&r[I.ep]!=null).map(r=>({value:[+(r[I.dv]/1000).toFixed(2),r[I.ep]], n:r[I.gn], b:r[I.bd]}));
+  const pts = rows.filter(r=>r[I.dv]!=null&&r[I.ep]!=null).map(r=>({value:[+(r[I.dv]/1000).toFixed(2),r[I.ep]], n:r[I.gn], b:r[I.bd], rec:r}));
   const tr = trendSeries(pts.map(p=>p.value),'#D4A94E','PHEV/EREV趋势线');
   TREND_REGS['chDvEp'] = tr?{[tr.name]:tr.__formula}:{};
   setInsight('chDvEp', pts.length?`样本 <em>${fmt(pts.length)}</em> 组 · 平均排量 <em>${(pts.reduce((a,p)=>a+p.value[0],0)/pts.length).toFixed(2)} L</em> · 平均功率 <em>${(pts.reduce((a,p)=>a+p.value[1],0)/pts.length).toFixed(0)} kW</em>`:'暂无排量×功率样本');
   const series=[{type:'scatter',name:'PHEV/EREV',data:pts,symbolSize:7,itemStyle:{color:`rgba(169,127,169,${TC().scatterA})`}}];
   if(tr) series.push(tr);
-  chart('chDvEp').setOption({
+  chart('chDvEp').setOption(Object.assign({
     tooltip:Object.assign({trigger:'item',
-      formatter:p=>p.seriesName==='PHEV/EREV趋势线'?tr.tooltip.formatter():`PHEV/EREV · 品牌车型：<b>${brandName(p)}</b><br>排量 <b>${p.data.value[0]}</b> L · 功率 <b>${p.data.value[1]}</b> kW`},TT),
+      formatter:p=>p.seriesName==='PHEV/EREV趋势线'?tr.tooltip.formatter():scatterTip(p,'排量','L','功率','kW')},TT),
     legend:LG({data:tr?['PHEV/EREV','PHEV/EREV趋势线']:['PHEV/EREV']}),
     grid:GRID(),
     xAxis:Object.assign({type:'value',name:'排量 L',nameLocation:'middle',nameGap:26,nameTextStyle:{color:TC().axis},scale:true},AXS()),
-    yAxis:Object.assign({type:'value',name:'功率 kW',nameTextStyle:{color:TC().axis},scale:true},AXS()),
+    yAxis:Object.assign({type:'value',name:'功率 kW',nameTextStyle:{color:TC().axis},scale:true,min:0},AXS()),
     series
-  },true);
+  }, scatterExtras('NEV_排量功率散点')),true);
 }
 function chEsTop(rows){
   const es = groupCount(rows,I.es,12);
@@ -1878,7 +2011,7 @@ function chRgP(rows){
 function chCr(rows){
   const bevP=[],phevP=[];
   for(const r of rows){
-    if(r[I.c]!=null&&r[I.r]!=null){ (r[I.t]==='BEV'?bevP:phevP).push({value:[r[I.c],r[I.r]], n:r[I.gn], b:r[I.bd]}); }
+    if(r[I.c]!=null&&r[I.r]!=null){ (r[I.t]==='BEV'?bevP:phevP).push({value:[r[I.c],r[I.r]], n:r[I.gn], b:r[I.bd], rec:r}); }
   }
   // BEV 与 PHEV/EREV 分别提供趋势线（散点对象取 value 数组）
   const allPts = bevP.concat(phevP).map(p=>p.value);
@@ -1896,19 +2029,19 @@ function chCr(rows){
   ];
   const lg=['BEV','PHEV/EREV'];
   trends.forEach(t=>{series.push(t);lg.push(t.name);});
-  chart('chCr').setOption({
+  chart('chCr').setOption(Object.assign({
     tooltip:Object.assign({trigger:'item',
       formatter:p=>{
         const t=trends.find(x=>x.name===p.seriesName);
         if(t) return t.tooltip.formatter();
-        return `${p.seriesName} · 品牌车型：<b>${brandName(p)}</b><br>容量 <b>${p.data.value[0]}</b> kWh · 续航 <b>${p.data.value[1]}</b> km`;
+        return scatterTip(p,'电池容量','kWh','纯电续航','km');
       }},TT),
     legend:LG({data:lg}),
     grid:GRID(),
     xAxis:Object.assign({type:'value',name:'容量 kWh',nameLocation:'middle',nameGap:26,nameTextStyle:{color:TC().axis},scale:true},AXS()),
-    yAxis:Object.assign({type:'value',name:'续航 km',nameTextStyle:{color:TC().axis},scale:true},AXS()),
+    yAxis:Object.assign({type:'value',name:'续航 km',nameTextStyle:{color:TC().axis},scale:true,min:0},AXS()),
     series
-  },true);
+  }, scatterExtras('NEV_容量续航散点')),true);
 }
 function chBtTrend(rows){
   const bs = byBatch(rows);
@@ -2002,34 +2135,55 @@ function insight4(rows){
 /* ==================== Panel D 分布格局（配置驱动，增减维度改 DIST_DEFS） ==================== */
 const spl = n => { const m=String(n).match(/^(.*?)\((.*)\)$/); return m?[m[1],m[2]]:[String(n),'']; };
 const DIST_DEFS = [
-  {id:'dRvsLen',  t:'纯电续航 × 尺寸',                 sub:'EV Range vs Length · 散点 · BEV/PHEV 分列趋势线', yK:I.r, xK:I.ab, yN:'纯电续航里程(km)', xN:'轴距(mm)'},
-  {id:'dCvsRg',   t:'电池容量 × 纯电续航',             sub:'Energy vs EV Range · 容量-续航匹配关系散点',      yK:I.c, xK:I.r, yN:'电池容量(kWh)',    xN:'纯电续航里程(km)'},
-  {id:'dEcVsRg',  t:'百公里电耗 × 纯电续航',           sub:'Energy Consumption vs EV Range · 能效水平散点',   yK:I.ec,xK:I.r, yN:'百公里电耗(kWh/100km)', xN:'纯电续航里程(km)'},
-  {id:'dEdVsRg',  t:'能量密度 × 纯电续航',             sub:'Energy Density vs EV Range · 技术水平散点',       yK:I.ed,xK:I.r, yN:'电池能量密度(Wh/kg)', xN:'纯电续航里程(km)'},
-  {id:'dMassLen', t:'整备质量 × 尺寸',                 sub:'Curb Mass vs Length · 重量-尺寸分布散点',         yK:I.w, xK:I.ab, yN:'整备质量(kg)',     xN:'轴距(mm)'}
+  {id:'dRvsLen',  t:'纯电续航 × 轴距',                 sub:'轴距口径 · 滚轮缩放 / 点击点看详情',           yK:I.r, xK:I.ab, yN:'纯电续航里程(km)', xN:'轴距(mm)'},
+  {id:'dCvsRg',   t:'电池容量 × 纯电续航',             sub:'容量-续航匹配关系 · 滚轮缩放 / 点击点看详情',   yK:I.c, xK:I.r, yN:'电池容量(kWh)',    xN:'纯电续航里程(km)'},
+  {id:'dEcVsRg',  t:'百公里电耗 × 纯电续航',           sub:'能效水平 · 滚轮缩放 / 点击点看详情',           yK:I.ec,xK:I.r, yN:'百公里电耗(kWh/100km)', xN:'纯电续航里程(km)'},
+  {id:'dEdVsRg',  t:'能量密度 × 纯电续航',             sub:'技术水平 · 滚轮缩放 / 点击点看详情',           yK:I.ed,xK:I.r, yN:'电池能量密度(Wh/kg)', xN:'纯电续航里程(km)'},
+  {id:'dMassLen', t:'整备质量 × 轴距',                 sub:'轴距口径 · 滚轮缩放 / 点击点看详情',           yK:I.w, xK:I.ab, yN:'整备质量(kg)',     xN:'轴距(mm)'}
 ];
 function initDist(){
   const g=document.getElementById('distGrid'); if(!g)return;
   g.innerHTML = DIST_DEFS.map(d=>
     `<div class="card c-s6"><div class="c-h"><div class="c-t">${d.t}</div><div class="c-s">${d.sub}</div></div>`+
     `<div class="chart" id="${d.id}"></div></div>`).join('');
+  const bh = document.getElementById('btnHiLatest');
+  if(bh){
+    bh.textContent = `★ 高亮最新批（第 ${META_CUR.batchMax} 批）`;
+    bh.onclick = ()=>{
+      state.hiLatest = !state.hiLatest;
+      bh.classList.toggle('on', state.hiLatest);
+      renderDists(filtered());
+    };
+  }
 }
 function renderDists(rows){
+  const latestB = META_CUR.batchMax;
   for(const d of DIST_DEFS){
     if(!document.getElementById(d.id)) continue;
-    const bevP=[], phevP=[];
+    const bevP=[], phevP=[], hiP=[];
     for(const r of rows){
       const x=r[d.xK], y=r[d.yK];
-      if(x!=null&&y!=null){ (r[I.t]==='BEV'?bevP:phevP).push({value:[x,y], n:r[I.gn], b:r[I.bd]}); }
+      if(x!=null&&y!=null){
+        const pt={value:[x,y], n:r[I.gn], b:r[I.bd], rec:r};
+        (r[I.t]==='BEV'?bevP:phevP).push(pt);
+        if(state.hiLatest && r[I.b]===latestB) hiP.push(pt);
+      }
     }
     const trB=trendSeries(bevP.map(p=>p.value),'#D97757','BEV趋势线');
     const trP=trendSeries(phevP.map(p=>p.value),'#6B9BD1','PHEV/EREV趋势线');
     const trends=[trB,trP].filter(Boolean);
     TREND_REGS[d.id]=Object.fromEntries(trends.map(t=>[t.name,t.__formula]));
+    const lgData=['BEV','PHEV/EREV',...trends.map(t=>t.name)];
     const series=[
       {name:'BEV',type:'scatter',data:bevP,symbolSize:6,itemStyle:{color:`rgba(217,119,87,${TC().scatterA})`},large:true,largeThreshold:800},
       {name:'PHEV/EREV',type:'scatter',data:phevP,symbolSize:6,itemStyle:{color:`rgba(107,155,209,${TC().scatterA})`},large:true,largeThreshold:800}
     ];
+    if(state.hiLatest && hiP.length){
+      const hiName = `第${latestB}批`;
+      lgData.push(hiName);
+      series.push({name:hiName,type:'scatter',data:hiP,symbolSize:9,z:10,
+        itemStyle:{color:'#D4A94E',borderColor:'#FFFFFF',borderWidth:1.3,shadowBlur:6,shadowColor:'rgba(212,169,78,.6)'}});
+    }
     trends.forEach(t=>series.push(t));
     /* 要点：分燃料类型的均值与极值（随全局筛选联动） */
     const fv = v => v>=100 ? Math.round(v).toLocaleString('zh-CN') : (+v.toFixed(1));
@@ -2044,21 +2198,20 @@ function renderDists(rows){
     const part=(nm,s)=>s?`${nm}：${xn}均值 <em>${fv(s.xm)}</em>（极值 ${fv(s.xmin)}~${fv(s.xmax)}）${xu} · ${yn}均值 <em>${fv(s.ym)}</em>（极值 ${fv(s.ymin)}~${fv(s.ymax)}）${yu}`:'';
     const sB=stat(bevP), sP=stat(phevP);
     const segs=[['BEV',sB],['PHEV/EREV',sP]].filter(x=>x[1]).map(x=>part(x[0],x[1])).join(' ｜ ');
-    setInsight(d.id, segs?`${segs}（样本 <em>${fmt(bevP.length+phevP.length)}</em> 组）`:'当前筛选无有效样本');
-    chart(d.id).setOption({
+    setInsight(d.id, segs?`${segs}（样本 <em>${fmt(bevP.length+phevP.length)}</em> 组${state.hiLatest?` · 高亮第${latestB}批 <em>${hiP.length}</em> 款`:''}）`:'当前筛选无有效样本');
+    chart(d.id).setOption(Object.assign({
       tooltip:Object.assign({trigger:'item',
         formatter:p=>{
           const t=trends.find(x=>x.name===p.seriesName);
           if(t) return t.tooltip.formatter();
-          const [xn,xu]=spl(d.xN), [yn,yu]=spl(d.yN);
-          return `${p.seriesName} · 品牌车型：<b>${brandName(p)}</b><br>${xn}：<b>${p.data.value[0]} ${xu}</b><br>${yn}：<b>${p.data.value[1]} ${yu}</b>`;
+          return scatterTip(p, xn, xu, yn, yu);
         }},TT),
-      legend:LG({data:['BEV','PHEV/EREV',...trends.map(t=>t.name)]}),
+      legend:LG({data:lgData}),
       grid:GRID(),
       xAxis:Object.assign({type:'value',name:d.xN,nameLocation:'middle',nameGap:26,nameTextStyle:{color:TC().axis},scale:true},AXS()),
-      yAxis:Object.assign({type:'value',name:d.yN,nameTextStyle:{color:TC().axis},scale:true},AXS()),
+      yAxis:Object.assign({type:'value',name:d.yN,nameTextStyle:{color:TC().axis},scale:true,min:0},AXS()),
       series
-    },true);
+    }, scatterExtras('NEV_'+d.t.replace(/\s+/g,''))),true);
     bindTrendClick(d.id);
   }
 }
@@ -3097,7 +3250,7 @@ const tblState={q:'',k:I.b,d:-1,page:0,per:20};
 const escH=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 function tblData(){
   const q=tblState.q.trim().toLowerCase();
-  let rs=q?filtered().filter(r=>[I.e,I.bd,I.m].some(i=>r[i]&&String(r[i]).toLowerCase().includes(q))):filtered();
+  let rs=q?filtered().filter(r=>[I.e,I.bd,I.gn,I.m].some(i=>r[i]&&String(r[i]).toLowerCase().includes(q))):filtered();
   rs=[...rs].sort((a,b)=>{
     const va=a[tblState.k],vb=b[tblState.k];
     if(va==null&&vb==null)return 0;
@@ -3122,7 +3275,7 @@ function renderTable(resetPage){
   if(resetPage||tblState.page>=pages)tblState.page=0;
   const pg=Math.min(tblState.page,pages-1);
   const slice=rs.slice(pg*tblState.per,(pg+1)*tblState.per);
-  body.innerHTML=slice.length?slice.map(r=>'<tr>'+TBL_COLS.map(c=>{
+  body.innerHTML=slice.length?slice.map((r,idx)=>`<tr data-ri="${idx}">`+TBL_COLS.map(c=>{
       let v=r[c.i];
       if(c.i===I.t&&v==='PHEV')v='PHEV/EREV';   // 展示层统一 PHEV/EREV
       if(c.i===I.drive)v=DRIVE_TXT(v);          // 驱动形式 0/1 → 两驱/四驱
@@ -3131,6 +3284,9 @@ function renderTable(resetPage){
       return '<td title="'+escH(v)+'">'+escH(v)+'</td>';
     }).join('')+'</tr>').join('')
     :`<tr><td class="na" colspan="${TBL_COLS.length}">无匹配记录</td></tr>`;
+  body.querySelectorAll('tr[data-ri]').forEach(tr=>{
+    tr.onclick=()=>{ const r=slice[+tr.dataset.ri]; if(r) openSpecModal(r); };
+  });
   document.getElementById('tblInfo').innerHTML=
     `命中 <b>${rs.length.toLocaleString('zh-CN')}</b> 条 · 第 ${pg+1} / ${pages} 页`;
   document.getElementById('tblPrev').disabled=pg<=0;
@@ -3141,8 +3297,61 @@ function initTable(){
   if(!inp)return;
   let tm=null;
   inp.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{tblState.q=inp.value;renderTable(true);},200);};
+  const per=document.getElementById('tblPer');
+  if(per) per.onchange=()=>{tblState.per=+per.value||20;renderTable(true);};
   document.getElementById('tblPrev').onclick=()=>{tblState.page--;renderTable(false);};
   document.getElementById('tblNext').onclick=()=>{tblState.page++;renderTable(false);};
+}
+/* ==================== 车型参数详情弹窗 ==================== */
+function openSpecModal(r){
+  const mask=document.getElementById('specMask'); if(!mask||!r)return;
+  const isBev = r[I.t]==='BEV';
+  const titleName = [r[I.bd], r[I.gn]].filter(Boolean).join(' · ') || r[I.m] || '车型参数详情';
+  document.getElementById('specTitle').innerHTML =
+    `<span>${escH(titleName)}</span><span class="spec-badge ${isBev?'bev':'phev'}">${isBev?'BEV':'PHEV/EREV'}</span>`;
+  document.getElementById('specSub').textContent =
+    `第 ${r[I.b]} 批 · ${r[I.m]||'无产品型号'}${r[I.e]?' · '+r[I.e]:''}`;
+  const pnRaw = r[I.pn] ? String(r[I.pn]).split('|').pop() : null;
+  const kv = (k,v,unit,wide)=>{
+    const empty = v==null || v==='';
+    const disp = empty ? '未填报' : (typeof v==='number' ? v.toLocaleString('zh-CN')+(unit?' '+unit:'') : String(v)+(unit?' '+unit:''));
+    return `<div class="spec-kv${wide?' wide':''}"><div class="k">${k}</div><div class="v${empty?' na':''}">${escH(disp)}</div></div>`;
+  };
+  const secs = [
+    ['基本信息', [
+      kv('批次', r[I.b], '批'), kv('产品型号', r[I.m]), kv('企业名称', r[I.e]),
+      kv('产品商标', r[I.bd]), kv('通用名称', r[I.gn]), kv('动力类型', isBev?'BEV（纯电动）':'PHEV/EREV（插电/增程）'),
+      kv('细分市场', r[I.s]), kv('公告产品名称', pnRaw)
+    ]],
+    ['电池与续航', [
+      kv('纯电续航里程', r[I.r], 'km'), kv('电池容量', r[I.c], 'kWh'), kv('电池类型', r[I.bt]),
+      kv('能量密度', r[I.ed], 'Wh/kg'), kv('百公里电耗', r[I.ec], 'kWh/100km')
+    ]],
+    ['驱动与动力', [
+      kv('驱动形式', DRIVE_TXT(r[I.drive]) || null),
+      kv('前电机功率', r[I.fp], 'kW'), kv('后电机功率', r[I.rp], 'kW'), kv('电机总功率', r[I.tp], 'kW'),
+      kv('系统扭矩', r[I.tq], 'Nm'), kv('电机生产企业', r[I.ms]),
+      kv('发动机排量', isBev?'不适用(BEV)':r[I.dv], isBev?'':'mL'),
+      kv('发动机功率', isBev?'不适用(BEV)':r[I.ep], isBev?'':'kW'),
+      kv('综合油耗', isBev?'不适用(BEV)':r[I.fo], isBev?'':'L/100km'),
+      kv('发动机生产企业', isBev?'不适用(BEV)':r[I.es])
+    ]],
+    ['车身与市场', [
+      kv('车长', r[I.lg], 'mm'), kv('轴距', r[I.ab], 'mm'), kv('整备质量', r[I.w], 'kg'),
+      kv('月销量（参考）', r[I.sn], '辆'), kv('数据来源', r[I.src], '', true)
+    ]]
+  ];
+  document.getElementById('specBody').innerHTML = secs.map(([t,items])=>
+    `<div><div class="spec-sec-t">${t}</div><div class="spec-grid">${items.join('')}</div></div>`).join('');
+  mask.classList.add('open');
+}
+function initSpecModal(){
+  const mask=document.getElementById('specMask'), btn=document.getElementById('specClose');
+  if(!mask)return;
+  const close=()=>mask.classList.remove('open');
+  if(btn) btn.onclick=close;
+  mask.onclick=e=>{ if(e.target===mask) close(); };
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&mask.classList.contains('open')) close(); });
 }
 
 /* ==================== 数据管理：导出 ==================== */
@@ -3209,9 +3418,9 @@ function exportCsv(){
 /* ==================== 数据管理：导入 ==================== */
 const NUM_RANGES_JS = {
   w:[[300,4500],[500,4500]], r:[[50,1500],[20,600]], c:[[2,250],[1,120]],
-  ed:[[50,400],[30,400]], ec:[[3,40],[3,40]], pp:[[5,1500],[5,800]], tp:[[5,1500],[5,800]],
+  ed:[[50,400],[30,400]], ec:[[3,40],[3,40]], fp:[[5,2500],[5,1200]], pp:[[5,2500],[5,1200]], tp:[[5,2500],[5,1200]],
   tq:[[20,30000],[20,30000]], fo:[null,[0.1,20]], dv:[null,[300,6000]], ep:[null,[10,600]],
-  ab:[[1800,4200],[1800,4200]], lg:[[2600,6600],[2600,6600]]
+  ab:[[1600,4200],[1600,4200]], lg:[[2600,6600],[2600,6600]]
 };
 function jsCleanNum(v){
   if(v==null) return null;
@@ -3301,13 +3510,12 @@ function parseImportedSheet(aoa, fname){
       lg:(H['车长(mm)']!=null?jsCleanNum(g(row,'车长(mm)')):null),sn:(H['月销量(辆)']!=null?jsCleanNum(g(row,'月销量(辆)')):null)};
     const val={};
     for(const k in raw){
-      const s=(k==='lg'||k==='sn'||k==='fp'||k==='tp'||k==='tq'||k==='rp'||k==='rt2')?(raw[k]==null?null:raw[k]):jsSanitize(k,raw[k],ptype);
+      const s=(k==='sn'||k==='tq'||k==='rp'||k==='rt2')?(raw[k]==null?null:raw[k]):jsSanitize(k,raw[k],ptype);
       if(raw[k]!=null&&s==null) cleaned++;
       val[k]=s;
     }
-    // 驱动形式派生：后电机有值 或 总>前 ⇒ 四驱；否则两驱
-    let drive='两驱';
-    if(val.rp!=null||(val.tp!=null&&val.fp!=null&&val.tp>val.fp)) drive='四驱';
+    // 驱动形式派生：与 RAW_INIT 同构（1=四驱 / 0=两驱 / null=未知）
+    const drive = (val.fp!=null && val.rp!=null) ? 1 : (val.tp!=null && val.fp!=null && val.tp>val.fp) ? 1 : (val.fp!=null ? 0 : null);
     records.push([batch,ptype,jsCleanSeg(g(row,'细分市场')),jsCleanStr(g(row,'企业名称')),val.w,val.r,val.c,jsNormBt(g(row,'电池类型')),
       val.ed,val.ec,val.fp,val.tp,jsCleanStr(g(row,'电机生产企业')),val.tq,val.fo,val.dv,val.ep,jsCleanStr(g(row,'发动机生产企业')),jsCleanStr(g(row,'数据来源')),
       jsCleanStr(g(row,'产品型号')),jsCleanStr(g(row,'产品商标')),jsNormTax(g(row,'是否减免购置税')),val.ab,val.lg,jsCleanStr(g(row,'通用名称')),
@@ -3336,7 +3544,11 @@ function applyNewData(records,fname){
   document.getElementById('hBCnt').textContent = META_CUR.batchCount;
   document.getElementById('hGen').textContent = META_CUR.generatedAt;
   // 重置筛选并重建选项（initFilters 内会按新数据重建细分市场并全选）
-  state.bFrom=META_CUR.batchMin; state.bTo=META_CUR.batchMax; state.type='ALL';
+  state.bFrom=META_CUR.batchMin; state.bTo=META_CUR.batchMax; state.type='ALL'; state.q='';
+  const gs=document.getElementById('globalSearch'), gc=document.getElementById('gsClr');
+  if(gs) gs.value=''; if(gc) gc.classList.remove('show');
+  const bh=document.getElementById('btnHiLatest');
+  if(bh) bh.textContent=`★ 高亮最新批（第 ${META_CUR.batchMax} 批）`;
   initFilters();
   updateAll();
 }
@@ -3587,10 +3799,19 @@ function initFilters(){
   sF.value = state.sales;
   sF.onchange = ()=>{ state.sales = sF.value; updateAll(); };
 
+  const gInp = document.getElementById('globalSearch'), gClr = document.getElementById('gsClr');
+  if(gInp){
+    let gTm=null;
+    const syncClr=()=>{ if(gClr) gClr.classList.toggle('show', !!gInp.value.trim()); };
+    gInp.oninput = ()=>{ syncClr(); clearTimeout(gTm); gTm=setTimeout(()=>{ state.q=gInp.value; updateAll(); },200); };
+    if(gClr) gClr.onclick = ()=>{ gInp.value=''; state.q=''; syncClr(); updateAll(); gInp.focus(); };
+  }
+
   document.getElementById('fReset').onclick = ()=>{
     state.bFrom=META_CUR.batches[0]; state.bTo=META_CUR.batches[META_CUR.batches.length-1];
-    state.type='ALL'; state.sales='ALL';
+    state.type='ALL'; state.sales='ALL'; state.q='';
     bF.value=state.bFrom; bT.value=state.bTo; sF.value='ALL';
+    if(gInp) gInp.value=''; if(gClr) gClr.classList.remove('show');
     document.querySelectorAll('#typeGroup button').forEach(b=>b.classList.toggle('on',b.dataset.t==='ALL'));
     setAllSegs(true);
   };
@@ -3637,6 +3858,7 @@ initCardInsights();
 initGapBtn();
 initToTop();
 initTable();
+initSpecModal();
 document.getElementById('btnTheme').onclick = toggleTheme;
 updateAll();
 renderSales();
