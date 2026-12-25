@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "copyright": "Copyright © 2026 David YE",
-  "generated_at_utc": "2026-12-24T14:46:56+00:00",
+  "generated_at_utc": "2026-12-25T15:55:26+00:00",
   "input": {
     "filename": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-    "sha256": "c68698e12fb608cf79d918ce7f1fb55b3c92e7459c3ad001e9f4ddb36cd5b9be",
+    "sha256": "10b2e06d93eb2d4118dc64ffb2a4f854783f9174535f9344b682f0faffe37c5d",
     "worksheet": "NEV公告参数汇总"
   },
   "dataset": {
@@ -137,9 +137,9 @@
   "coverage": {
     "整备质量": {
       "header": "整备质量(kg)",
-      "populated": 5271,
-      "coverage": 0.939237,
-      "missing": 341
+      "populated": 5250,
+      "coverage": 0.935495,
+      "missing": 362
     },
     "纯电续航": {
       "header": "纯电续航里程(km)",
@@ -149,9 +149,9 @@
     },
     "电池容量": {
       "header": "电池容量(kWh)",
-      "populated": 5443,
-      "coverage": 0.969886,
-      "missing": 169
+      "populated": 5418,
+      "coverage": 0.965431,
+      "missing": 194
     },
     "电池能量密度": {
       "header": "电池能量密度(Wh/kg)",
@@ -161,9 +161,9 @@
     },
     "百公里电耗": {
       "header": "百公里电耗(kWh/100km)",
-      "populated": 5231,
-      "coverage": 0.93211,
-      "missing": 381
+      "populated": 5230,
+      "coverage": 0.931932,
+      "missing": 382
     },
     "前电机功率": {
       "header": "前电机功率/扭矩",
@@ -185,9 +185,9 @@
     },
     "发动机排量": {
       "header": "发动机排量(mL)",
-      "populated": 5041,
-      "coverage": 0.898254,
-      "missing": 571
+      "populated": 5023,
+      "coverage": 0.895046,
+      "missing": 589
     }
   },
   "range_checks": {
@@ -196,7 +196,7 @@
         300.0,
         10000.0
       ],
-      "numeric_values": 5271,
+      "numeric_values": 5250,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -214,7 +214,7 @@
         1.0,
         300.0
       ],
-      "numeric_values": 5443,
+      "numeric_values": 5418,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -232,7 +232,7 @@
         3.0,
         40.0
       ],
-      "numeric_values": 5231,
+      "numeric_values": 5230,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -251,17 +251,12 @@
         1500.0
       ],
       "numeric_values": 5432,
-      "outliers": 2,
+      "outliers": 1,
       "sample_outliers": [
         {
           "excel_row": 3324,
           "value": "2220",
           "parsed": 2220.0
-        },
-        {
-          "excel_row": 4896,
-          "value": "电机一(2):89;电机二(GM3001):66",
-          "parsed": 2.0
         }
       ]
     },
@@ -279,15 +274,9 @@
         300.0,
         8000.0
       ],
-      "numeric_values": 1700,
-      "outliers": 1,
-      "sample_outliers": [
-        {
-          "excel_row": 5510,
-          "value": 0,
-          "parsed": 0.0
-        }
-      ]
+      "numeric_values": 1660,
+      "outliers": 0,
+      "sample_outliers": []
     }
   },
   "quality_gates": {

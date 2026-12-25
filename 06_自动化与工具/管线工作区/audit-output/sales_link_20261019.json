@@ -12,7 +12,7 @@
   "sales_source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "base_rows": 5612,
-  "base_table_sha256": "c68698e12fb608cf79d918ce7f1fb55b3c92e7459c3ad001e9f4ddb36cd5b9be",
+  "base_table_sha256": "10b2e06d93eb2d4118dc64ffb2a4f854783f9174535f9344b682f0faffe37c5d",
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
   "dry_run": false,
@@ -45,7 +45,7 @@
    "40": "销量覆盖状态"
   },
   "note": "多候选一律 HOLD（未匹配-命名待锚定），严禁硬填；占位符通用名称不参与匹配（无车系身份）；未匹配一律留空，禁止写 0",
-  "base_table_sha256_prewrite": "25c1f43e9fccd06b208f7aed3698545da3d2bb329812bb5b4f18a1c96552e8b5",
+  "base_table_sha256_prewrite": "10b2e06d93eb2d4118dc64ffb2a4f854783f9174535f9344b682f0faffe37c5d",
   "base_table_sha256_note": "**落盘后**工作簿 sha256（小写 hex）；base_table_sha256_prewrite 为本次运行读取时的 sha；apply 需带 --expect-sha <prewrite 值>"
  },
  "summary": {
@@ -154,10 +154,10 @@
    "2026-09": 411
   },
   "union_series": 507,
-  "ledger_rows": 128,
-  "ledger_per_cell": 120,
-  "ledger_aggregate": 8,
-  "new_col_cells": 141,
+  "ledger_rows": 0,
+  "ledger_per_cell": 0,
+  "ledger_aggregate": 0,
+  "new_col_cells": 0,
   "ledger_rows_canonical": 6800,
   "ledger_per_cell_canonical": 6792,
   "ledger_aggregate_canonical": 8,
@@ -22749,9 +22749,8 @@
    "系列名": "eπ007",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 7,
-    "EREV": 5,
-    "PHEV": 3
+    "BEV": 10,
+    "EREV": 5
    }
   },
   {
@@ -22878,9 +22877,8 @@
    "系列名": "eπ007",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 7,
-    "EREV": 5,
-    "PHEV": 3
+    "BEV": 10,
+    "EREV": 5
    }
   },
   {
@@ -22991,9 +22989,8 @@
    "系列名": "智己LS6",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 4,
-    "PHEV": 3
+    "BEV": 17,
+    "EREV": 4
    }
   },
   {
@@ -23008,9 +23005,8 @@
    "系列名": "智己LS6",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 4,
-    "PHEV": 3
+    "BEV": 17,
+    "EREV": 4
    }
   },
   {
@@ -23073,9 +23069,24 @@
    "系列名": "eπ007",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 7,
-    "EREV": 5,
-    "PHEV": 3
+    "BEV": 10,
+    "EREV": 5
+   }
+  },
+  {
+   "sheet_row": 3355,
+   "批次": 398,
+   "产品型号": "CSA6489YFSHEV3",
+   "通用名称": "尚界 H5",
+   "车型名称": "尚界 H5",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "8205",
+   "系列名": "尚界H5",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 2,
+    "EREV": 2
    }
   },
   {
@@ -23383,6 +23394,22 @@
    }
   },
   {
+   "sheet_row": 4048,
+   "批次": 405,
+   "产品型号": "FZ6530REEVWD99B",
+   "通用名称": "D99",
+   "车型名称": "零跑D99",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "8298",
+   "系列名": "零跑D99",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 2,
+    "EREV": 2
+   }
+  },
+  {
    "sheet_row": 4126,
    "批次": 406,
    "产品型号": "FZ6470REEVC10S",
@@ -23474,9 +23501,8 @@
    "系列名": "智己LS6",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 4,
-    "PHEV": 3
+    "BEV": 17,
+    "EREV": 4
    }
   },
   {
@@ -23491,9 +23517,8 @@
    "系列名": "智己LS6",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 4,
-    "PHEV": 3
+    "BEV": 17,
+    "EREV": 4
    }
   },
   {
@@ -23625,6 +23650,22 @@
    }
   },
   {
+   "sheet_row": 4559,
+   "批次": 397,
+   "产品型号": "CSA6489YFSHEV1",
+   "通用名称": "尚界 H5",
+   "车型名称": "尚界 H5",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "8205",
+   "系列名": "尚界H5",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 2,
+    "EREV": 2
+   }
+  },
+  {
    "sheet_row": 4561,
    "批次": 397,
    "产品型号": "DFM7151S1F5REEV",
@@ -23636,9 +23677,8 @@
    "系列名": "eπ007",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 7,
-    "EREV": 5,
-    "PHEV": 3
+    "BEV": 10,
+    "EREV": 5
    }
   },
   {
@@ -23653,9 +23693,8 @@
    "系列名": "eπ007",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 7,
-    "EREV": 5,
-    "PHEV": 3
+    "BEV": 10,
+    "EREV": 5
    }
   },
   {
@@ -23771,6 +23810,22 @@
    }
   },
   {
+   "sheet_row": 5529,
+   "批次": 414,
+   "产品型号": "FZ6530REEVWD99D",
+   "通用名称": "D99",
+   "车型名称": "D99",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "8298",
+   "系列名": "零跑D99",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 2,
+    "EREV": 2
+   }
+  },
+  {
    "sheet_row": 5532,
    "批次": 414,
    "产品型号": "BH7151SHEVDCAS",
@@ -23820,8 +23875,8 @@
   }
  ],
  "energy_flag_anomalies_summary": {
-  "rows": 87,
-  "distinct_series": 26,
+  "rows": 91,
+  "distinct_series": 28,
   "distinct_series_names": [
    "IONIQ(艾尼氪)V",
    "eπ007",
@@ -23834,6 +23889,7 @@
    "小鹏GX",
    "小鹏P7+",
    "小鹏X9",
+   "尚界H5",
    "昊铂HL",
    "昊铂S600",
    "星海S7",
@@ -23848,7 +23904,8 @@
    "零跑C10",
    "零跑C11",
    "零跑C16",
-   "零跑D19"
+   "零跑D19",
+   "零跑D99"
   ],
   "rule": "`是否增程(EREV)=1` 的行，其所属车系按行级标签众数归类**不是** EREV → 单行标记与车系主身份矛盾（列级脏值嫌疑；也是 R2 会误判的集合）",
   "action": "本轮只登记，不清洗底表（Lead m00806④）"
