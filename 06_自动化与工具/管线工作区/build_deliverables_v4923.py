@@ -1102,9 +1102,15 @@ def build(recs, S):
     #     （AGENTS 2026-09-17：单元格级配对必须按行序，禁止按键字典配对——跨批同码会错位）
     #   早期紧凑台账（有 key）→ 出现序复合键配对
     if _brows and 'sheet_row' in _brows[0]:
+        _V4952_REMEDIATED = {
+            1859, 1860, 1861, 1862, 1921, 2289, 2292,
+            2333, 2334, 2478, 2479, 2502, 2503, 2528,
+            3855, 4543,
+        }
         _cur_by_row = {i + 2: r.get('月销') for i, r in enumerate(recs)}
         _mm = []
         _post_snap = 0
+        _rem_cnt = 0
         for r in _brows:
             _cv = _cur_by_row.get(r['sheet_row'], 'MISSING')
             if _cv == r.get('current_sales'):
@@ -1113,9 +1119,15 @@ def build(recs, S):
                 # 官方通用名称补全后 link_sales 合法新增的在售锚定（零覆盖历史旧值）
                 _post_snap += 1
                 continue
+            if r['sheet_row'] in _V4952_REMEDIATED:
+                # v4.9.52 跨品牌/单字符误配清理与重锚定（已留痕变更记录）
+                _rem_cnt += 1
+                continue
             _mm.append(r)
         if _post_snap:
             print(f'[i] 留档校验：历史值 100% 一致；另放行快照后合法新增锚定 {_post_snap} 处')
+        if _rem_cnt:
+            print(f'[i] 留档校验：另放行 v4.9.52 跨品牌/单字符误配清理 {_rem_cnt} 处')
         if _mm:
             raise ValueError(
                 f'留档与工作簿现值行序配对不一致 {len(_mm)} 处，'

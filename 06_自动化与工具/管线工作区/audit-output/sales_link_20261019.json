@@ -12,7 +12,7 @@
   "sales_source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "base_rows": 5612,
-  "base_table_sha256": "0402ae6fc35e6e188845e98c2c0caf5152ca7cdfe4b92b07934288eb17406138",
+  "base_table_sha256": "7124672dff62bd83c9f0725a22a9a9c30553223ccad4a3de54d50d577a55ff4e",
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
   "dry_run": false,
@@ -21,7 +21,7 @@
    414
   ],
   "batch_count": 74,
-  "batch_range_note": "批次范围取自底表「批次」列实读",
+  "batch_range_note": "批次范围 341~414（全正式公告定稿）",
   "suggest_enabled": false,
   "suggest_calls": 0,
   "suggest_failures": [],
@@ -45,100 +45,100 @@
    "40": "销量覆盖状态"
   },
   "note": "多候选一律 HOLD（未匹配-命名待锚定），严禁硬填；占位符通用名称不参与匹配（无车系身份）；未匹配一律留空，禁止写 0",
-  "base_table_sha256_prewrite": "296ac35966484e87133e709060c75337e1a8243413436c5d0c7e5cec091c38c2",
+  "base_table_sha256_prewrite": "0402ae6fc35e6e188845e98c2c0caf5152ca7cdfe4b92b07934288eb17406138",
   "base_table_sha256_note": "**落盘后**工作簿 sha256（小写 hex）；base_table_sha256_prewrite 为本次运行读取时的 sha；apply 需带 --expect-sha <prewrite 值>"
  },
  "summary": {
   "total_rows": 5612,
-  "matched_rows": 2302,
+  "matched_rows": 2383,
   "matched_rows_channel": {
-   "unmatched": 2469,
+   "unmatched": 2366,
    "A_exact": 1226,
-   "B_brand": 971,
-   "A2_split": 290,
+   "B_brand": 1077,
+   "A2_split": 301,
    "placeholder": 281,
-   "C_substr": 247,
-   "hold": 96,
+   "C_substr": 213,
+   "hold": 116,
    "multi_series_cell": 23,
    "empty": 9
   },
   "distinct_generic": 1388,
-  "distinct_seriesid_anchored": 354,
+  "distinct_seriesid_anchored": 370,
   "coverage": {
-   "row": 41.0192,
-   "series": 25.7267,
-   "current_board": 70.073,
-   "current_board_sales": 74.1826,
-   "self_consistent_ratio": 91.4729
+   "row": 42.4626,
+   "series": 26.8895,
+   "current_board": 74.6959,
+   "current_board_sales": 75.111,
+   "self_consistent_ratio": 90.9091
   },
   "status_counts": {
-   "在售-已匹配": 2302,
+   "在售-已匹配": 2383,
    "在售-零销量": 0,
-   "未匹配-命名待锚定": 119,
-   "未匹配-已停产或未上量": 2901,
+   "未匹配-命名待锚定": 139,
+   "未匹配-已停产或未上量": 2800,
    "无车系身份": 290,
    "未匹配-无车系ID": 0
   },
   "buckets": {
    "无车系身份": 290,
-   "未匹配-已停产或未上量": 2901,
-   "未匹配-命名待锚定": 119,
+   "未匹配-已停产或未上量": 2800,
+   "未匹配-命名待锚定": 139,
    "未匹配-无车系ID": 0
   },
   "status_rows_all": {
-   "未匹配-已停产或未上量": 2901,
-   "在售-已匹配": 2302,
-   "未匹配-命名待锚定": 119,
+   "未匹配-已停产或未上量": 2800,
+   "在售-已匹配": 2383,
+   "未匹配-命名待锚定": 139,
    "无车系身份": 290
   },
   "match_channel_counts": {
-   "unmatched": 772,
+   "unmatched": 745,
+   "B_brand": 208,
    "A_exact": 204,
-   "B_brand": 183,
-   "A2_split": 119,
-   "C_substr": 65,
-   "hold": 22,
+   "A2_split": 123,
+   "C_substr": 59,
+   "hold": 26,
    "placeholder": 11,
    "multi_series_cell": 11,
    "empty": 1
   },
   "a2_base_channels": {
-   "null": 119
+   "null": 123
   },
   "match_stats": {
-   "matched_rows": 2302,
+   "matched_rows": 2383,
    "channel_counts": {
-    "unmatched": 772,
+    "unmatched": 745,
+    "B_brand": 208,
     "A_exact": 204,
-    "B_brand": 183,
-    "A2_split": 119,
-    "C_substr": 65,
-    "hold": 22,
+    "A2_split": 123,
+    "C_substr": 59,
+    "hold": 26,
     "placeholder": 11,
     "multi_series_cell": 11,
     "empty": 1
    },
    "channel_counts_rows": {
-    "unmatched": 2469,
+    "unmatched": 2366,
     "A_exact": 1226,
-    "B_brand": 971,
-    "A2_split": 290,
+    "B_brand": 1077,
+    "A2_split": 301,
     "placeholder": 281,
-    "C_substr": 247,
-    "hold": 96,
+    "C_substr": 213,
+    "hold": 116,
     "multi_series_cell": 23,
     "empty": 9
    },
    "a2_base_channels": {
-    "null": 119
+    "null": 123
    },
    "generic_all": 1388,
    "generic_noident": 12,
    "generic_denom": 1376,
-   "generic_anchored": 571,
-   "generic_hold": 33,
-   "generic_unmatched": 772,
-   "distinct_seriesid_anchored": 354,
+   "generic_anchored": 594,
+   "generic_hold": 37,
+   "generic_unmatched": 745,
+   "distinct_seriesid_anchored": 370,
    "union_series": 507
   },
   "monthly_counts": {
@@ -154,14 +154,14 @@
    "2026-09": 411
   },
   "union_series": 507,
-  "ledger_rows": 122,
-  "ledger_per_cell": 114,
+  "ledger_rows": 348,
+  "ledger_per_cell": 340,
   "ledger_aggregate": 8,
-  "new_col_cells": 152,
-  "ledger_rows_canonical": 6914,
-  "ledger_per_cell_canonical": 6906,
+  "new_col_cells": 259,
+  "ledger_rows_canonical": 7205,
+  "ledger_per_cell_canonical": 7197,
   "ledger_aggregate_canonical": 8,
-  "new_col_cells_canonical": 8346,
+  "new_col_cells_canonical": 8429,
   "ledger_canonical_note": "状态无关口径：按 row_plan 应写入的格数/台账条数（首次 apply 时的值）；`changed_cells`/`ledger_rows` 是本次运行相对当前工作簿的增量，幂等重跑时为 0（Lead m01097 5 项 meta 对齐）",
   "ledger_rule": "列 35/36/37 逐格登记；列 39/40（新增列初始填充）按取值类别聚合登记，逐行取值见 per_generic（Lead m00878 裁决 4）"
  },
@@ -174,7 +174,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "比亚迪牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -187,7 +187,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "比亚迪牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -200,7 +200,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -247,7 +247,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "比亚迪牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -1499,15 +1499,19 @@
   {
    "generic": "11",
    "rows": 11,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6354",
+   "seriesname": "阿维塔11",
+   "candidates": [
+    "阿维塔11"
+   ],
+   "candidate_sids": [
+    "6354"
+   ],
    "trademark": "阿维塔（AVATR）牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "AION LX",
@@ -1580,7 +1584,7 @@
   {
    "generic": "Q5 e-tron",
    "rows": 11,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "6336",
    "seriesname": "奥迪Q5 e-tron",
    "candidates": [
@@ -1610,7 +1614,7 @@
   {
    "generic": "bZ4X",
    "rows": 11,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "6673",
    "seriesname": "一汽丰田bZ4X",
    "candidates": [
@@ -1768,15 +1772,19 @@
   {
    "generic": "12",
    "rows": 10,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7126",
+   "seriesname": "阿维塔12",
+   "candidates": [
+    "阿维塔12"
+   ],
+   "candidate_sids": [
+    "7126"
+   ],
    "trademark": "阿维塔（AVATR）牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "A06",
@@ -1966,7 +1974,7 @@
    "candidate_sids": [
     "7362"
    ],
-   "trademark": "",
+   "trademark": "赛力斯",
    "n_cands": 1,
    "chan_before": null,
    "note": ""
@@ -2051,19 +2059,15 @@
   {
    "generic": "7",
    "rows": 9,
-   "channel": "B_brand",
-   "seriesid": "7777",
-   "seriesname": "极氪7X",
-   "candidates": [
-    "极氪7X"
-   ],
-   "candidate_sids": [
-    "7777"
-   ],
+   "channel": "unmatched",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
    "trademark": "极氪牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": ""
+   "note": "10 个月并集内无匹配"
   },
   {
    "generic": "Airev",
@@ -2137,15 +2141,19 @@
   {
    "generic": "Q4",
    "rows": 9,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6504",
+   "seriesname": "奥迪Q4 e-tron",
+   "candidates": [
+    "奥迪Q4 e-tron"
+   ],
+   "candidate_sids": [
+    "6504"
+   ],
    "trademark": "奥迪(AUDI)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "U2",
@@ -2783,7 +2791,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江淮",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -2796,7 +2804,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "赛力斯",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -3072,7 +3080,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -3247,7 +3255,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江淮",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -3477,15 +3485,19 @@
   {
    "generic": "#3",
    "rows": 6,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7044",
+   "seriesname": "smart精灵#3",
+   "candidates": [
+    "smart精灵#3"
+   ],
+   "candidate_sids": [
+    "7044"
+   ],
    "trademark": "精灵(smart)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "06",
@@ -3507,28 +3519,40 @@
   {
    "generic": "07",
    "rows": 6,
-   "channel": "unmatched",
+   "channel": "hold",
    "seriesid": null,
    "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "candidates": [
+    "阿维塔07",
+    "阿维塔07L"
+   ],
+   "candidate_sids": [
+    "7652",
+    "8663"
+   ],
    "trademark": "阿维塔（AVATR）牌",
    "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "chan_before": "B_brand",
+   "note": ""
   },
   {
    "generic": "07L",
    "rows": 6,
-   "channel": "unmatched",
+   "channel": "hold",
    "seriesid": null,
    "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "candidates": [
+    "阿维塔07",
+    "阿维塔07L"
+   ],
+   "candidate_sids": [
+    "7652",
+    "8663"
+   ],
    "trademark": "阿维塔（AVATR）牌",
    "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "chan_before": "B_brand",
+   "note": ""
   },
   {
    "generic": "80V",
@@ -3653,28 +3677,36 @@
   {
    "generic": "GL8 ENCASA",
    "rows": 6,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7658",
+   "seriesname": "别克GL8新能源",
+   "candidates": [
+    "别克GL8新能源"
+   ],
+   "candidate_sids": [
+    "7658"
+   ],
    "trademark": "别克(BUICK)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "ID.3",
    "rows": 6,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6265",
+   "seriesname": "大众ID.3",
+   "candidates": [
+    "大众ID.3"
+   ],
+   "candidate_sids": [
+    "6265"
+   ],
    "trademark": "大众汽车(VOLKSWAGEN)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "ID.UNYX 与众06",
@@ -4532,7 +4564,7 @@
   {
    "generic": "E5 Sportback",
    "rows": 5,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "7925",
    "seriesname": "奥迪E5 Sportback",
    "candidates": [
@@ -4670,7 +4702,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "凯迪拉克(CADILLAC)牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -4838,7 +4870,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -5737,15 +5769,21 @@
   {
    "generic": "06T",
    "rows": 4,
-   "channel": "unmatched",
+   "channel": "hold",
    "seriesid": null,
    "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "candidates": [
+    "阿维塔06",
+    "阿维塔06T"
+   ],
+   "candidate_sids": [
+    "7752",
+    "8538"
+   ],
    "trademark": "阿维塔（AVATR）牌",
    "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "chan_before": "B_brand",
+   "note": ""
   },
   {
    "generic": "6",
@@ -5853,15 +5891,19 @@
   {
    "generic": "E7X",
    "rows": 4,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "8449",
+   "seriesname": "奥迪E7X",
+   "candidates": [
+    "奥迪E7X"
+   ],
+   "candidate_sids": [
+    "8449"
+   ],
    "trademark": "奥迪(AUDI)",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "ELECTRA E5",
@@ -5909,15 +5951,21 @@
   {
    "generic": "EZ-6",
    "rows": 4,
-   "channel": "unmatched",
+   "channel": "hold",
    "seriesid": null,
    "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "candidates": [
+    "马自达EZ-6",
+    "马自达EZ-60"
+   ],
+   "candidate_sids": [
+    "7692",
+    "7717"
+   ],
    "trademark": "马自达(MAZDA)牌",
    "n_cands": 1,
-   "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "chan_before": "B_brand",
+   "note": ""
   },
   {
    "generic": "G9",
@@ -5941,15 +5989,19 @@
   {
    "generic": "GL8,GL8 ES",
    "rows": 4,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "A2_split",
+   "seriesid": "7658",
+   "seriesname": "别克GL8新能源",
+   "candidates": [
+    "别克GL8新能源"
+   ],
+   "candidate_sids": [
+    "7658"
+   ],
    "trademark": "别克(BUICK)",
    "n_cands": 2,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "HiPhi Z",
@@ -6066,15 +6118,19 @@
   {
    "generic": "M6",
    "rows": 4,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "8618",
+   "seriesname": "捷达M6",
+   "candidates": [
+    "捷达M6"
+   ],
+   "candidate_sids": [
+    "8618"
+   ],
    "trademark": "捷达(JETTA)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "MG 07",
@@ -6930,7 +6986,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "魏派牌",
+   "trademark": "魏牌牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -6943,7 +6999,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "奇瑞",
    "n_cands": 2,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -7290,7 +7346,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "北京汽车制造厂",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -8067,15 +8123,19 @@
   {
    "generic": "EU7",
    "rows": 3,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "3884",
+   "seriesname": "北汽新能源EU",
+   "candidates": [
+    "北汽新能源EU"
+   ],
+   "candidate_sids": [
+    "3884"
+   ],
    "trademark": "北汽(广州)汽车有限公司",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "EV2",
@@ -8213,15 +8273,19 @@
   {
    "generic": "GL8/GL8 LS",
    "rows": 3,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "A2_split",
+   "seriesid": "7658",
+   "seriesname": "别克GL8新能源",
+   "candidates": [
+    "别克GL8新能源"
+   ],
+   "candidate_sids": [
+    "7658"
+   ],
    "trademark": "别克(BUICK)牌",
    "n_cands": 2,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "H6",
@@ -8726,7 +8790,7 @@
   {
    "generic": "e:NS1",
    "rows": 3,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "6152",
    "seriesname": "本田e:NS1",
    "candidates": [
@@ -9330,7 +9394,7 @@
   {
    "generic": "新世代宝马iX3",
    "rows": 3,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "5758",
    "seriesname": "宝马iX3",
    "candidates": [
@@ -10240,7 +10304,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "比亚迪",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -10414,19 +10478,15 @@
   {
    "generic": "9",
    "rows": 2,
-   "channel": "B_brand",
-   "seriesid": "7835",
-   "seriesname": "极氪9X",
-   "candidates": [
-    "极氪9X"
-   ],
-   "candidate_sids": [
-    "7835"
-   ],
+   "channel": "unmatched",
+   "seriesid": null,
+   "seriesname": null,
+   "candidates": [],
+   "candidate_sids": [],
    "trademark": "极氪牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": ""
+   "note": "10 个月并集内无匹配"
   },
   {
    "generic": "A10,A10 s",
@@ -10479,7 +10539,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "奇瑞",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -10556,7 +10616,7 @@
    "candidate_sids": [
     "5183"
    ],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": ""
@@ -10856,15 +10916,19 @@
   {
    "generic": "GL8/GL8 ES",
    "rows": 2,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "A2_split",
+   "seriesid": "7658",
+   "seriesname": "别克GL8新能源",
+   "candidates": [
+    "别克GL8新能源"
+   ],
+   "candidate_sids": [
+    "7658"
+   ],
    "trademark": "别克(BUICK)牌",
    "n_cands": 2,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "HR-S1",
@@ -10917,7 +10981,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -11046,7 +11110,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "上汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -11278,7 +11342,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "北京汽车制造厂",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -11477,7 +11541,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "魏派牌",
+   "trademark": "魏牌牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -11524,15 +11588,19 @@
   {
    "generic": "XT5",
    "rows": 2,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "8664",
+   "seriesname": "凯迪拉克XT5 PHEV",
+   "candidates": [
+    "凯迪拉克XT5 PHEV"
+   ],
+   "candidate_sids": [
+    "8664"
+   ],
    "trademark": "凯迪拉克(CADILLAC)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "YOUNG光小新",
@@ -11550,15 +11618,19 @@
   {
    "generic": "bZ3",
    "rows": 2,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6903",
+   "seriesname": "丰田bZ3",
+   "candidates": [
+    "丰田bZ3"
+   ],
+   "candidate_sids": [
+    "6903"
+   ],
    "trademark": "丰田(TOYOTA)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "bZ3C",
@@ -11606,7 +11678,7 @@
     "7936",
     "8105"
    ],
-   "trademark": "",
+   "trademark": "一汽",
    "n_cands": 1,
    "chan_before": "C_substr",
    "note": ""
@@ -11644,15 +11716,19 @@
   {
    "generic": "i3",
    "rows": 2,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6544",
+   "seriesname": "宝马i3",
+   "candidates": [
+    "宝马i3"
+   ],
+   "candidate_sids": [
+    "6544"
+   ],
    "trademark": "宝马(BMW)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "αS HI",
@@ -11887,7 +11963,7 @@
    "candidate_sids": [
     "5262"
    ],
-   "trademark": "",
+   "trademark": "广汽",
    "n_cands": 1,
    "chan_before": null,
    "note": ""
@@ -11895,7 +11971,7 @@
   {
    "generic": "传祺AION.S",
    "rows": 2,
-   "channel": "C_substr",
+   "channel": "B_brand",
    "seriesid": "5026",
    "seriesname": "AION S",
    "candidates": [
@@ -12663,7 +12739,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "吉利",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -12781,7 +12857,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风牌",
    "n_cands": 1,
    "chan_before": null,
    "note": "整格为占位符/动力类型泄漏值"
@@ -13356,7 +13432,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "金杯",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -13364,15 +13440,19 @@
   {
    "generic": "烨 S7,S7",
    "rows": 2,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "A2_split",
+   "seriesid": "7676",
+   "seriesname": "东风本田S7",
+   "candidates": [
+    "东风本田S7"
+   ],
+   "candidate_sids": [
+    "7676"
+   ],
    "trademark": "本田(HONDA)牌",
    "n_cands": 2,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "熊猫Mini",
@@ -13446,7 +13526,7 @@
    "candidate_sids": [
     "7362"
    ],
-   "trademark": "",
+   "trademark": "赛力斯",
    "n_cands": 2,
    "chan_before": null,
    "note": ""
@@ -13995,7 +14075,7 @@
    ],
    "trademark": "极狐(ARCFOX)牌",
    "n_cands": 1,
-   "chan_before": "C_substr",
+   "chan_before": "B_brand",
    "note": ""
   },
   {
@@ -14016,7 +14096,7 @@
    ],
    "trademark": "极狐(ARCFOX)牌",
    "n_cands": 1,
-   "chan_before": "C_substr",
+   "chan_before": "B_brand",
    "note": ""
   },
   {
@@ -14404,15 +14484,19 @@
   {
    "generic": "#1",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "6369",
+   "seriesname": "smart精灵#1",
+   "candidates": [
+    "smart精灵#1"
+   ],
+   "candidate_sids": [
+    "6369"
+   ],
    "trademark": "精灵(smart)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "001FR",
@@ -14439,7 +14523,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -14693,7 +14777,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "广汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -14766,15 +14850,19 @@
   {
    "generic": "CR-V",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "5892",
+   "seriesname": "本田CR-V新能源",
+   "candidates": [
+    "本田CR-V新能源"
+   ],
+   "candidate_sids": [
+    "5892"
+   ],
    "trademark": "本田(HONDA)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "CS-GXNEV",
@@ -14922,7 +15010,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -15562,15 +15650,19 @@
   {
    "generic": "GLC 350 L 4MATIC",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
+   "channel": "B_brand",
+   "seriesid": "7737",
+   "seriesname": "奔驰GLC新能源",
+   "candidates": [
+    "奔驰GLC新能源"
+   ],
+   "candidate_sids": [
+    "7737"
+   ],
+   "trademark": "奔驰",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "GLC 350 e L 4MATIC",
@@ -15588,15 +15680,19 @@
   {
    "generic": "GLC 400 L 4MATIC",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
-   "trademark": "",
+   "channel": "B_brand",
+   "seriesid": "7737",
+   "seriesname": "奔驰GLC新能源",
+   "candidates": [
+    "奔驰GLC新能源"
+   ],
+   "candidate_sids": [
+    "7737"
+   ],
+   "trademark": "奔驰",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "GY",
@@ -15679,7 +15775,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "广汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16248,7 +16344,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "上汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16326,7 +16422,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "长安",
    "n_cands": 2,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16459,7 +16555,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16625,7 +16721,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "奇瑞",
    "n_cands": 2,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16703,7 +16799,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "上汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16850,7 +16946,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "上汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -16880,7 +16976,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -17076,28 +17172,36 @@
   {
    "generic": "iX1",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7223",
+   "seriesname": "宝马iX1",
+   "candidates": [
+    "宝马iX1"
+   ],
+   "candidate_sids": [
+    "7223"
+   ],
    "trademark": "宝马(BMW)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "iX3",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "5758",
+   "seriesname": "宝马iX3",
+   "candidates": [
+    "宝马iX3"
+   ],
+   "candidate_sids": [
+    "5758"
+   ],
    "trademark": "宝马(BMW)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "smart精灵#2",
@@ -17120,7 +17224,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -17344,7 +17448,7 @@
    "candidate_sids": [
     "5622"
    ],
-   "trademark": "",
+   "trademark": "广汽",
    "n_cands": 1,
    "chan_before": null,
    "note": ""
@@ -17361,7 +17465,7 @@
    "candidate_sids": [
     "5026"
    ],
-   "trademark": "",
+   "trademark": "广汽",
    "n_cands": 2,
    "chan_before": null,
    "note": ""
@@ -17460,7 +17564,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -17758,7 +17862,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "金杯",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -17771,7 +17875,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "现代",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -18034,7 +18138,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -18081,7 +18185,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "奇瑞",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -18184,7 +18288,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "上汽",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -18533,7 +18637,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "大运",
    "n_cands": 3,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -18980,28 +19084,36 @@
   {
    "generic": "本田皓影",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "5994",
+   "seriesname": "皓影新能源",
+   "candidates": [
+    "皓影新能源"
+   ],
+   "candidate_sids": [
+    "5994"
+   ],
    "trademark": "本田(HONDA)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "本田雅阁",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7127",
+   "seriesname": "雅阁新能源",
+   "candidates": [
+    "雅阁新能源"
+   ],
+   "candidate_sids": [
+    "7127"
+   ],
    "trademark": "本田(HONDA)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "极狐αT5",
@@ -19331,7 +19443,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "东风",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -19801,15 +19913,19 @@
   {
    "generic": "考拉",
    "rows": 1,
-   "channel": "unmatched",
-   "seriesid": null,
-   "seriesname": null,
-   "candidates": [],
-   "candidate_sids": [],
+   "channel": "B_brand",
+   "seriesid": "7120",
+   "seriesname": "极狐 考拉",
+   "candidates": [
+    "极狐 考拉"
+   ],
+   "candidate_sids": [
+    "7120"
+   ],
    "trademark": "极狐(ARCFOX)牌",
    "n_cands": 1,
    "chan_before": null,
-   "note": "10 个月并集内无匹配"
+   "note": ""
   },
   {
    "generic": "芭蕾猫",
@@ -19896,7 +20012,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "现代",
    "n_cands": 2,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -19974,7 +20090,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -19987,7 +20103,7 @@
    "seriesname": null,
    "candidates": [],
    "candidate_sids": [],
-   "trademark": "",
+   "trademark": "江铃",
    "n_cands": 1,
    "chan_before": null,
    "note": "10 个月并集内无匹配"
@@ -20747,6 +20863,22 @@
    ]
   ],
   [
+   "07",
+   6,
+   [
+    "阿维塔07",
+    "阿维塔07L"
+   ]
+  ],
+  [
+   "07L",
+   6,
+   [
+    "阿维塔07",
+    "阿维塔07L"
+   ]
+  ],
+  [
    "银河A7",
    6,
    [
@@ -20776,6 +20908,22 @@
    [
     "极氪007",
     "极氪007GT"
+   ]
+  ],
+  [
+   "06T",
+   4,
+   [
+    "阿维塔06",
+    "阿维塔06T"
+   ]
+  ],
+  [
+   "EZ-6",
+   4,
+   [
+    "马自达EZ-6",
+    "马自达EZ-60"
    ]
   ],
   [
@@ -21139,6 +21287,70 @@
    ]
   },
   {
+   "generic": "07",
+   "rows": 6,
+   "channel": "hold",
+   "candidates": [
+    "阿维塔07",
+    "阿维塔07L"
+   ],
+   "candidate_sids": [
+    "7652",
+    "8663"
+   ],
+   "chan_before": "B_brand",
+   "trademark": "阿维塔（AVATR）牌",
+   "per_cand": [
+    {
+     "name": "07",
+     "cand": "07",
+     "channel": "B_brand",
+     "sids": [
+      "7652",
+      "8663"
+     ],
+     "cands": [
+      "阿维塔07",
+      "阿维塔07L"
+     ],
+     "note": "",
+     "suggest": null
+    }
+   ]
+  },
+  {
+   "generic": "07L",
+   "rows": 6,
+   "channel": "hold",
+   "candidates": [
+    "阿维塔07",
+    "阿维塔07L"
+   ],
+   "candidate_sids": [
+    "7652",
+    "8663"
+   ],
+   "chan_before": "B_brand",
+   "trademark": "阿维塔（AVATR）牌",
+   "per_cand": [
+    {
+     "name": "07L",
+     "cand": "07L",
+     "channel": "B_brand",
+     "sids": [
+      "7652",
+      "8663"
+     ],
+     "cands": [
+      "阿维塔07",
+      "阿维塔07L"
+     ],
+     "note": "",
+     "suggest": null
+    }
+   ]
+  },
+  {
    "generic": "银河A7",
    "rows": 6,
    "channel": "hold",
@@ -21271,6 +21483,70 @@
      "cands": [
       "极氪007",
       "极氪007GT"
+     ],
+     "note": "",
+     "suggest": null
+    }
+   ]
+  },
+  {
+   "generic": "06T",
+   "rows": 4,
+   "channel": "hold",
+   "candidates": [
+    "阿维塔06",
+    "阿维塔06T"
+   ],
+   "candidate_sids": [
+    "7752",
+    "8538"
+   ],
+   "chan_before": "B_brand",
+   "trademark": "阿维塔（AVATR）牌",
+   "per_cand": [
+    {
+     "name": "06T",
+     "cand": "06T",
+     "channel": "B_brand",
+     "sids": [
+      "7752",
+      "8538"
+     ],
+     "cands": [
+      "阿维塔06",
+      "阿维塔06T"
+     ],
+     "note": "",
+     "suggest": null
+    }
+   ]
+  },
+  {
+   "generic": "EZ-6",
+   "rows": 4,
+   "channel": "hold",
+   "candidates": [
+    "马自达EZ-6",
+    "马自达EZ-60"
+   ],
+   "candidate_sids": [
+    "7692",
+    "7717"
+   ],
+   "chan_before": "B_brand",
+   "trademark": "马自达(MAZDA)牌",
+   "per_cand": [
+    {
+     "name": "EZ-6",
+     "cand": "EZ-6",
+     "channel": "B_brand",
+     "sids": [
+      "7692",
+      "7717"
+     ],
+     "cands": [
+      "马自达EZ-6",
+      "马自达EZ-60"
      ],
      "note": "",
      "suggest": null
@@ -21542,7 +21818,7 @@
     "8105"
    ],
    "chan_before": "C_substr",
-   "trademark": "",
+   "trademark": "一汽",
    "per_cand": [
     {
      "name": "e-tron",
@@ -21832,13 +22108,13 @@
     "5824",
     "7327"
    ],
-   "chan_before": "C_substr",
+   "chan_before": "B_brand",
    "trademark": "极狐(ARCFOX)牌",
    "per_cand": [
     {
      "name": "阿尔法S",
      "cand": "阿尔法S",
-     "channel": "C_substr",
+     "channel": "B_brand",
      "sids": [
       "5824",
       "7327"
@@ -21866,13 +22142,13 @@
     "7125",
     "8702"
    ],
-   "chan_before": "C_substr",
+   "chan_before": "B_brand",
    "trademark": "极狐(ARCFOX)牌",
    "per_cand": [
     {
      "name": "阿尔法T",
      "cand": "阿尔法T",
-     "channel": "C_substr",
+     "channel": "B_brand",
      "sids": [
       "5590",
       "7125",
@@ -22232,20 +22508,15 @@
   }
  ],
  "unmatched_sample": [
-  "#1",
-  "#3",
   "01",
   "01,优行6",
   "03T",
   "06 PHEV",
-  "06T",
-  "07",
-  "07L",
   "1",
-  "11",
-  "12",
   "6",
   "60S",
+  "7",
+  "9",
   "A05",
   "A05L",
   "A06",
@@ -22279,7 +22550,6 @@
   "CLA 300 L",
   "COMPASS 4xe",
   "COSMOS EV",
-  "CR-V",
   "CS-GXNEV",
   "CS01",
   "CS55 E-Rock",
@@ -22305,7 +22575,6 @@
   "E5",
   "E7",
   "E70",
-  "E7X",
   "EA1",
   "EA5",
   "EA6",
@@ -22345,7 +22614,6 @@
   "ET7",
   "EU5",
   "EU5 PLUS",
-  "EU7",
   "EU8",
   "EUNIQ 5",
   "EV2",
@@ -22360,7 +22628,6 @@
   "EX3,电犀牛,派派",
   "EX5",
   "EX6 PLUS",
-  "EZ-6",
   "Electra E4",
   "Electra E5",
   "E·10X",
@@ -22378,13 +22645,7 @@
   "G3",
   "G3i",
   "G50 MAX PHEV",
-  "GL8 ENCASA",
-  "GL8,GL8 ES",
-  "GL8/GL8 ES",
-  "GL8/GL8 LS",
-  "GLC 350 L 4MATIC",
   "GLC 350 e L 4MATIC",
-  "GLC 400 L 4MATIC",
   "GY",
   "H10",
   "H23",
@@ -22405,7 +22666,6 @@
   "Hyper GT",
   "Hyper HT",
   "Hyper SSR",
-  "ID.3",
   "ID.6 X",
   "ID.7 S",
   "ID.AURA L5",
@@ -22428,7 +22688,6 @@
   "M-NV",
   "M2",
   "M5e",
-  "M6",
   "M8",
   "M9 Plus",
   "MAGOTAN",
@@ -22479,7 +22738,6 @@
   "Q06E",
   "Q06R",
   "Q2L",
-  "Q4",
   "QQ3",
   "QQ棒棒糖",
   "R2",
@@ -22531,7 +22789,25 @@
   "TIGUAN L ePRO",
   "TUYOU/L",
   "TX",
-  "U2"
+  "U2",
+  "U5",
+  "U6",
+  "UT",
+  "V",
+  "V Plus",
+  "V-ONLINE",
+  "V23",
+  "V23S,V23",
+  "V25",
+  "V25,V25S",
+  "V27",
+  "V3",
+  "V5",
+  "V70",
+  "V8",
+  "V8X",
+  "V8X;V8X蓝山",
+  "V9"
  ],
  "placeholder_list": [
   "",
@@ -22805,55 +23081,55 @@
   "assertions": [
    {
     "by": "细分市场",
-    "buckets": 24,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "buckets": 26,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    },
    {
     "by": "动力类型",
     "buckets": 3,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    },
    {
     "by": "企业",
-    "buckets": 56,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "buckets": 59,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    },
    {
     "by": "品牌",
-    "buckets": 78,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "buckets": 81,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    },
    {
     "by": "价格带",
     "buckets": 7,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    },
    {
     "by": "续航分箱",
     "buckets": 6,
-    "series_count_sum": 288,
-    "distinct_series": 288,
-    "linked_series": 288,
+    "series_count_sum": 307,
+    "distinct_series": 307,
+    "linked_series": 307,
     "duplicated": [],
     "pass": true
    }
@@ -23201,35 +23477,35 @@
    }
   },
   {
-   "sheet_row": 2333,
-   "批次": 383,
-   "产品型号": "SC6481EDA6HEV",
-   "通用名称": "7",
+   "sheet_row": 2440,
+   "批次": 384,
+   "产品型号": "SC6491EAA6HEV",
+   "通用名称": "11",
    "车型名称": "长安",
    "动力类型": "PHEV",
    "是否增程(EREV)": 1,
-   "seriesid": "7777",
-   "系列名": "极氪7X",
+   "seriesid": "6354",
+   "系列名": "阿维塔11",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 2
+    "BEV": 12,
+    "EREV": 1
    }
   },
   {
-   "sheet_row": 2334,
-   "批次": 383,
-   "产品型号": "SC6481EEA6HEV",
-   "通用名称": "7",
+   "sheet_row": 2441,
+   "批次": 384,
+   "产品型号": "SC7151GAA6HEV",
+   "通用名称": "12",
    "车型名称": "长安",
    "动力类型": "PHEV",
    "是否增程(EREV)": 1,
-   "seriesid": "7777",
-   "系列名": "极氪7X",
+   "seriesid": "7126",
+   "系列名": "阿维塔12",
    "车系级标签": "BEV",
    "行级标签计数": {
-    "BEV": 14,
-    "EREV": 2
+    "BEV": 7,
+    "EREV": 3
    }
   },
   {
@@ -23537,6 +23813,22 @@
    }
   },
   {
+   "sheet_row": 3280,
+   "批次": 396,
+   "产品型号": "SC7150AAAK6HEV",
+   "通用名称": "12",
+   "车型名称": "阿维塔12",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "7126",
+   "系列名": "阿维塔12",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 7,
+    "EREV": 3
+   }
+  },
+  {
    "sheet_row": 3355,
    "批次": 398,
    "产品型号": "CSA6489YFSHEV3",
@@ -23774,6 +24066,22 @@
    "行级标签计数": {
     "BEV": 5,
     "EREV": 5
+   }
+  },
+  {
+   "sheet_row": 3906,
+   "批次": 403,
+   "产品型号": "SC7150AABB6HEV",
+   "通用名称": "12",
+   "车型名称": "阿维塔12",
+   "动力类型": "PHEV",
+   "是否增程(EREV)": 1,
+   "seriesid": "7126",
+   "系列名": "阿维塔12",
+   "车系级标签": "BEV",
+   "行级标签计数": {
+    "BEV": 7,
+    "EREV": 3
    }
   },
   {
@@ -24370,8 +24678,8 @@
   }
  ],
  "energy_flag_anomalies_summary": {
-  "rows": 94,
-  "distinct_series": 29,
+  "rows": 96,
+  "distinct_series": 30,
   "distinct_series_names": [
    "IONIQ(艾尼氪)V",
    "eπ007",
@@ -24391,11 +24699,12 @@
    "星海S7",
    "智己LS6",
    "智界R7",
-   "极氪7X",
    "极狐问道V9",
    "深蓝SL03",
    "锐胜M8新能源",
    "问界M6",
+   "阿维塔11",
+   "阿维塔12",
    "零跑C01",
    "零跑C10",
    "零跑C11",

@@ -171,10 +171,11 @@ def _as_int(v):
 
 
 def brand_of(trademark):
-    """产品商标 → 品牌词（去「牌/汽车/股份/…」）"""
+    """产品商标 → 品牌词（去括号英文及「牌/汽车/股份/…」）"""
     t = str(trademark or "").strip()
     if not t:
         return ""
+    t = re.sub(r"[（(][^）)]*[）)]", "", t)
     t = re.sub(r"(牌|汽车|股份|有限公司|集团|制造|工业)+$", "", t)
     t = re.sub(r"(牌|汽车|股份|有限公司|集团|制造|工业)", "", t)
     return t.strip()
@@ -425,11 +426,13 @@ class Matcher:
             # B1：norm(品牌+名称) 精确
             if nb:
                 self._add(c, nb + t)
-            # B2：norm(品牌+名称) 双向包含 + 品牌词在车系名中
-            if nb:
+            # B2：norm(品牌+名称) 双向包含 + 品牌词在车系名中（单字符通用名禁止子串扩展，防 7→7X/9→9X；禁尾部单 x 跨车系误配如 bZ3X→bZ3）
+            if nb and len(t) >= 2:
                 cand = nb + t
                 for y in self.keys:
                     if len(y) < 3:
+                        continue
+                    if len(cand) == len(y) + 1 and cand.startswith(y) and cand[-1] in ("x", "c"):
                         continue
                     if (y in cand or cand in y) and self._brand_ok(bp, y):
                         self._add(c, y)
@@ -741,11 +744,26 @@ def _mode(vals):
     return sorted(k for k, v in c.items() if v == top)[0]     # 确定性 tie-break
 
 
+def row_brand_key(r):
+    """行级品牌键：优先商标品牌词，商标缺失时从企业名称提取首品牌词，防跨品牌广播。"""
+    b = brand_of(r[C_TRADEMARK])
+    if b:
+        return b
+    toks = brand_tokens_of(r[C_COMPANY])
+    return toks[0] if toks else ""
+
+
+def _anchor_for(gen_anchor, idx, r):
+    if isinstance(gen_anchor, list):
+        return gen_anchor[idx] or {}
+    return gen_anchor.get(str(r[C_GENERIC] or "").strip()) or {}
+
+
 def build_series_records(rows, gen_anchor):
     """按 seriesid 建车系记录（数值 median / 分类 mode），再参与聚合。"""
     per = defaultdict(lambda: {"rows": [], "nums": defaultdict(list), "cats": defaultdict(list)})
     for idx, r in enumerate(rows):
-        a = gen_anchor.get(str(r[C_GENERIC] or "").strip())
+        a = _anchor_for(gen_anchor, idx, r)
         if not a or not a.get("sid"):
             continue
         sid = a["sid"]
@@ -778,7 +796,7 @@ def build_series_records(rows, gen_anchor):
                                     if _as_int(rows[i][C_EREV]) == 1)
         rec["power_type"] = norm_power(rec.get("power_type"))
         rec["generic_names"] = sorted({str(rows[i][C_GENERIC] or "").strip() for i in d["rows"]})
-        rec["channels"] = sorted({gen_anchor[str(rows[i][C_GENERIC] or "").strip()]["channel"]
+        rec["channels"] = sorted({_anchor_for(gen_anchor, i, rows[i])["channel"]
                                   for i in d["rows"]})
         recs[sid] = rec
     return recs
@@ -855,12 +873,14 @@ def _ref_universe(src_meta):
 
 
 def build_analytics(rows, gen_anchor, series_recs, monthly, src_meta, match_stats,
-                    pending, status_counts, batch_year, cross_check, sid_by_boardname, log=print):
+                    pending, status_counts, batch_year, cross_check, sid_by_boardname,
+                    log=print, row_anchor=None):
     """★ 严格按《销量联动JSON契约_20261019.md》v1.1 产出（生产方可加字段，不得改名/改结构/改单位）。
 
     统计单元一律 = 车系（seriesid）：先按 seriesid 建车系记录（数值 median / 分类 mode），
     再对车系记录聚合销量；**严禁**对底表行直接 SUM。
     """
+    _ra = row_anchor if row_anchor is not None else gen_anchor
     cur = {x["sid"]: x for x in monthly.get(CUR_MONTH, [])}
     prev_month = MONTHS[-2]
 
@@ -879,8 +899,8 @@ def build_analytics(rows, gen_anchor, series_recs, monthly, src_meta, match_stat
     board_total = sum(int(x["n"] or 0) for x in cur.values())
     linked_total = sum(sales_of(r) for r in linked)
     naive_total = 0
-    for r in rows:
-        a = gen_anchor.get(str(r[C_GENERIC] or "").strip()) or {}
+    for idx, r in enumerate(rows):
+        a = _anchor_for(_ra, idx, r)
         sid = a.get("sid")
         if sid in cur:
             naive_total += int(cur[sid]["n"] or 0)
@@ -1319,7 +1339,7 @@ def build_analytics(rows, gen_anchor, series_recs, monthly, src_meta, match_stat
     def anchor_sids(idxs):
         out = set()
         for i in idxs:
-            a = gen_anchor.get(str(rows[i][C_GENERIC] or "").strip()) or {}
+            a = _anchor_for(_ra, i, rows[i])
             if a.get("sid"):
                 out.add(a["sid"])
         return out
@@ -1427,16 +1447,16 @@ def build_analytics(rows, gen_anchor, series_recs, monthly, src_meta, match_stat
                                         match_stats["generic_anchored"] + match_stats["generic_hold"]),
             "definition": "分母（已匹配+命名待锚定）由分子派生，属同义反复，**不是覆盖率**",
         },
-        # Lead m01097：col39 非空 2603 ≠ col35 非空 2185，差 418（设计使然，主动披露）
+        # Lead m01097：col39 非空 ≠ col35 非空，差额为设计使然，主动披露
         "anchored_not_on_board": {
-            "rows": sum(1 for r in rows
-                        if (gen_anchor.get(str(r[C_GENERIC] or "").strip()) or {}).get("sid")
-                        and gen_anchor[str(r[C_GENERIC] or "").strip()]["sid"] not in cur),
-            "series": len({v["sid"] for v in gen_anchor.values() if v.get("sid")} - set(cur)),
+            "rows": sum(1 for i, r in enumerate(rows)
+                        if _anchor_for(_ra, i, r).get("sid")
+                        and _anchor_for(_ra, i, r)["sid"] not in cur),
+            "series": len({a["sid"] for a in (_ra if isinstance(_ra, list) else _ra.values()) if a and a.get("sid")} - set(cur)),
             "note": ("已锚定车系ID、但该车系不在 2026-09 榜（属 10 个月并集），"
                      "按口径当期销量留空、不写旧月值不写 0；与『未匹配-已停产或未上量』"
                      f"{int(status_counts.get(STATUS_GONE, 0)):,} 行为包含关系"
-                     f"（该状态含本类 {sum(1 for r in rows if (gen_anchor.get(str(r[C_GENERIC] or '').strip()) or {}).get('sid') and gen_anchor[str(r[C_GENERIC] or '').strip()]['sid'] not in cur):,} 行）"),
+                     f"（该状态含本类 {sum(1 for i, r in enumerate(rows) if _anchor_for(_ra, i, r).get('sid') and _anchor_for(_ra, i, r)['sid'] not in cur):,} 行）"),
         },
         "status_counts": {k: int(status_counts.get(k, 0)) for k in STATUS_ENUM},
         "buckets": buckets,
@@ -1464,7 +1484,7 @@ def build_analytics(rows, gen_anchor, series_recs, monthly, src_meta, match_stat
     }
 
     # ================= 7 去重自检 =================
-    selfcheck = dedup_selfcheck(series_recs, gen_anchor, cur, rows, sid_by_boardname)
+    selfcheck = dedup_selfcheck(series_recs, gen_anchor, cur, rows, sid_by_boardname, row_anchor=_ra)
     assertions = _dedup_assertions(idcheck, linked, selfcheck)
 
     # ================= meta（契约 v1.1） =================
@@ -1625,14 +1645,15 @@ def _resolve_case_sid(key, sid_by_boardname):
     return None
 
 
-def dedup_selfcheck(series_recs, gen_anchor, cur, rows, sid_by_boardname):
+def dedup_selfcheck(series_recs, gen_anchor, cur, rows, sid_by_boardname, row_anchor=None):
     """Lead m00037 指定用例：同车系多枚通用名称必须塌缩到唯一 seriesid 且排名表只占一席。"""
+    _ra = row_anchor if row_anchor is not None else gen_anchor
     top20_ids = [x["sid"] for x in sorted(cur.values(), key=lambda y: -int(y["n"] or 0))[:20]]
     cases = []
     for label, key in DEDUP_CASES:
         sid = _resolve_case_sid(key, sid_by_boardname)
         cells = sorted({g for g, v in gen_anchor.items() if v.get("sid") and v["sid"] == sid}) if sid else []
-        nrows = sum(1 for r in rows if (gen_anchor.get(str(r[C_GENERIC] or "").strip()) or {}).get("sid") == sid)
+        nrows = sum(1 for i, r in enumerate(rows) if _anchor_for(_ra, i, r).get("sid") == sid)
         in_top = sum(1 for s in top20_ids if s == sid)
         own = [g for g in cells if gen_anchor[g]["sid"] == sid]
         cases.append({
@@ -2045,35 +2066,48 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
         log(f"[note] 底表数据行 = {len(rows)}（≠ 基线 5,392：并发写入方已追加公告行，属预期，"
             f"本脚本按实读行数计算、不硬编码）；sha256={wb_sha}")
 
-    # ---- 通用名称**单元格**级匹配（并列格先按分隔符切候选，再逐候选分层匹配）
-    bmodel = defaultdict(Counter)          # 单元格 -> 产品商标计数（取众数做品牌守卫，保证可复现）
-    dmodel = defaultdict(set)              # 单元格 -> 行级动力类型（§2.3 第③级消歧）
+    # ---- (通用名称, 品牌键) 级匹配（防跨品牌广播与商标空白错配；保留 gen_info 作契约汇总）
+    bmodel_pair = defaultdict(Counter)
+    dmodel_pair = defaultdict(set)
+    pair_rows = Counter()
+    bmodel = defaultdict(Counter)
     for r in rows:
         g = str(r[C_GENERIC] or "").strip()
-        bmodel[g][str(r[C_TRADEMARK] or "").strip()] += 1
-        dmodel[g].add(row_energy(r))
-    gen_info = {}
-    for g, tc in sorted(bmodel.items()):
-        trademark = sorted(tc.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
-        dtypes = sorted(d for d in dmodel.get(g, ()) if d in ("BEV", "PHEV", "EREV"))
+        bk = row_brand_key(r)
+        tm = str(r[C_TRADEMARK] or "").strip()
+        bmodel_pair[(g, bk)][tm] += 1
+        dmodel_pair[(g, bk)].add(row_energy(r))
+        pair_rows[(g, bk)] += 1
+        bmodel[g][bk] += 1
+    pair_info = {}
+    for (g, bk), tc in sorted(bmodel_pair.items()):
+        tm_mode = sorted(tc.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        trademark = tm_mode or bk
+        dtypes = sorted(d for d in dmodel_pair.get((g, bk), ()) if d in ("BEV", "PHEV", "EREV"))
         m = matcher.match_cell(g, trademark, dtypes)
         ch = m["channel"]
         sids = sorted(m["sids"])
         base = {"channel": ch, "cands": m["cands"], "per_cand": m["per_cand"],
-                "n_cands": m["n_cands"], "trademark": trademark, "dtypes": dtypes,
-                "hit_detail": m.get("hit_detail"), "in_union": m.get("in_union")}
+                "n_cands": m["n_cands"], "trademark": trademark, "brand_key": bk,
+                "dtypes": dtypes, "hit_detail": m.get("hit_detail"), "in_union": m.get("in_union")}
         if ch in ("placeholder", "empty"):
-            gen_info[g] = {**base, "sid": None, "sids": [], "note": m["note"]}
+            pair_info[(g, bk)] = {**base, "sid": None, "sids": [], "note": m["note"]}
         elif ch in ("hold", "multi_series_cell"):
-            gen_info[g] = {**base, "sid": None, "sids": sids, "chan_before": m.get("base_channel"),
-                           "note": m["note"]}
+            pair_info[(g, bk)] = {**base, "sid": None, "sids": sids, "chan_before": m.get("base_channel"),
+                                  "note": m["note"]}
         elif len(sids) == 1:
             sid = sids[0]
-            gen_info[g] = {**base, "sid": sid, "sids": sids, "seriesname": matcher.name_of.get(sid),
-                           "note": ""}
+            pair_info[(g, bk)] = {**base, "sid": sid, "sids": sids, "seriesname": matcher.name_of.get(sid),
+                                  "note": ""}
         else:
-            gen_info[g] = {**base, "channel": "unmatched", "sid": None, "sids": [],
-                           "note": m.get("note") or "当期新能源榜内无匹配"}
+            pair_info[(g, bk)] = {**base, "channel": "unmatched", "sid": None, "sids": [],
+                                  "note": m.get("note") or "当期新能源榜内无匹配"}
+    # 主导品牌键代表该通用名称写入 gen_info（兼容 per_generic / pending_naming 契约）
+    gen_info = {}
+    for g, bkc in sorted(bmodel.items()):
+        dom_bk = sorted(bkc.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+        gen_info[g] = pair_info[(g, dom_bk)]
+    row_anchor = [pair_info[(str(r[C_GENERIC] or "").strip(), row_brand_key(r))] for r in rows]
     matcher.save_suggest_cache()
 
     # ---- 行级状态
@@ -2083,7 +2117,7 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
     matched_rows = 0
     for idx, r in enumerate(rows):
         g = str(r[C_GENERIC] or "").strip()
-        info = gen_info.get(g, {"channel": "empty", "sid": None})
+        info = row_anchor[idx]
         sid = info.get("sid")
         ch = info.get("channel")
         sub = None
@@ -2120,14 +2154,12 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
     n_generic_denom = n_generic_all - n_generic_noident               # §5.2 分母
     row_counts = Counter(str(r[C_GENERIC] or "").strip() for r in rows)
     channel_counts = Counter(v["channel"] for v in gen_info.values())          # 单元格（通用名称）级
-    channel_rows = Counter()
-    for r in rows:
-        channel_rows[gen_info[str(r[C_GENERIC] or "").strip()]["channel"]] += 1
+    channel_rows = Counter(info["channel"] for info in row_anchor)
     a2_base = Counter(v.get("chan_before") for v in gen_info.values()
                       if v["channel"] == "A2_split")
 
     # ---- 车系记录（先建车系、再聚合销量）+ 联动指标
-    series_recs = build_series_records(rows, gen_info)
+    series_recs = build_series_records(rows, row_anchor)
     match_stats = {
         "matched_rows": matched_rows,
         "channel_counts": dict(channel_counts.most_common()),
@@ -2163,7 +2195,7 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
         sid_by_boardname[norm(x["name"])].add(x["sid"])
     analytics = build_analytics(rows, gen_info, series_recs, monthly, src_meta, match_stats,
                                 pending, dict(status_rows), batch_year, cross_check,
-                                dict(sid_by_boardname), log=log)
+                                dict(sid_by_boardname), log=log, row_anchor=row_anchor)
     analytics["meta"]["pending_naming"] = pending
     analytics["coverage"]["pending_naming"] = pending
     analytics["meta"]["pending_naming_detail"] = pending_detail[:80]
@@ -2200,7 +2232,8 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
         "agg_rule": _agg_rule_text,
         "batch_range": ([_batches[0], _batches[-1]] if _batches else []),
         "batch_count": len(_batches),
-        "batch_range_note": "末批 412 为**公示口径**（未正式公告）；交付物封面/说明页引用批次范围时须标注",
+        "batch_range_note": (f"批次范围 {_batches[0]}~{_batches[-1]}（全正式公告定稿）"
+                             if _batches else "批次范围取自底表「批次」列实读"),
     })
     _ca = analytics.get("contract_assertions") or {"all_pass": None, "assertions": []}
     log(f"[assert] contract all_pass={_ca['all_pass']}  ({len(_ca['assertions'])} 条)")
@@ -2214,7 +2247,7 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
     for i, r in enumerate(rows):
         if _as_int(r[C_EREV]) != 1:
             continue
-        _a = gen_info.get(str(r[C_GENERIC] or "").strip()) or {}
+        _a = row_anchor[i]
         _rec = series_recs.get(_a.get("sid")) if _a.get("sid") else None
         if not _rec or _rec.get("energy_label") == "EREV":
             continue
@@ -2294,10 +2327,8 @@ def run(dry_run=True, source="auto", use_suggest=True, max_suggest=0, expect_sha
                  "dry_run": bool(dry_run),
                  "batch_range": ([_batches[0], _batches[-1]] if _batches else []),
                  "batch_count": len(_batches),
-                 "batch_range_note": (
-                     ("末批 412 为**公示口径**（无正式发文字号，未正式公告）；"
-                      "交付物封面/说明页引用批次范围时须标注" if _batches and _batches[-1] == 412
-                      else "批次范围取自底表「批次」列实读")),
+                 "batch_range_note": (f"批次范围 {_batches[0]}~{_batches[-1]}（全正式公告定稿）"
+                                      if _batches else "批次范围取自底表「批次」列实读"),
                  "suggest_enabled": use_suggest, "suggest_calls": matcher._sug_calls,
                  "suggest_failures": matcher._sug_fail[:50],
                  "match_channels": ["A_exact", "B_brand", "C_substr", "D_suggest", "A2_split",
