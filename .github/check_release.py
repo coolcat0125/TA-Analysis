@@ -18,12 +18,17 @@ if published.name != report["input"]["filename"]:
 for field in ("records", "columns"):
     if data[field] != manifest[field]:
         raise ValueError(field)
-if sorted(map(int, data["batches"])) != list(range(manifest["first"], manifest["preview"] + 1)):
+if manifest.get("preview") is None:
+    expected_batches = list(range(manifest["first"], manifest["official"] + 1))
+    summary = "{version} · {records:,} 行 × {columns} 列 · {first}–{official} 全正式".format(**manifest)
+else:
+    if manifest["official"] + 1 != manifest["preview"]:
+        raise ValueError("请核对公示与正式批次")
+    expected_batches = list(range(manifest["first"], manifest["preview"] + 1))
+    summary = ("{version} · {records:,} 行 × {columns} 列 · "
+               "{first}–{official} 正式 + {preview} 公示").format(**manifest)
+if sorted(map(int, data["batches"])) != expected_batches:
     raise ValueError("批次不连续或范围变化")
-if manifest["official"] + 1 != manifest["preview"]:
-    raise ValueError("请核对公示与正式批次")
-summary = ("{version} · {records:,} 行 × {columns} 列 · "
-           "{first}–{official} 正式 + {preview} 公示").format(**manifest)
 if summary not in Path("README.md").read_text(encoding="utf-8"):
     raise ValueError("README 缺少 " + summary)
 book = load_workbook(published, read_only=True, data_only=True)

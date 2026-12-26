@@ -78,7 +78,8 @@ DEFAULT_IN = os.path.join(HERE, 'NEV公告参数汇总表_合并版（341~412批
 DEFAULT_OUT = os.path.join(HERE, 'NEV公告数据看板.html')
 DEFAULT_RELEASE_OUT = os.path.join(HERE, 'NEV公告数据看板_发布版.html')
 COPYRIGHT = 'Copyright (c) 2026 David YEAH'
-VER = 'v4.9.62'
+VER = 'v4.9.63'
+CAR_LEN_MASTER = os.path.normpath(os.path.join(HERE, '..', '..', '01_当前数据', '核定底表', 'data', 'car_len_master.json'))
 ARCHIVE = os.path.join(HERE, 'archive')
 SALES_JSON = os.path.join(HERE, 'audit-output', 'sales_linkage_analytics_20261019.json')
 ECHARTS_PATH = os.path.join(HERE, 'echarts.min.js')
@@ -538,7 +539,97 @@ def load_records(path):
         raw_pn = pname_raw.get(id(rec), '')
         ann_body = seg_body_from_announcement(ptype_raw.get(id(rec)), raw_pn) or ''
         rec.append(f'{ann_body}|{raw_pn}')
+    # v4.9.63：直连核定底表 321 系官方核定车长（补空 + 纠偏共识噪声）
+    _lg_fill, _lg_fix = apply_verified_car_len(records)
+    if _lg_fill or _lg_fix:
+        print(f'      核定车长直连：补空 {_lg_fill} 行 · 纠偏 {_lg_fix} 行（源：car_len_master.json）')
     return records, skipped, cleaned, seg_stat, seg_unresolved
+
+
+_GROUP_RULES = [
+    ('byd', ('比亚迪', '腾势', '仰望', '方程豹')),
+    ('geely', ('吉利', '极氪', '领克', '银河', '几何', '睿蓝', '枫叶', 'smart', '精灵')),
+    ('chery', ('奇瑞', '星途', '捷途', '智界', 'icar', '凯翼')),
+    ('saic', ('上汽', '荣威', '名爵', 'mg', '智己', '飞凡', '五菱', '宝骏', '大通')),
+    ('changan', ('长安', '深蓝', '阿维塔', '启源')),
+    ('gac', ('广汽', '埃安', 'aion', '昊铂', '传祺', '合创')),
+    ('gwm', ('长城', '欧拉', '魏牌', '坦克', '哈弗')),
+    ('xpeng', ('小鹏',)),
+    ('liauto', ('理想',)),
+    ('nio', ('蔚来', '乐道', '萤火虫')),
+    ('xiaomi', ('小米',)),
+    ('tesla', ('特斯拉',)),
+]
+
+
+def _norm_series_key(s):
+    return re.sub(r'[\s\-_·．.（）()/]+', '', str(s or '')).lower()
+
+
+def _group_of_row(ent, bd):
+    hay = f'{ent or ""} {bd or ""}'.lower()
+    for g, toks in _GROUP_RULES:
+        if any(t in hay for t in toks):
+            return g
+    return None
+
+
+def load_verified_car_len():
+    """读取核定底表车长台账（321 系核定长度），构建 归一化车系名 -> [(group, len_mm, alts)]。"""
+    if not os.path.exists(CAR_LEN_MASTER):
+        return {}
+    try:
+        with open(CAR_LEN_MASTER, 'r', encoding='utf-8') as f:
+            raw = json.load(f)
+    except Exception:
+        return {}
+    idx = {}
+    for _, v in raw.items():
+        ln = v.get('len')
+        sn = v.get('series')
+        if ln is None or not sn:
+            continue
+        k = _norm_series_key(sn)
+        if not k:
+            continue
+        alts = [float(a) for a in (v.get('alts') or []) if isinstance(a, (int, float))]
+        idx.setdefault(k, []).append((v.get('group'), round(float(ln)), alts))
+    return idx
+
+
+def apply_verified_car_len(records):
+    """接入核定底表车长：补空 + 纠偏明显偏离(>300mm且非已知代际值)的共识噪声。"""
+    idx = load_verified_car_len()
+    if not idx:
+        return 0, 0
+    filled = fixed = 0
+    for rec in records:
+        gn = rec[24]
+        if not gn:
+            continue
+        cands = idx.get(_norm_series_key(str(gn).split(',')[0].split('/')[0]))
+        if not cands:
+            continue
+        rg = _group_of_row(rec[3], rec[20])
+        matched = None
+        if len({c[0] for c in cands}) == 1 and rg in (None, cands[0][0]):
+            matched = cands[0]
+        else:
+            for c in cands:
+                if c[0] == rg:
+                    matched = c
+                    break
+        if not matched:
+            continue
+        _, vlen, alts = matched
+        cur = rec[23]
+        if cur is None:
+            rec[23] = float(vlen)
+            filled += 1
+        elif abs(cur - vlen) > 300 and not any(abs(cur - a) <= 150 for a in alts):
+            rec[23] = float(vlen)
+            fixed += 1
+    return filled, fixed
 
 
 def seg_key(s):
@@ -931,6 +1022,39 @@ body.show-gaps .card.gap-hidden-note{display:none}
 .evo-sw{display:inline-flex;border:1px solid var(--border2);border-radius:6px;overflow:hidden;margin-left:auto}
 .evo-sw button{background:transparent;color:var(--dim);border:none;padding:3px 10px;font-size:11.5px;cursor:pointer;font-family:var(--sans);transition:all .15s}
 .evo-sw button.on{background:var(--clay);color:#fff;font-weight:600}
+/* ---------- 多车型横向对比浮条与弹窗 ---------- */
+.tbl-cb{width:34px;text-align:center!important}
+.tbl-cb input{accent-color:var(--clay);cursor:pointer;width:14px;height:14px;vertical-align:middle}
+#cmpBar{display:none;position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:110;
+  background:var(--card);border:1px solid var(--clay);border-radius:30px;padding:8px 14px 8px 16px;
+  box-shadow:0 12px 36px rgba(0,0,0,.42);align-items:center;gap:8px;max-width:94vw;flex-wrap:wrap}
+#cmpBar.show{display:flex}
+.cmp-chip{display:inline-flex;align-items:center;gap:5px;background:var(--card2);border:1px solid var(--border2);
+  border-radius:16px;padding:3px 9px;font-size:12px;color:var(--text)}
+.cmp-chip button{background:none;border:none;color:var(--dim);cursor:pointer;font-size:13px;padding:0;line-height:1}
+.cmp-chip button:hover{color:var(--rose)}
+#cmpMask{display:none;position:fixed;inset:0;z-index:210;background:rgba(10,14,22,.65);
+  backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:20px}
+#cmpMask.open{display:flex}
+.cmp-card{background:var(--card);border:1px solid var(--border2);border-radius:14px;
+  width:100%;max-width:980px;max-height:88vh;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.cmp-body{padding:16px 22px 22px;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+#chCmpRadar{width:100%;height:320px;min-height:320px;flex:0 0 320px}
+#cmpTblWrap{flex:0 0 auto;overflow-x:auto}
+.cmp-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.cmp-tbl th,.cmp-tbl td{padding:7px 10px;border-bottom:1px solid var(--border);text-align:center}
+.cmp-tbl th{background:var(--card2);color:var(--text);font-weight:600;position:sticky;top:0}
+.cmp-tbl td.k{text-align:left;color:var(--dim);font-weight:500;white-space:nowrap}
+.cmp-tbl td.best{color:var(--sage);font-weight:700;background:rgba(127,169,127,.10)}
+/* ---------- 车系生命周期演进表 ---------- */
+.evo-wrap{max-height:220px;overflow:auto;border:1px solid var(--border);border-radius:8px;margin-top:6px}
+.evo-tbl{width:100%;border-collapse:collapse;font-size:12px;white-space:nowrap}
+.evo-tbl th{position:sticky;top:0;background:var(--card2);color:var(--dim);padding:6px 9px;text-align:left;border-bottom:1px solid var(--border2)}
+.evo-tbl th.num,.evo-tbl td.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.evo-tbl td{padding:5px 9px;border-bottom:1px solid var(--border);color:var(--text)}
+.evo-tbl tbody tr{cursor:pointer}
+.evo-tbl tbody tr:hover td{background:rgba(217,119,87,.09)}
+.evo-tbl tbody tr.cur td{background:rgba(217,119,87,.16);font-weight:600}
 @media(max-width:900px){
   .filterbar{position:static}
   .h-top{flex-direction:column;gap:10px}
@@ -1285,11 +1409,31 @@ body.show-gaps .card.gap-hidden-note{display:none}
         <div class="spec-sub" id="specSub">—</div>
       </div>
       <div style="display:flex;align-items:center;gap:8px">
+        <button class="tool-btn" id="specCmp" title="加入或移出横向对比 (最多4款)">⚖ 加入对比</button>
         <button class="tool-btn" id="specCopy" title="复制该车型参数文本">📋 复制参数</button>
         <button class="spec-close" id="specClose" title="关闭 (Esc)">×</button>
       </div>
     </div>
     <div class="spec-body" id="specBody"></div>
+  </div>
+</div>
+<div id="cmpBar" aria-live="polite"></div>
+<div id="cmpMask" role="dialog" aria-modal="true" aria-label="多车型横向对比">
+  <div class="cmp-card">
+    <div class="spec-head">
+      <div>
+        <div class="spec-title">多车型横向对比</div>
+        <div class="spec-sub" id="cmpSub">核心参数雷达图与逐项最优高亮</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px">
+        <button class="tool-btn" id="cmpCopy" title="复制对比表文本">📋 复制对比表</button>
+        <button class="spec-close" id="cmpClose" title="关闭 (Esc)">×</button>
+      </div>
+    </div>
+    <div class="cmp-body">
+      <div id="chCmpRadar"></div>
+      <div id="cmpTblWrap"></div>
+    </div>
   </div>
 </div>
 
@@ -1350,7 +1494,11 @@ function applyTheme(t, skipRender){
   if(bt) bt.textContent = isL?'☾':'☀';
   try{ localStorage.setItem('nev_theme', THEME); }catch(e){}
   refreshTT();
-  if(!skipRender) updateAll();
+  if(!skipRender){
+    updateAll();
+    const cm=document.getElementById('cmpMask');
+    if(cm && cm.classList.contains('open') && CMP_LIST.length>=2) renderCmpRadar(CMP_LIST);
+  }
 }
 function toggleTheme(){ applyTheme(THEME==='dark'?'light':'dark', false); }
 /* 通用剪贴板写入（含离线 file:// 降级） */
@@ -3516,9 +3664,9 @@ function tblData(){
 function renderTable(resetPage){
   const body=document.querySelector('#tblDetail tbody'), head=document.querySelector('#tblDetail thead tr');
   if(!body||!head)return;
-  head.innerHTML=TBL_COLS.map(c=>
+  head.innerHTML='<th class="tbl-cb" title="勾选 2~4 款车型横向对比">对比</th>'+TBL_COLS.map(c=>
     `<th data-i="${c.i}" class="${c.i===tblState.k?'on':''}${c.num?' num':''}">${c.n}${c.i===tblState.k?(tblState.d<0?' ↓':' ↑'):''}</th>`).join('');
-  head.querySelectorAll('th').forEach(th=>th.onclick=()=>{
+  head.querySelectorAll('th[data-i]').forEach(th=>th.onclick=()=>{
     const k=+th.dataset.i;
     if(tblState.k===k)tblState.d=-tblState.d; else{tblState.k=k;tblState.d=-1;}
     renderTable(true);
@@ -3528,7 +3676,7 @@ function renderTable(resetPage){
   if(resetPage||tblState.page>=pages)tblState.page=0;
   const pg=Math.min(tblState.page,pages-1);
   const slice=rs.slice(pg*tblState.per,(pg+1)*tblState.per);
-  body.innerHTML=slice.length?slice.map((r,idx)=>`<tr data-ri="${idx}">`+TBL_COLS.map(c=>{
+  body.innerHTML=slice.length?slice.map((r,idx)=>`<tr data-ri="${idx}"><td class="tbl-cb"><input type="checkbox" data-ci="${idx}" ${isInCmp(r)?'checked':''} title="加入横向对比"></td>`+TBL_COLS.map(c=>{
       let v=r[c.i];
       if(c.i===I.t&&v==='PHEV')v='PHEV/EREV';   // 展示层统一 PHEV/EREV
       if(c.i===I.drive)v=DRIVE_TXT(v);          // 驱动形式 0/1 → 两驱/四驱
@@ -3537,7 +3685,10 @@ function renderTable(resetPage){
       if(typeof v==='number')return `<td class="${nc}">`+v.toLocaleString('zh-CN')+'</td>';
       return `<td class="${nc}" title="`+escH(v)+'">'+escH(v)+'</td>';
     }).join('')+'</tr>').join('')
-    :`<tr><td class="na" colspan="${TBL_COLS.length}">无匹配记录</td></tr>`;
+    :`<tr><td class="na" colspan="${TBL_COLS.length+1}">无匹配记录</td></tr>`;
+  body.querySelectorAll('input[data-ci]').forEach(cb=>{
+    cb.onclick=e=>{ e.stopPropagation(); const r=slice[+cb.dataset.ci]; if(r){ const ok=toggleCmp(r); if(!ok) cb.checked=false; } };
+  });
   body.querySelectorAll('tr[data-ri]').forEach(tr=>{
     tr.onclick=()=>{ const r=slice[+tr.dataset.ri]; if(r) openSpecModal(r); };
   });
@@ -3558,10 +3709,165 @@ function initTable(){
   document.getElementById('tblPrev').onclick=()=>{tblState.page--;renderTable(false);};
   document.getElementById('tblNext').onclick=()=>{tblState.page++;renderTable(false);};
 }
-/* ==================== 车型参数详情弹窗（含同级中位对照） ==================== */
-let _LAST_SPEC_TXT = '';
+/* ==================== 多车型横向对比抽屉（2~4款） ==================== */
+const CMP_LIST = [];
+let _LAST_CMP_TXT = '';
+const rowUid = r => [r[I.b],r[I.m],r[I.gn],r[I.e],r[I.r],r[I.c],r[I.tp]].join('|');
+const rowLabel = r => ([r[I.bd],r[I.gn]].filter(Boolean).join(' ')||r[I.m]||'车型') + ` (B${r[I.b]})`;
+const isInCmp = r => CMP_LIST.some(x=>rowUid(x)===rowUid(r));
+function toggleCmp(r){
+  const id = rowUid(r);
+  const ix = CMP_LIST.findIndex(x=>rowUid(x)===id);
+  if(ix >= 0){
+    CMP_LIST.splice(ix, 1);
+    renderCmpBar(); syncTblCmp(); return false;
+  }
+  if(CMP_LIST.length >= 4){
+    showToast('最多同时对比 4 款车型，请先移除 1 款');
+    return false;
+  }
+  CMP_LIST.push(r);
+  renderCmpBar(); syncTblCmp(); return true;
+}
+function syncTblCmp(){
+  const btn = document.getElementById('specCmp');
+  if(btn && _CUR_SPEC_ROW){
+    const on = isInCmp(_CUR_SPEC_ROW);
+    btn.textContent = on ? '✓ 已在对比' : '⚖ 加入对比';
+  }
+  const p6 = document.getElementById('p6');
+  if(p6 && p6.classList.contains('on')) renderTable(false);
+}
+function renderCmpBar(){
+  const bar = document.getElementById('cmpBar');
+  if(!bar) return;
+  if(!CMP_LIST.length){ bar.classList.remove('show'); bar.innerHTML=''; return; }
+  bar.innerHTML = CMP_LIST.map((r,i)=>`<span class="cmp-chip">${escH(rowLabel(r))}<button data-rm="${i}" title="移出">×</button></span>`).join('')
+    + `<button class="exp-btn" id="btnOpenCmp" style="padding:5px 14px;font-size:12.5px;margin:0" ${CMP_LIST.length<2?'disabled title="请至少选择2款车型"':''}>⚖ 开始对比 (${CMP_LIST.length}/4)</button>`
+    + `<button class="f-reset" id="btnClrCmp" style="padding:4px 10px;font-size:12px">清空</button>`;
+  bar.classList.add('show');
+  bar.querySelectorAll('button[data-rm]').forEach(b=>b.onclick=()=>{
+    CMP_LIST.splice(+b.dataset.rm,1); renderCmpBar(); syncTblCmp();
+  });
+  const op=document.getElementById('btnOpenCmp');
+  if(op) op.onclick=()=>{ if(CMP_LIST.length>=2) openCmpModal(); };
+  const cl=document.getElementById('btnClrCmp');
+  if(cl) cl.onclick=()=>{ CMP_LIST.length=0; renderCmpBar(); syncTblCmp(); };
+}
+function renderCmpRadar(list){
+  const el = document.getElementById('chCmpRadar');
+  if(!el) return;
+  const dims = [
+    {n:'纯电续航', i:I.r, inv:false},
+    {n:'电池容量', i:I.c, inv:false},
+    {n:'电机总功率', i:I.tp, inv:false},
+    {n:'能量密度', i:I.ed, inv:false},
+    {n:'轴距', i:I.ab, inv:false},
+    {n:'能效表现(低电耗)', i:I.ec, inv:true}
+  ];
+  const ind = dims.map(d=>{
+    const vs = list.map(r=>r[d.i]).filter(v=>typeof v==='number'&&isFinite(v));
+    if(d.inv){
+      const best = vs.length ? Math.min(...vs) : 10;
+      const worst = vs.length ? Math.max(...vs) : 25;
+      return {name:d.n, max:Math.max(100, Math.round(100)), _best:best, _worst:worst};
+    }
+    return {name:d.n, max:vs.length?Math.ceil(Math.max(...vs)*1.12):100};
+  });
+  const colors=['#D97757','#6B9BD1','#7FA97F','#D4A94E'];
+  const sData = list.map((r,si)=>({
+    name:rowLabel(r),
+    itemStyle:{color:colors[si%colors.length]},
+    areaStyle:{opacity:.16},
+    lineStyle:{width:2},
+    value:dims.map((d,di)=>{
+      const v=r[d.i];
+      if(typeof v!=='number'||!isFinite(v)) return 0;
+      if(d.inv){
+        const b=ind[di]._best, w=ind[di]._worst;
+        if(w===b) return 90;
+        return Math.round(45 + 50 * ((w - v) / (w - b)));
+      }
+      return v;
+    })
+  }));
+  const inst = chart('chCmpRadar');
+  inst.setOption(Object.assign({
+    tooltip:Object.assign({trigger:'item'},TT),
+    legend:LG({bottom:0,top:'auto'}),
+    radar:{
+      indicator:ind.map(x=>({name:x.name,max:x.max})),
+      radius:'62%', center:['50%','45%'],
+      axisName:{color:TC().lbl,fontSize:11.5},
+      splitLine:{lineStyle:{color:TC().split}},
+      splitArea:{areaStyle:{color:['transparent','rgba(128,128,128,.04)']}},
+      axisLine:{lineStyle:{color:TC().axisLine}}
+    },
+    series:[{type:'radar',data:sData}]
+  }, chartToolbox('NEV_多车型雷达对比')),true);
+}
+function openCmpModal(){
+  const mask = document.getElementById('cmpMask');
+  if(!mask || CMP_LIST.length < 2) return;
+  document.getElementById('cmpSub').textContent = `当前对比 ${CMP_LIST.length} 款车型 · 绿色为该项最优（电耗与整备质量越低越优）`;
+  const rowsDef = [
+    ['批次', r=>'第 '+r[I.b]+' 批'],
+    ['动力类型', r=>r[I.t]==='PHEV'?'PHEV/EREV':r[I.t]],
+    ['细分市场', r=>r[I.s]],
+    ['纯电续航(km)', r=>r[I.r], 'max'],
+    ['电池容量(kWh)', r=>r[I.c], 'max'],
+    ['百公里电耗(kWh/100km)', r=>r[I.ec], 'min'],
+    ['能量密度(Wh/kg)', r=>r[I.ed], 'max'],
+    ['电机总功率(kW)', r=>r[I.tp], 'max'],
+    ['前电机功率(kW)', r=>r[I.fp], 'max'],
+    ['后电机功率(kW)', r=>r[I.rp], 'max'],
+    ['轴距(mm)', r=>r[I.ab], 'max'],
+    ['车长(mm)', r=>r[I.lg], 'max'],
+    ['整备质量(kg)', r=>r[I.w], 'min'],
+    ['月销量(车系参考)', r=>r[I.sn], 'max']
+  ];
+  const hdrs = ['参数项', ...CMP_LIST.map(rowLabel)];
+  const copyLines = [hdrs.join('\t')];
+  const trs = rowsDef.map(([k, fn, bestMode])=>{
+    const vals = CMP_LIST.map(fn);
+    let target = null;
+    if(bestMode){
+      const nums = vals.filter(v=>typeof v==='number'&&isFinite(v));
+      if(new Set(nums).size >= 2) target = bestMode==='max' ? Math.max(...nums) : Math.min(...nums);
+    }
+    copyLines.push([k, ...vals.map(v=>v==null?'–':v)].join('\t'));
+    return `<tr><td class="k">${k}</td>` + vals.map(v=>{
+      const isBest = (target!=null && v===target);
+      const disp = (v==null||v==='') ? '–' : (typeof v==='number'?v.toLocaleString('zh-CN'):escH(String(v)));
+      return `<td class="${isBest?'best':''}">${disp}</td>`;
+    }).join('') + `</tr>`;
+  }).join('');
+  _LAST_CMP_TXT = copyLines.join('\n');
+  document.getElementById('cmpTblWrap').innerHTML =
+    `<table class="cmp-tbl"><thead><tr>${hdrs.map(h=>`<th>${escH(h)}</th>`).join('')}</tr></thead><tbody>${trs}</tbody></table>`;
+  mask.classList.add('open');
+  requestAnimationFrame(()=>renderCmpRadar(CMP_LIST));
+}
+function initCmpModal(){
+  const mask=document.getElementById('cmpMask'), btn=document.getElementById('cmpClose'), cp=document.getElementById('cmpCopy');
+  if(!mask) return;
+  const close=()=>mask.classList.remove('open');
+  if(btn) btn.onclick=close;
+  if(cp) cp.onclick=()=>{ if(_LAST_CMP_TXT) copyText(_LAST_CMP_TXT, '已复制多车型对比表'); };
+  mask.onclick=e=>{ if(e.target===mask) close(); };
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&mask.classList.contains('open')) close(); });
+}
+
+/* ==================== 车型参数详情弹窗（含同级中位对照 + 车系演进轨迹） ==================== */
+let _LAST_SPEC_TXT = '', _CUR_SPEC_ROW = null;
 function openSpecModal(r){
   const mask=document.getElementById('specMask'); if(!mask||!r)return;
+  _CUR_SPEC_ROW = r;
+  const sb=document.getElementById('specCmp');
+  if(sb){
+    sb.textContent = isInCmp(r) ? '✓ 已在对比' : '⚖ 加入对比';
+    sb.onclick = ()=>{ toggleCmp(r); };
+  }
   const isBev = r[I.t]==='BEV';
   const titleName = [r[I.bd], r[I.gn]].filter(Boolean).join(' · ') || r[I.m] || '车型参数详情';
   document.getElementById('specTitle').innerHTML =
@@ -3611,13 +3917,38 @@ function openSpecModal(r){
       kv('发动机生产企业', isBev?'不适用(BEV)':r[I.es])
     ]],
     ['车身与市场', [
-      kv('车长', r[I.lg], 'mm'), kv('轴距', r[I.ab], 'mm', false, I.ab), kv('整备质量', r[I.w], 'kg'),
+      kv('车长(含核定)', r[I.lg], 'mm'), kv('轴距', r[I.ab], 'mm', false, I.ab), kv('整备质量', r[I.w], 'kg'),
       kv('月销量（车系参考）', r[I.sn], '辆'), kv('数据来源', r[I.src], '', true)
     ]]
   ];
+  let evoHtml = '';
+  const gn = r[I.gn];
+  if(gn && !/^(纯电动|插电式|增程式)/.test(gn)){
+    const life = RAW.filter(x=>x[I.gn]===gn && (x[I.e]===r[I.e] || (r[I.bd] && x[I.bd]===r[I.bd])))
+      .sort((a,b)=>a[I.b]-b[I.b]);
+    const batches = [...new Set(life.map(x=>x[I.b]))];
+    if(batches.length >= 2){
+      const uid = rowUid(r);
+      const b0=batches[0], b1=batches[batches.length-1];
+      const fRows = life.filter(x=>x[I.b]===b0), lRows = life.filter(x=>x[I.b]===b1);
+      const dr = (idx, u) => { const a=avg(fRows,idx), b=avg(lRows,idx); return (a!=null&&b!=null)?`${Math.round(a)}→${Math.round(b)}${u}`:null; };
+      const sumParts = [dr(I.r,'km'), dr(I.c,'kWh'), dr(I.tp,'kW')].filter(Boolean).join(' · ');
+      const evoTrs = life.map((x,ei)=>`<tr data-ei="${ei}" class="${rowUid(x)===uid?'cur':''}">`
+        +`<td class="num">B${x[I.b]}</td><td>${escH(x[I.m]||'–')}</td><td>${x[I.t]==='PHEV'?'PHEV/EREV':x[I.t]}</td>`
+        +`<td class="num">${x[I.r]!=null?x[I.r]:'–'}</td><td class="num">${x[I.c]!=null?x[I.c]:'–'}</td>`
+        +`<td class="num">${x[I.ec]!=null?x[I.ec]:'–'}</td><td class="num">${x[I.tp]!=null?x[I.tp]:'–'}</td>`
+        +`<td class="num">${x[I.ab]!=null?x[I.ab]:'–'}</td></tr>`).join('');
+      evoHtml = `<div><div class="spec-sec-t">车系演进轨迹（第 ${b0}~${b1} 批 · ${life.length} 款${sumParts?' · 均值 '+sumParts:''} · 点击切换）</div>`
+        +`<div class="evo-wrap"><table class="evo-tbl"><thead><tr><th class="num">批次</th><th>产品型号</th><th>动力</th><th class="num">续航km</th><th class="num">容量kWh</th><th class="num">电耗</th><th class="num">总功率kW</th><th class="num">轴距mm</th></tr></thead><tbody>${evoTrs}</tbody></table></div></div>`;
+      window.__EVO_LIFE__ = life;
+    }
+  }
   _LAST_SPEC_TXT = copyLines.join('\n');
   document.getElementById('specBody').innerHTML = secs.map(([t,items])=>
-    `<div><div class="spec-sec-t">${t}</div><div class="spec-grid">${items.join('')}</div></div>`).join('');
+    `<div><div class="spec-sec-t">${t}</div><div class="spec-grid">${items.join('')}</div></div>`).join('') + evoHtml;
+  document.querySelectorAll('#specBody tr[data-ei]').forEach(tr=>{
+    tr.onclick=()=>{ const row=window.__EVO_LIFE__ && window.__EVO_LIFE__[+tr.dataset.ei]; if(row) openSpecModal(row); };
+  });
   mask.classList.add('open');
 }
 function initSpecModal(){
@@ -4335,6 +4666,7 @@ initGapBtn();
 initToTop();
 initTable();
 initSpecModal();
+initCmpModal();
 const _cb=document.getElementById('btnCopyBrief'); if(_cb) _cb.onclick=copyBrief;
 document.querySelectorAll('#evoMode button').forEach(btn=>{
   btn.onclick=()=>{
