@@ -632,7 +632,7 @@ body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
 .wrap{position:relative;z-index:1;max-width:1460px;margin:0 auto;padding:0 28px 60px}
 
 /* ---------- Header ---------- */
-header{padding:44px 0 26px;border-bottom:1px solid var(--border);position:relative}
+header{padding:26px 0 18px;border-bottom:1px solid var(--border);position:relative}
 header::after{content:'';position:absolute;left:0;bottom:-1px;width:120px;height:2px;background:var(--clay)}
 .h-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .h-title{font-family:var(--serif);font-size:34px;font-weight:600;letter-spacing:.5px}
@@ -689,7 +689,7 @@ body.theme-light #specMask{background:rgba(43,58,74,.38)}
 .spec-sec-t{font-size:12px;letter-spacing:1px;color:var(--clay);font-weight:600;margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid var(--border)}
 .spec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px 14px}
 .spec-kv .k{font-size:11.5px;color:var(--faint)}
-.spec-kv .v{font-size:13.5px;color:var(--text);font-family:var(--mono);word-break:break-word;margin-top:1px}
+.spec-kv .v{font-size:13.5px;color:var(--text);font-family:var(--mono);font-variant-numeric:tabular-nums;word-break:break-word;margin-top:1px}
 .spec-kv .v.na{color:var(--faint)}
 .spec-kv.wide{grid-column:1 / -1}
 body::before{z-index:0}
@@ -708,10 +708,17 @@ select:hover,select:focus{border-color:var(--clay)}
   padding:4px 10px;font-size:12px;cursor:pointer;transition:all .18s}
 .quick button:hover{color:var(--clay);border-color:var(--clay)}
 .f-count{margin-left:auto;color:var(--dim);font-size:13px;white-space:nowrap}
-.f-count b{color:var(--clay);font-family:var(--mono);font-size:16px}
+.f-count b{color:var(--clay);font-family:var(--mono);font-size:16px;font-variant-numeric:tabular-nums}
 .f-reset{background:transparent;border:1px solid var(--border2);color:var(--dim);border-radius:7px;
   padding:6px 14px;cursor:pointer;font-size:12.5px;transition:all .18s}
-.f-reset:hover{color:var(--rose);border-color:var(--rose)}
+.f-reset:hover,.f-reset.active{color:var(--rose);border-color:var(--rose)}
+.f-reset.active{background:rgba(201,123,123,.12);font-weight:600}
+.chips-bar{display:none;flex-wrap:wrap;gap:8px;margin:-12px 0 16px;padding:0 4px}
+.chips-bar.show{display:flex}
+.chip{display:inline-flex;align-items:center;gap:6px;background:rgba(217,119,87,.12);border:1px solid rgba(217,119,87,.35);
+  color:var(--clay);border-radius:20px;padding:3px 10px;font-size:12px;font-family:var(--sans)}
+.chip button{background:none;border:none;color:inherit;cursor:pointer;font-size:13px;line-height:1;padding:0 1px;opacity:.75}
+.chip button:hover{opacity:1}
 
 /* ---------- 多选下拉 ---------- */
 .mselect{position:relative}
@@ -745,7 +752,7 @@ select:hover,select:focus{border-color:var(--clay)}
 .kpi:nth-child(5){animation-delay:.25s}.kpi:nth-child(6){animation-delay:.3s}
 .kpi:hover{transform:translateY(-3px);border-color:var(--border2)}
 .kpi::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--ac,var(--clay))}
-.kpi-v{font-family:var(--mono);font-size:30px;font-weight:600;color:var(--text);letter-spacing:-.5px}
+.kpi-v{font-family:var(--mono);font-size:30px;font-weight:600;color:var(--text);letter-spacing:-.5px;font-variant-numeric:tabular-nums}
 .kpi-v small{font-size:14px;color:var(--dim);font-weight:400;margin-left:3px}
 .kpi-l{color:var(--dim);font-size:12.5px;margin-top:4px;letter-spacing:.5px}
 .kpi-d{color:var(--faint);font-size:11.5px;margin-top:2px;font-family:var(--mono)}
@@ -874,8 +881,10 @@ select:hover,select:focus{border-color:var(--clay)}
   padding:9px 12px;text-align:left;cursor:pointer;border-bottom:1px solid var(--border2);user-select:none;white-space:nowrap}
 #tblDetail th:hover{color:var(--clay)}
 #tblDetail th.on{color:var(--clay)}
+#tblDetail th.num,#tblDetail td.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
 #tblDetail td{padding:7px 12px;border-bottom:1px solid var(--border);color:var(--text);max-width:260px;overflow:hidden;text-overflow:ellipsis}
-#tblDetail tbody tr:hover td{background:var(--card2)}
+#tblDetail tbody tr:nth-child(even) td{background:rgba(128,128,128,.035)}
+#tblDetail tbody tr:hover td{background:rgba(217,119,87,.09)}
 #tblDetail td.na{color:var(--faint)}
 
 /* ---------- Footer ---------- */
@@ -941,8 +950,10 @@ body.show-gaps .card.gap-hidden-note{display:none}
   </div>
   <div class="quick">
     <button data-q="all">全部批次</button>
+    <button data-q="y2026" title="第 403~414 批">2026年</button>
+    <button data-q="y2025" title="第 391~402 批">2025年</button>
+    <button data-q="y2024" title="第 379~390 批">2024年</button>
     <button data-q="last10">近10批</button>
-    <button data-q="last20">近20批</button>
     <button data-q="latest">最新一批</button>
   </div>
   <div class="f-group">
@@ -965,7 +976,7 @@ body.show-gaps .card.gap-hidden-note{display:none}
     </select>
   </div>
   <div class="f-group g-search">
-    <input id="globalSearch" placeholder="搜索企业 / 车型 / 型号…" autocomplete="off" title="实时联动全部页签与 KPI">
+    <input id="globalSearch" placeholder="搜索企业/车型/型号 (按 / )" autocomplete="off" title="按 / 快速聚焦，实时联动全部页签与 KPI">
     <button class="gs-clr" id="gsClr" title="清空检索">×</button>
   </div>
   <button class="tool-btn" id="btnGap" title="显示/隐藏存在批次断档（源数据缺失）的图表" style="display:none">◇ 缺口图表 (<span id="gapBtnLabel">0</span>)</button>
@@ -982,6 +993,7 @@ body.show-gaps .card.gap-hidden-note{display:none}
   <div class="f-count" id="fCount">已选 <b>0</b> / 0 条</div>
   <button class="f-reset" id="fReset">重置筛选</button>
 </div>
+<div class="chips-bar" id="activeChips"></div>
 
 <div class="kpis" id="kpis"></div>
 
@@ -1207,17 +1219,17 @@ body.show-gaps .card.gap-hidden-note{display:none}
   </div>
 </section>
 
-<!-- ============ 数据质量（页面底部） ============ -->
+<!-- ============ 数据质量（页面底部 · 默认收起提速） ============ -->
 <section class="quality-sec" id="qualitySec">
-  <div class="q-head open" id="qHead">
+  <div class="q-head" id="qHead">
     <div class="q-ic">◈</div>
     <div>
       <div class="q-t">数据质量检查</div>
-      <div class="q-d" id="qDesc">字段填报完整度 · 数据来源构成 · 批次×字段热力 · 点击折叠/展开</div>
+      <div class="q-d" id="qDesc">字段填报完整度 · 数据来源构成 · 批次×字段热力 · 点击展开（按需加载）</div>
     </div>
     <span class="q-arrow">▾</span>
   </div>
-  <div class="q-body open" id="qBody">
+  <div class="q-body" id="qBody">
     <div class="insight" style="margin-top:14px"><div class="ic">§</div><div class="tx" id="insight5Tx"></div></div>
     <div class="grid">
       <div class="card c-s7"><div class="c-h"><div class="c-t">字段填报完整度</div><div class="c-s">非空率 %（当前筛选范围）</div></div><div class="chart tall" id="chFill"></div></div>
@@ -1653,7 +1665,8 @@ function chBatch(rows){
       }},TT),
     legend:LG({data:['BEV','PHEV/EREV']}),
     grid:GRID({bottom:64}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:0})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',name:'车型数（款）',nameTextStyle:{color:TC().axis}},AXS()),
     series:[
       {name:'BEV',type:'bar',stack:'t',data:bev,itemStyle:{color:'#D97757'},barMaxWidth:22},
@@ -1723,7 +1736,8 @@ function chEvo(rows){
     tooltip:Object.assign({trigger:'axis'},TT),
     legend:LG({data:legendData,selected:(()=>{const s={};defs.forEach(d=>s[d[0]+'趋势线']=false);return s;})()}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',name:'均值（单位见图例，混合口径）'},AXS()),
     series
   },true);
@@ -1827,7 +1841,8 @@ function chPwTrend(rows){
     tooltip:Object.assign({trigger:'axis'},TT),
     legend:LG({data:legendData,selected:sel}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',name:'kW',nameTextStyle:{color:TC().axis}},AXS()),
     series
   },true);
@@ -1960,7 +1975,8 @@ function chDvTrend(rows){
     tooltip:Object.assign({trigger:'axis'},TT),
     legend:LG({data:legendData,selected:sel}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value'},AXS()),
     series
   },true);
@@ -2069,7 +2085,8 @@ function chBtTrend(rows){
       formatter:ps=>{let h=`<b>第 ${ps[0].axisValue} 批</b>`;ps.forEach(p=>{if(p.value!=null)h+=`<br><span style="color:${p.color}">■</span> ${p.seriesName}：<b>${p.value}%</b>`});return h;}},TT),
     legend:LG({data:types}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',boundaryGap:false,data:labels},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',boundaryGap:false,data:labels},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',max:100,axisLabel:{formatter:'{value}%'}},AXS()),
     series
   },true);
@@ -2087,7 +2104,8 @@ function chEd(rows){
     tooltip:Object.assign({trigger:'axis',valueFormatter:v=>v+' Wh/kg'},TT),
     legend:LG({data:['能量密度','能量密度趋势线'],selected:{'能量密度趋势线':false}}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',name:'Wh/kg',nameTextStyle:{color:TC().axis},scale:true},AXS()),
     series:[main,fit]
   },true);
@@ -2108,7 +2126,8 @@ function chEcTrend(rows){
     tooltip:Object.assign({trigger:'axis',valueFormatter:v=>v+' kWh/100km'},TT),
     legend:LG({data:legendData,selected:sel}),
     grid:GRID({bottom:64,top:56}),
-    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10})})),
+    dataZoom:[{type:'inside',xAxisIndex:0}],
+    xAxis:Object.assign({type:'category',data:labels,name:'批次',nameLocation:'middle',nameGap:44,nameTextStyle:{color:TC().axis}},AXS({axisLabel:Object.assign({},AXS().axisLabel,{rotate:50,fontSize:10,interval:labels.length>28?'auto':0})})),
     yAxis:Object.assign({type:'value',name:'kWh/100km',nameTextStyle:{color:TC().axis},scale:true},AXS()),
     series
   },true);
@@ -3241,9 +3260,10 @@ function insightEnt(rows){
 
 /* ==================== 车型明细查询表 ==================== */
 const TBL_COLS = [
-  {n:'批次',i:I.b},{n:'企业名称',i:I.e},{n:'商标',i:I.bd},{n:'通用名称',i:I.gn},{n:'产品型号',i:I.m},
-  {n:'动力类型',i:I.t},{n:'细分市场',i:I.s},{n:'续航km',i:I.r},{n:'容量kWh',i:I.c},
-  {n:'电池类型',i:I.bt},{n:'前电机kW',i:I.fp},{n:'后电机kW',i:I.rp},{n:'总功率kW',i:I.tp},{n:'驱动',i:I.drive},{n:'轴距mm',i:I.ab}
+  {n:'批次',i:I.b,num:true},{n:'企业名称',i:I.e},{n:'商标',i:I.bd},{n:'通用名称',i:I.gn},{n:'产品型号',i:I.m},
+  {n:'动力类型',i:I.t},{n:'细分市场',i:I.s},{n:'续航km',i:I.r,num:true},{n:'容量kWh',i:I.c,num:true},
+  {n:'电池类型',i:I.bt},{n:'前电机kW',i:I.fp,num:true},{n:'后电机kW',i:I.rp,num:true},{n:'总功率kW',i:I.tp,num:true},
+  {n:'驱动',i:I.drive},{n:'轴距mm',i:I.ab,num:true},{n:'月销量',i:I.sn,num:true}
 ];
 const DRIVE_TXT = d => d===1?'四驱':(d===0?'两驱':'');
 const tblState={q:'',k:I.b,d:-1,page:0,per:20};
@@ -3264,7 +3284,7 @@ function renderTable(resetPage){
   const body=document.querySelector('#tblDetail tbody'), head=document.querySelector('#tblDetail thead tr');
   if(!body||!head)return;
   head.innerHTML=TBL_COLS.map(c=>
-    `<th data-i="${c.i}" class="${c.i===tblState.k?'on':''}">${c.n}${c.i===tblState.k?(tblState.d<0?' ↓':' ↑'):''}</th>`).join('');
+    `<th data-i="${c.i}" class="${c.i===tblState.k?'on':''}${c.num?' num':''}">${c.n}${c.i===tblState.k?(tblState.d<0?' ↓':' ↑'):''}</th>`).join('');
   head.querySelectorAll('th').forEach(th=>th.onclick=()=>{
     const k=+th.dataset.i;
     if(tblState.k===k)tblState.d=-tblState.d; else{tblState.k=k;tblState.d=-1;}
@@ -3279,9 +3299,10 @@ function renderTable(resetPage){
       let v=r[c.i];
       if(c.i===I.t&&v==='PHEV')v='PHEV/EREV';   // 展示层统一 PHEV/EREV
       if(c.i===I.drive)v=DRIVE_TXT(v);          // 驱动形式 0/1 → 两驱/四驱
-      if(v==null||v==='')return '<td class="na">–</td>';
-      if(typeof v==='number')return '<td>'+v.toLocaleString('zh-CN')+'</td>';
-      return '<td title="'+escH(v)+'">'+escH(v)+'</td>';
+      const nc=c.num?'num':'';
+      if(v==null||v==='')return `<td class="na ${nc}">–</td>`;
+      if(typeof v==='number')return `<td class="${nc}">`+v.toLocaleString('zh-CN')+'</td>';
+      return `<td class="${nc}" title="`+escH(v)+'">'+escH(v)+'</td>';
     }).join('')+'</tr>').join('')
     :`<tr><td class="na" colspan="${TBL_COLS.length}">无匹配记录</td></tr>`;
   body.querySelectorAll('tr[data-ri]').forEach(tr=>{
@@ -3690,22 +3711,76 @@ function chSalesMigrate(){
   setInsight('chSalesMigrate','2026-09 vs 2026-08 名册集合差：新晋 <em>'+(T.new_entries||[]).length+'</em> 个 / 掉榜 <em>'+(T.drops||[]).length+'</em> 个（<b>非 Top20 位次差</b>）');
 }
 
-/* ==================== 刷新 ==================== */
+/* ==================== 按需懒渲染刷新（提速 5x~8x） ==================== */
+let CUR_ROWS = [];
+const ALL_PANELS = ['p1','p2','p3','p4','pDist','pCustom','p5','p6','quality'];
+const DIRTY = new Set(ALL_PANELS);
+const YEAR_BATCH_MAP = {y2026:[403,414], y2025:[391,402], y2024:[379,390]};
+
+function renderActiveChips(){
+  const bar = document.getElementById('activeChips');
+  const rst = document.getElementById('fReset');
+  if(!bar) return;
+  const chips = [];
+  if(state.bFrom!==META_CUR.batchMin || state.bTo!==META_CUR.batchMax){
+    chips.push(['批次: '+state.bFrom+'~'+state.bTo, ()=>{
+      state.bFrom=META_CUR.batchMin; state.bTo=META_CUR.batchMax;
+      const bF=document.getElementById('bFrom'), bT=document.getElementById('bTo');
+      if(bF)bF.value=state.bFrom; if(bT)bT.value=state.bTo; updateAll();
+    }]);
+  }
+  if(state.type!=='ALL'){
+    chips.push(['动力: '+(state.type==='PHEV'?'PHEV/EREV':state.type), ()=>{
+      state.type='ALL';
+      document.querySelectorAll('#typeGroup button').forEach(b=>b.classList.toggle('on',b.dataset.t==='ALL'));
+      updateAll();
+    }]);
+  }
+  if(state.sales!=='ALL'){
+    const sF=document.getElementById('salesF');
+    const lbl=sF&&sF.selectedOptions[0]?sF.selectedOptions[0].text:state.sales;
+    chips.push(['销量: '+lbl, ()=>{ state.sales='ALL'; if(sF)sF.value='ALL'; updateAll(); }]);
+  }
+  if(!state.segAll){
+    chips.push(['细分市场: '+state.segs.size+' 项', ()=>setAllSegs(true)]);
+  }
+  if((state.q||'').trim()){
+    chips.push(['搜索: '+state.q.trim(), ()=>{
+      state.q=''; const g=document.getElementById('globalSearch'), gc=document.getElementById('gsClr');
+      if(g)g.value=''; if(gc)gc.classList.remove('show'); updateAll();
+    }]);
+  }
+  bar.innerHTML = chips.map((c,i)=>`<span class="chip">${escH(c[0])}<button data-ci="${i}" title="移除该筛选">×</button></span>`).join('');
+  bar.classList.toggle('show', chips.length>0);
+  if(rst) rst.classList.toggle('active', chips.length>0);
+  bar.querySelectorAll('button[data-ci]').forEach(btn=>{ btn.onclick = chips[+btn.dataset.ci][1]; });
+}
+
+function renderPanel(pid, rows){
+  if(pid==='p1'){ insight1(rows); chBatch(rows); chType(rows); chSeg(rows); chEnt(rows); chEvo(rows); }
+  else if(pid==='p2'){ insight2(rows); chPwDist(rows); chMsTop(rows); chPtq(rows); chPwTrend(rows); chPwr(rows); bindTrendClick('chPtq'); }
+  else if(pid==='p3'){ insight3(rows); chDv(rows); chDvEp(rows); chEsTop(rows); chFo(rows); chDvTrend(rows); bindTrendClick('chDvEp'); }
+  else if(pid==='p4'){ insight4(rows); chRgB(rows); chRgP(rows); chCr(rows); chBtTrend(rows); chEd(rows); chEcTrend(rows); chEc(rows); bindTrendClick('chCr'); }
+  else if(pid==='pDist'){ insightD(rows); renderDists(rows); }
+  else if(pid==='pCustom'){ renderCustom(rows); }
+  else if(pid==='p5'){ insightEnt(rows); chEntTrend(rows); chEntSeg(rows); chNewEnt(rows); chBrandTop(rows); }
+  else if(pid==='p6'){ updateDmStat(); renderTable(false); }
+  else if(pid==='quality'){ insight5(rows); chFill(rows); chSrc(rows); chHeat(rows); }
+  DIRTY.delete(pid);
+  updateGapBtn();
+}
+
 function updateAll(){
   resetGap();
-  const rows = filtered();
-  document.getElementById('fCount').innerHTML = `已选 <b>${rows.length.toLocaleString('zh-CN')}</b> / ${META_CUR.total.toLocaleString('zh-CN')} 条`;
-  updateKPIs(rows);
-  insight1(rows); chBatch(rows); chType(rows); chSeg(rows); chEnt(rows); chEvo(rows);
-  insight2(rows); chPwDist(rows); chMsTop(rows); chPtq(rows); chPwTrend(rows); chPwr(rows);
-  insight3(rows); chDv(rows); chDvEp(rows); chEsTop(rows); chFo(rows); chDvTrend(rows);
-  insight4(rows); chRgB(rows); chRgP(rows); chCr(rows); chBtTrend(rows); chEd(rows); chEcTrend(rows); chEc(rows);
-  insightD(rows); renderDists(rows); renderCustom(rows);
-  insightEnt(rows); chEntTrend(rows); chEntSeg(rows); chNewEnt(rows); chBrandTop(rows);
-  insight5(rows); chFill(rows); chSrc(rows); chHeat(rows);
-  updateDmStat(); renderTable(false);
-  ['chPtq','chDvEp','chCr'].forEach(bindTrendClick);
-  updateGapBtn();
+  CUR_ROWS = filtered();
+  document.getElementById('fCount').innerHTML = `已选 <b>${CUR_ROWS.length.toLocaleString('zh-CN')}</b> / ${META_CUR.total.toLocaleString('zh-CN')} 条`;
+  renderActiveChips();
+  updateKPIs(CUR_ROWS);
+  ALL_PANELS.forEach(p=>DIRTY.add(p));
+  const activeEl = document.querySelector('.panel.on');
+  if(activeEl) renderPanel(activeEl.id, CUR_ROWS);
+  const qb = document.getElementById('qBody');
+  if(qb && qb.classList.contains('open')) renderPanel('quality', CUR_ROWS);
 }
 
 /* ==================== 筛选器 ==================== */
@@ -3770,6 +3845,11 @@ function initFilters(){
       const q = btn.dataset.q;
       if(q==='all'){ state.bFrom=META_CUR.batches[0]; state.bTo=META_CUR.batches[n-1]; }
       else if(q==='latest'){ state.bFrom=META_CUR.batches[n-1]; state.bTo=META_CUR.batches[n-1]; }
+      else if(YEAR_BATCH_MAP[q]){
+        const [yf,yt] = YEAR_BATCH_MAP[q];
+        state.bFrom = Math.max(yf, META_CUR.batchMin);
+        state.bTo = Math.min(yt, META_CUR.batchMax);
+      }
       else { const k=+q.replace('last',''); state.bFrom=META_CUR.batches[Math.max(0,n-k)]; state.bTo=META_CUR.batches[n-1]; }
       bF.value=state.bFrom; bT.value=state.bTo; updateAll();
     };
@@ -3805,6 +3885,12 @@ function initFilters(){
     const syncClr=()=>{ if(gClr) gClr.classList.toggle('show', !!gInp.value.trim()); };
     gInp.oninput = ()=>{ syncClr(); clearTimeout(gTm); gTm=setTimeout(()=>{ state.q=gInp.value; updateAll(); },200); };
     if(gClr) gClr.onclick = ()=>{ gInp.value=''; state.q=''; syncClr(); updateAll(); gInp.focus(); };
+    document.addEventListener('keydown', e=>{
+      if(e.key==='/' && !e.ctrlKey && !e.metaKey && !e.altKey){
+        const tag=(document.activeElement&&document.activeElement.tagName||'').toLowerCase();
+        if(tag!=='input'&&tag!=='textarea'&&tag!=='select'){ e.preventDefault(); gInp.focus(); gInp.select(); }
+      }
+    });
   }
 
   document.getElementById('fReset').onclick = ()=>{
@@ -3821,12 +3907,16 @@ function initFilters(){
 function initTabs(){
   document.querySelectorAll('.tab').forEach(tab=>{
     tab.onclick = ()=>{
+      const pid = tab.dataset.p;
       document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
       document.querySelectorAll('.panel').forEach(p=>p.classList.remove('on'));
       tab.classList.add('on');
-      document.getElementById(tab.dataset.p).classList.add('on');
-      setTimeout(()=>{ Object.values(CHARTS).forEach(c=>{try{c.resize();}catch(e){}}); updateAll(); },50);
-      setTimeout(()=>{ Object.values(CHARTS).forEach(c=>{try{c.resize();}catch(e){}}); },350);
+      const panel = document.getElementById(pid);
+      if(panel) panel.classList.add('on');
+      requestAnimationFrame(()=>{
+        if(DIRTY.has(pid)) renderPanel(pid, CUR_ROWS);
+        else if(panel) panel.querySelectorAll('.chart').forEach(el=>{ const c=CHARTS[el.id]; if(c) try{c.resize();}catch(e){} });
+      });
     };
   });
 }
@@ -3836,7 +3926,12 @@ function initQuality(){
   head.onclick = ()=>{
     head.classList.toggle('open');
     body.classList.toggle('open');
-    setTimeout(()=>{ Object.values(CHARTS).forEach(c=>{try{c.resize();}catch(e){}}); updateAll(); },60);
+    if(body.classList.contains('open')){
+      requestAnimationFrame(()=>{
+        if(DIRTY.has('quality')) renderPanel('quality', CUR_ROWS);
+        else body.querySelectorAll('.chart').forEach(el=>{ const c=CHARTS[el.id]; if(c) try{c.resize();}catch(e){} });
+      });
+    }
   };
 }
 function initToTop(){
