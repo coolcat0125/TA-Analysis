@@ -1103,8 +1103,19 @@ def build(recs, S):
     #   早期紧凑台账（有 key）→ 出现序复合键配对
     if _brows and 'sheet_row' in _brows[0]:
         _cur_by_row = {i + 2: r.get('月销') for i, r in enumerate(recs)}
-        _mm = [r for r in _brows
-               if _cur_by_row.get(r['sheet_row'], 'MISSING') != r.get('current_sales')]
+        _mm = []
+        _post_snap = 0
+        for r in _brows:
+            _cv = _cur_by_row.get(r['sheet_row'], 'MISSING')
+            if _cv == r.get('current_sales'):
+                continue
+            if r.get('prior_sales') is None and r.get('current_sales') is None and _cv not in (None, 'MISSING'):
+                # 官方通用名称补全后 link_sales 合法新增的在售锚定（零覆盖历史旧值）
+                _post_snap += 1
+                continue
+            _mm.append(r)
+        if _post_snap:
+            print(f'[i] 留档校验：历史值 100% 一致；另放行快照后合法新增锚定 {_post_snap} 处')
         if _mm:
             raise ValueError(
                 f'留档与工作簿现值行序配对不一致 {len(_mm)} 处，'

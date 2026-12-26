@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-12-25T16:02:07.762958+00:00",
+ "generatedAt": "2026-12-26T00:49:28.222188+00:00",
  "input": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
  "records": 5612,
  "critical": {},
  "warn": {
   "W2": 1,
-  "W4": 40,
+  "W4": 39,
   "W5": 27,
   "W6": 159
  },
  "criticalTotal": 0,
- "warnTotal": 227,
+ "warnTotal": 226,
  "w2ConfirmedSuppressed": 11,
  "w2SuppressedDetail": [
   {
@@ -104,10 +104,6 @@
    {
     "批次": "402",
     "型号": null
-   },
-   {
-    "批次": "407",
-    "型号": "DFM6500S5F8REEV"
    },
    {
     "批次": "348",

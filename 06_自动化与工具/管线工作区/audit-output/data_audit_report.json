@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "copyright": "Copyright © 2026 David YE",
-  "generated_at_utc": "2026-12-25T16:02:02+00:00",
+  "generated_at_utc": "2026-12-26T00:49:23+00:00",
   "input": {
     "filename": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-    "sha256": "8898475bde1d80a6d92e59f283cd68cfd7aec7f9223861ad2da7a50a0aa1ba61",
+    "sha256": "0402ae6fc35e6e188845e98c2c0caf5152ca7cdfe4b92b07934288eb17406138",
     "worksheet": "NEV公告参数汇总"
   },
   "dataset": {
@@ -137,21 +137,21 @@
   "coverage": {
     "整备质量": {
       "header": "整备质量(kg)",
-      "populated": 5250,
-      "coverage": 0.935495,
-      "missing": 362
+      "populated": 5285,
+      "coverage": 0.941732,
+      "missing": 327
     },
     "纯电续航": {
       "header": "纯电续航里程(km)",
-      "populated": 5519,
-      "coverage": 0.983428,
-      "missing": 93
+      "populated": 5520,
+      "coverage": 0.983607,
+      "missing": 92
     },
     "电池容量": {
       "header": "电池容量(kWh)",
-      "populated": 5418,
-      "coverage": 0.965431,
-      "missing": 194
+      "populated": 5426,
+      "coverage": 0.966857,
+      "missing": 186
     },
     "电池能量密度": {
       "header": "电池能量密度(Wh/kg)",
@@ -161,9 +161,9 @@
     },
     "百公里电耗": {
       "header": "百公里电耗(kWh/100km)",
-      "populated": 5230,
-      "coverage": 0.931932,
-      "missing": 382
+      "populated": 5236,
+      "coverage": 0.933001,
+      "missing": 376
     },
     "前电机功率": {
       "header": "前电机功率/扭矩",
@@ -173,9 +173,9 @@
     },
     "电机总功率": {
       "header": "电机总功率/扭矩",
-      "populated": 5432,
-      "coverage": 0.967926,
-      "missing": 180
+      "populated": 5445,
+      "coverage": 0.970242,
+      "missing": 167
     },
     "后电机功率": {
       "header": "后电机功率/扭矩",
@@ -185,9 +185,9 @@
     },
     "发动机排量": {
       "header": "发动机排量(mL)",
-      "populated": 5023,
-      "coverage": 0.895046,
-      "missing": 589
+      "populated": 5544,
+      "coverage": 0.987883,
+      "missing": 68
     }
   },
   "range_checks": {
@@ -196,7 +196,7 @@
         300.0,
         10000.0
       ],
-      "numeric_values": 5250,
+      "numeric_values": 5285,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -205,7 +205,7 @@
         5.0,
         2000.0
       ],
-      "numeric_values": 5519,
+      "numeric_values": 5520,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -214,7 +214,7 @@
         1.0,
         300.0
       ],
-      "numeric_values": 5418,
+      "numeric_values": 5426,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -232,7 +232,7 @@
         3.0,
         40.0
       ],
-      "numeric_values": 5230,
+      "numeric_values": 5236,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -250,7 +250,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 5432,
+      "numeric_values": 5445,
       "outliers": 1,
       "sample_outliers": [
         {
@@ -274,7 +274,7 @@
         300.0,
         8000.0
       ],
-      "numeric_values": 1659,
+      "numeric_values": 1666,
       "outliers": 0,
       "sample_outliers": []
     }

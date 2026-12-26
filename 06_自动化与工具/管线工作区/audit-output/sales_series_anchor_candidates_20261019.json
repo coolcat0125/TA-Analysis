@@ -7,12 +7,12 @@
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "scope": "2026-09 新能源榜车系中未与底表建立 seriesid 关联者",
   "board_series": 411,
-  "board_linked_series": 285,
-  "linked_seriesid_union": 351,
-  "unlinked_series": 126,
-  "unlinked_sales": 282156,
-  "traced_series": 87,
-  "traced_sales": 211132,
+  "board_linked_series": 288,
+  "linked_seriesid_union": 354,
+  "unlinked_series": 123,
+  "unlinked_sales": 281942,
+  "traced_series": 85,
+  "traced_sales": 211039,
   "note": "只出证据、不写底表；底表本轮仍按 `未匹配-命名待锚定` 披露。多候选一律 须人工裁决，严禁自动定值（AGENTS 2026-09-17 泛化名撞名跨品牌事故）。",
   "verdict_defs": {
    "可锚定": "唯一候选且品牌三重签名通过、底表名为榜名后缀且前缀含品牌词",
@@ -21,19 +21,19 @@
    "无候选": "底表无痕迹，或痕迹候选品牌签名不通过（跨品牌误配风险）"
   },
   "base_rows": 5612,
-  "base_table_sha256": "10b2e06d93eb2d4118dc64ffb2a4f854783f9174535f9344b682f0faffe37c5d",
+  "base_table_sha256": "296ac35966484e87133e709060c75337e1a8243413436c5d0c7e5cec091c38c2",
   "dry_run": false
  },
  "verdict_counts": {
-  "跨代疑云": 27,
+  "跨代疑云": 26,
   "须人工裁决": 46,
-  "无候选": 49,
+  "无候选": 47,
   "可锚定": 4
  },
  "verdict_counts_traced": {
-  "跨代疑云": 27,
+  "跨代疑云": 26,
   "须人工裁决": 46,
-  "无候选": 10,
+  "无候选": 9,
   "可锚定": 4
  },
  "candidates": [
@@ -1972,13 +1972,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -2017,6 +2018,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -2027,19 +2042,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -2294,13 +2296,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -2339,6 +2342,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -2349,19 +2366,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -2634,6 +2638,7 @@
      "product_models": [
       "DFM6480M5F0PHEV",
       "DFM6480M5F1PHEV",
+      "DFM6480M5F2PHEV",
       "DFM6480M5F3PHEV",
       "DFM6480M5F4PHEV"
      ],
@@ -2643,7 +2648,7 @@
       {
        "产品商标": "东风牌",
        "企业名称": "东风汽车集团有限公司",
-       "rows": 4,
+       "rows": 5,
        "brand_ok": true,
        "brand_alias_hit": [
         "风神|东风"
@@ -2653,6 +2658,7 @@
        ],
        "excel_rows": [
         3180,
+        3262,
         4584,
         4585,
         4586
@@ -2673,21 +2679,6 @@
         3359,
         3445,
         3617
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "东风汽车集团有限公司",
-       "rows": 1,
-       "brand_ok": true,
-       "brand_alias_hit": [
-        "风神|东风"
-       ],
-       "brand_tokens_base": [
-        "东风"
-       ],
-       "excel_rows": [
-        3262
        ]
       }
      ],
@@ -2919,7 +2910,7 @@
    "base_candidates": [
     {
      "generic_name": "V23",
-     "rows": 9,
+     "rows": 11,
      "excel_rows": [
       2614,
       2615,
@@ -2928,6 +2919,8 @@
       2911,
       2979,
       3042,
+      3708,
+      3709,
       4518,
       4519
      ],
@@ -2950,7 +2943,8 @@
       "NEQ6420BEVS59D",
       "NEQ6420BEVS59E",
       "NEQ6420BEVS59F",
-      "NEQ6420BEVS59G"
+      "NEQ6420BEVS59G",
+      "NEQ6420BEVS59M"
      ],
      "brand_ok": false,
      "brand_state": "unknown",
@@ -2958,7 +2952,7 @@
       {
        "产品商标": "爱咖牌",
        "企业名称": "奇瑞新能源汽车股份有限公司",
-       "rows": 7,
+       "rows": 9,
        "brand_ok": false,
        "brand_alias_hit": [],
        "brand_tokens_base": [
@@ -2971,7 +2965,9 @@
         2910,
         2911,
         2979,
-        3042
+        3042,
+        3708,
+        3709
        ]
       },
       {
@@ -3069,13 +3065,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -3114,6 +3111,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -3124,19 +3135,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -4022,7 +4020,7 @@
     },
     {
      "generic_name": "V8X",
-     "rows": 7,
+     "rows": 8,
      "excel_rows": [
       4118,
       4119,
@@ -4030,6 +4028,7 @@
       5446,
       5448,
       5449,
+      5452,
       5560
      ],
      "企业名称": "长城汽车股份有限公司",
@@ -4049,7 +4048,8 @@
       "CC6510DG21HABEV",
       "CC6520DG20APHEV",
       "CC6520DG20BPHEV",
-      "CC6520DG21CPHEV"
+      "CC6520DG21CPHEV",
+      "CC6520DG21HABEV"
      ],
      "brand_ok": true,
      "brand_state": "confirmed",
@@ -4057,7 +4057,7 @@
       {
        "产品商标": "魏牌牌",
        "企业名称": "长城汽车股份有限公司",
-       "rows": 5,
+       "rows": 6,
        "brand_ok": true,
        "brand_alias_hit": [
         "魏牌|长城"
@@ -4071,6 +4071,7 @@
         5446,
         5448,
         5449,
+        5452,
         5560
        ]
       },
@@ -5645,13 +5646,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -5690,6 +5692,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -5700,19 +5716,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -6143,6 +6146,7 @@
      "product_models": [
       "DFM6480M5F0PHEV",
       "DFM6480M5F1PHEV",
+      "DFM6480M5F2PHEV",
       "DFM6480M5F3PHEV",
       "DFM6480M5F4PHEV"
      ],
@@ -6152,7 +6156,7 @@
       {
        "产品商标": "东风牌",
        "企业名称": "东风汽车集团有限公司",
-       "rows": 4,
+       "rows": 5,
        "brand_ok": true,
        "brand_alias_hit": [
         "风神|东风"
@@ -6162,6 +6166,7 @@
        ],
        "excel_rows": [
         3180,
+        3262,
         4584,
         4585,
         4586
@@ -6182,21 +6187,6 @@
         3359,
         3445,
         3617
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "东风汽车集团有限公司",
-       "rows": 1,
-       "brand_ok": true,
-       "brand_alias_hit": [
-        "风神|东风"
-       ],
-       "brand_tokens_base": [
-        "东风"
-       ],
-       "excel_rows": [
-        3262
        ]
       }
      ],
@@ -6296,13 +6286,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -6341,6 +6332,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -6351,19 +6356,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -6383,11 +6375,12 @@
     },
     {
      "generic_name": "06T",
-     "rows": 3,
+     "rows": 4,
      "excel_rows": [
       3946,
       3947,
-      3948
+      3948,
+      5330
      ],
      "企业名称": "重庆长安汽车股份有限公司",
      "产品商标": "阿维塔（AVATR）牌",
@@ -6404,7 +6397,8 @@
      "product_models": [
       "SC7000AABFBEV",
       "SC7000AABGBEV",
-      "SC7000AABHBEV"
+      "SC7000AABHBEV",
+      "SC7150AAAZ6HEV"
      ],
      "brand_ok": true,
      "brand_state": "confirmed",
@@ -6412,7 +6406,7 @@
       {
        "产品商标": "阿维塔（AVATR）牌",
        "企业名称": "重庆长安汽车股份有限公司",
-       "rows": 3,
+       "rows": 4,
        "brand_ok": true,
        "brand_alias_hit": [
         "阿维塔|长安"
@@ -6424,7 +6418,8 @@
        "excel_rows": [
         3946,
         3947,
-        3948
+        3948,
+        5330
        ]
       }
      ],
@@ -6665,9 +6660,10 @@
     },
     {
      "generic_name": "V9X",
-     "rows": 1,
+     "rows": 2,
      "excel_rows": [
-      4356
+      4356,
+      5451
      ],
      "企业名称": "长城汽车股份有限公司",
      "产品商标": "魏派牌",
@@ -6700,6 +6696,22 @@
        ],
        "excel_rows": [
         4356
+       ]
+      },
+      {
+       "产品商标": "魏牌牌",
+       "企业名称": "长城汽车股份有限公司",
+       "rows": 1,
+       "brand_ok": true,
+       "brand_alias_hit": [
+        "魏牌|长城"
+       ],
+       "brand_tokens_base": [
+        "长城",
+        "魏牌"
+       ],
+       "excel_rows": [
+        5451
        ]
       }
      ],
@@ -8615,13 +8627,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -8660,6 +8673,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -8670,19 +8697,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -8969,17 +8983,6 @@
    "verdict_basis": "底表无任何名称痕迹"
   },
   {
-   "seriesname": "曹操60",
-   "salecount": 121,
-   "seriesid": "7198",
-   "priceinfo": "11.98-16.98万",
-   "rank": 299,
-   "traced": false,
-   "base_candidates": [],
-   "verdict": "无候选",
-   "verdict_basis": "底表无任何名称痕迹"
-  },
-  {
    "seriesname": "颐驰06",
    "salecount": 100,
    "seriesid": "7399",
@@ -8989,13 +8992,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -9034,6 +9038,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -9044,19 +9062,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -9532,70 +9537,6 @@
    ],
    "verdict": "跨代疑云",
    "verdict_basis": "底表名为纯数字/字母碎片（q6l），非车系名 → 假锚定风险"
-  },
-  {
-   "seriesname": "蔚来ET9",
-   "salecount": 87,
-   "seriesid": "7546",
-   "priceinfo": "76.80-81.80万",
-   "rank": 318,
-   "traced": true,
-   "base_candidates": [
-    {
-     "generic_name": "ET",
-     "rows": 1,
-     "excel_rows": [
-      2544
-     ],
-     "企业名称": "江苏吉麦新能源车业有限公司",
-     "产品商标": "骏驰牌",
-     "细分市场": "Car-A",
-     "动力类型": "BEV",
-     "批次": 386,
-     "公告年月": "2024-09",
-     "年份": 2024,
-     "整备质量": 693,
-     "轴距": "1980",
-     "车长": "3035",
-     "纯电续航": "120",
-     "电池容量": "13.824",
-     "product_models": [
-      "HXK7000BEVH02"
-     ],
-     "brand_ok": false,
-     "brand_state": "conflict",
-     "brand_groups": [
-      {
-       "产品商标": "骏驰牌",
-       "企业名称": "江苏吉麦新能源车业有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "吉麦"
-       ],
-       "excel_rows": [
-        2544
-       ]
-      }
-     ],
-     "suffix_of_board": [],
-     "weak_forms": [
-      "et"
-     ],
-     "base_anchored_sid": null,
-     "base_anchored_elsewhere": false,
-     "signature_match": {
-      "brand_ok": false,
-      "brand_state": "conflict",
-      "model_family_ok": false,
-      "generation_hint": "底表名为纯数字/字母碎片（et），非车系名 → 假锚定风险"
-     },
-     "family_note": "仅弱包含（et），非后缀关系 → 假锚定风险（如 07⊂极氪007GT）"
-    }
-   ],
-   "verdict": "无候选",
-   "verdict_basis": "有名称痕迹但品牌明确冲突（跨品牌误配风险，如 S3 同形不同厂）"
   },
   {
    "seriesname": "菱智新能源",
@@ -10496,13 +10437,14 @@
    "base_candidates": [
     {
      "generic_name": "06",
-     "rows": 5,
+     "rows": 6,
      "excel_rows": [
       1177,
       1601,
       1602,
       3855,
-      4543
+      4543,
+      5238
      ],
      "企业名称": "浙江吉利汽车有限公司",
      "产品商标": "领克牌",
@@ -10541,6 +10483,20 @@
        ]
       },
       {
+       "产品商标": "",
+       "企业名称": "江西江铃集团新能源汽车有限公司",
+       "rows": 2,
+       "brand_ok": false,
+       "brand_alias_hit": [],
+       "brand_tokens_base": [
+        "江铃"
+       ],
+       "excel_rows": [
+        4543,
+        5238
+       ]
+      },
+      {
        "产品商标": "颐驰牌",
        "企业名称": "江西江铃集团新能源汽车有限公司",
        "rows": 1,
@@ -10551,19 +10507,6 @@
        ],
        "excel_rows": [
         3855
-       ]
-      },
-      {
-       "产品商标": "",
-       "企业名称": "江西江铃集团新能源汽车有限公司",
-       "rows": 1,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "江铃"
-       ],
-       "excel_rows": [
-        4543
        ]
       }
      ],
@@ -11317,10 +11260,11 @@
     },
     {
      "generic_name": "ET7,EX7",
-     "rows": 2,
+     "rows": 3,
      "excel_rows": [
       4031,
-      4302
+      4302,
+      5442
      ],
      "企业名称": "奇瑞汽车股份有限公司",
      "产品商标": "星途牌",
@@ -11335,6 +11279,7 @@
      "纯电续航": 600,
      "电池容量": 74.821,
      "product_models": [
+      "SQR6500BEVE0YC",
       "SQR6502BEVE0Y5",
       "SQR6503BEVE0Y5"
      ],
@@ -11344,7 +11289,7 @@
       {
        "产品商标": "星途牌",
        "企业名称": "奇瑞汽车股份有限公司",
-       "rows": 2,
+       "rows": 3,
        "brand_ok": false,
        "brand_alias_hit": [],
        "brand_tokens_base": [
@@ -11353,7 +11298,8 @@
        ],
        "excel_rows": [
         4031,
-        4302
+        4302,
+        5442
        ]
       }
      ],
@@ -11640,202 +11586,6 @@
    ],
    "verdict": "跨代疑云",
    "verdict_basis": "底表名为纯数字/字母碎片（q4），非车系名 → 假锚定风险"
-  },
-  {
-   "seriesname": "宝马iX3",
-   "salecount": 6,
-   "seriesid": "5758",
-   "priceinfo": "26.99-33.99万",
-   "rank": 383,
-   "traced": true,
-   "base_candidates": [
-    {
-     "generic_name": "X3",
-     "rows": 5,
-     "excel_rows": [
-      3152,
-      3153,
-      3244,
-      3581,
-      3582
-     ],
-     "企业名称": "奇瑞新能源汽车股份有限公司",
-     "产品商标": "奇瑞牌",
-     "细分市场": "SUV-C",
-     "动力类型": "BEV",
-     "批次": 395,
-     "公告年月": "2025-06",
-     "年份": 2025,
-     "整备质量": 1903,
-     "轴距": "3050",
-     "车长": 5150,
-     "纯电续航": 501,
-     "电池容量": 68.355,
-     "product_models": [
-      "NEQ6430BEVS561",
-      "NEQ6430BEVS562",
-      "NEQ6430BEVS56X",
-      "NEQ6430BEVS56Y",
-      "NEQ6430BEVS56Z"
-     ],
-     "brand_ok": false,
-     "brand_state": "conflict",
-     "brand_groups": [
-      {
-       "产品商标": "奇瑞牌",
-       "企业名称": "奇瑞新能源汽车股份有限公司",
-       "rows": 5,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "奇瑞"
-       ],
-       "excel_rows": [
-        3152,
-        3153,
-        3244,
-        3581,
-        3582
-       ]
-      }
-     ],
-     "suffix_of_board": [
-      "x3"
-     ],
-     "weak_forms": [],
-     "base_anchored_sid": null,
-     "base_anchored_elsewhere": false,
-     "signature_match": {
-      "brand_ok": false,
-      "brand_state": "conflict",
-      "model_family_ok": true,
-      "generation_hint": "底表名为纯数字/字母碎片（x3），非车系名 → 假锚定风险"
-     },
-     "family_note": "底表名 norm=「x3」为榜名后缀，前缀=「宝马i」→ 前缀含品牌词：真锚定"
-    },
-    {
-     "generic_name": "X3,X3PLUS",
-     "rows": 6,
-     "excel_rows": [
-      3096,
-      3154,
-      3245,
-      3583,
-      3584,
-      3585
-     ],
-     "企业名称": "奇瑞新能源汽车股份有限公司",
-     "产品商标": "奇瑞牌",
-     "细分市场": "SUV-C",
-     "动力类型": "BEV",
-     "批次": 394,
-     "公告年月": "2025-05",
-     "年份": 2025,
-     "整备质量": 1827,
-     "轴距": "1827",
-     "车长": 3090,
-     "纯电续航": 520,
-     "电池容量": 68.355,
-     "product_models": [
-      "NEQ6440BEVS563",
-      "NEQ6440BEVS564",
-      "NEQ6440BEVS565",
-      "NEQ6440BEVS56U",
-      "NEQ6440BEVS56V",
-      "NEQ6440BEVS56W"
-     ],
-     "brand_ok": false,
-     "brand_state": "conflict",
-     "brand_groups": [
-      {
-       "产品商标": "奇瑞牌",
-       "企业名称": "奇瑞新能源汽车股份有限公司",
-       "rows": 6,
-       "brand_ok": false,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "奇瑞"
-       ],
-       "excel_rows": [
-        3096,
-        3154,
-        3245,
-        3583,
-        3584,
-        3585
-       ]
-      }
-     ],
-     "suffix_of_board": [
-      "x3"
-     ],
-     "weak_forms": [],
-     "base_anchored_sid": null,
-     "base_anchored_elsewhere": false,
-     "signature_match": {
-      "brand_ok": false,
-      "brand_state": "conflict",
-      "model_family_ok": true,
-      "generation_hint": "数字片段不一致：底表「33」vs 榜名「3」→ 跨代/假锚定疑云（如 EZ-6 vs EZ-60）"
-     },
-     "family_note": "底表名 norm=「x3」为榜名后缀，前缀=「宝马i」→ 前缀含品牌词：真锚定"
-    },
-    {
-     "generic_name": "iX3",
-     "rows": 1,
-     "excel_rows": [
-      4357
-     ],
-     "企业名称": "华晨宝马汽车有限公司",
-     "产品商标": "宝马(BMW)牌",
-     "细分市场": "Lux SUV-2",
-     "动力类型": "BEV",
-     "批次": 410,
-     "公告年月": "2026-08",
-     "年份": 2026,
-     "整备质量": 2255,
-     "轴距": 3005,
-     "车长": 4885,
-     "纯电续航": 702,
-     "电池容量": 86.9,
-     "product_models": [
-      ""
-     ],
-     "brand_ok": true,
-     "brand_state": "confirmed",
-     "brand_groups": [
-      {
-       "产品商标": "宝马(BMW)牌",
-       "企业名称": "华晨宝马汽车有限公司",
-       "rows": 1,
-       "brand_ok": true,
-       "brand_alias_hit": [],
-       "brand_tokens_base": [
-        "华晨",
-        "宝马"
-       ],
-       "excel_rows": [
-        4357
-       ]
-      }
-     ],
-     "suffix_of_board": [
-      "ix3"
-     ],
-     "weak_forms": [],
-     "base_anchored_sid": null,
-     "base_anchored_elsewhere": false,
-     "signature_match": {
-      "brand_ok": true,
-      "brand_state": "confirmed",
-      "model_family_ok": true,
-      "generation_hint": "底表名为纯数字/字母碎片（ix3），非车系名 → 假锚定风险"
-     },
-     "family_note": "底表名 norm=「ix3」为榜名后缀，前缀=「宝马」→ 前缀含品牌词：真锚定"
-    }
-   ],
-   "verdict": "跨代疑云",
-   "verdict_basis": "底表名为纯数字/字母碎片（ix3），非车系名 → 假锚定风险"
   },
   {
    "seriesname": "长安启源E07",
