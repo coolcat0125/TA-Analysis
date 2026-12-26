@@ -1,32 +1,36 @@
-# Copyright © 2026 David YE
 name: Parameter inventory
 on:
   push:
     branches: [main]
-    paths:
-      - inventory_nev_data.py
-      - 'NEV公告参数汇总表_合并版*.xlsx'
-      - '.github/workflows/parameter_inventory.yml'
   pull_request:
-    paths:
-      - inventory_nev_data.py
-      - 'NEV公告参数汇总表_合并版*.xlsx'
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
   inventory:
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install openpyxl
-      - run: python inventory_nev_data.py
+      - run: python -m pip install openpyxl==3.1.5
+      - name: Audit published workbook
+        run: |
+          shopt -s nullglob
+          books=(00_交付总目录/01_数据总表/NEV公告参数汇总表*.xlsx)
+          [[ ${#books[@]} == 1 ]] || { echo "Expected one published workbook"; exit 1; }
+          python 06_自动化与工具/管线工作区/audit_data.py --input "${books[0]}" --gates 06_自动化与工具/管线工作区/quality_gates.json --strict
+      - run: python .github/check_release.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: parameter-inventory
-          path: audit-output/
+          path: audit-output/data_audit_report.*
+          if-no-files-found: error
           retention-days: 14
