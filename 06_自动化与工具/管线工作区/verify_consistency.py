@@ -203,12 +203,17 @@ def main():
                             det['W2'].append({'批次': b, '型号': m,
                                               '说明': f'电耗{cons} vs 期望{exp:.1f}'})
 
-        # W3 BEV 带数值油耗
+        # W3 BEV 带数值油耗（综合油耗 / B状态油耗）
         oil = val(row, '综合油耗(L/100km)')
+        boil = val(row, 'B状态油耗(L/100km)')
         if is_bev and oil and NUMERIC_OK.fullmatch(oil) and '/' not in oil:
             warn['W3'] += 1
             if len(det['W3']) < 40:
-                det['W3'].append({'批次': b, '型号': m, '油耗': oil})
+                det['W3'].append({'批次': b, '型号': m, '字段': '综合油耗', '油耗': oil})
+        if is_bev and boil and NUMERIC_OK.fullmatch(boil) and '/' not in boil:
+            warn['W3'] += 1
+            if len(det['W3']) < 40:
+                det['W3'].append({'批次': b, '型号': m, '字段': 'B状态油耗', '油耗': boil})
 
         # W4 插混缺双油耗
         if is_phev and not oil and not val(row, 'B状态油耗(L/100km)'):

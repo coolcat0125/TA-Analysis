@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "copyright": "Copyright © 2026 David YE",
-  "generated_at_utc": "2026-12-27T05:20:51+00:00",
+  "generated_at_utc": "2026-12-27T08:10:35+00:00",
   "input": {
     "filename": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-    "sha256": "6e3e3ad24ce82fe3a45853ad939332207a5139aea5dfc2f4b546349bdd6133c1",
+    "sha256": "702b0d81b0183dc2df66ba6fb3410dc127a6fc6ccca373821e2d09a5c0d9cbb1",
     "worksheet": "NEV公告参数汇总"
   },
   "dataset": {
@@ -167,15 +167,15 @@
     },
     "前电机功率": {
       "header": "前电机功率/扭矩",
-      "populated": 4849,
-      "coverage": 0.864041,
-      "missing": 763
+      "populated": 4820,
+      "coverage": 0.858874,
+      "missing": 792
     },
     "电机总功率": {
       "header": "电机总功率/扭矩",
-      "populated": 5445,
-      "coverage": 0.970242,
-      "missing": 167
+      "populated": 5416,
+      "coverage": 0.965075,
+      "missing": 196
     },
     "后电机功率": {
       "header": "后电机功率/扭矩",
@@ -241,7 +241,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 4849,
+      "numeric_values": 4820,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -250,7 +250,7 @@
         5.0,
         1500.0
       ],
-      "numeric_values": 5445,
+      "numeric_values": 5416,
       "outliers": 1,
       "sample_outliers": [
         {
