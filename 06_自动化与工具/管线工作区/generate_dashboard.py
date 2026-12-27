@@ -78,7 +78,7 @@ DEFAULT_IN = os.path.join(HERE, 'NEV公告参数汇总表_合并版（341~412批
 DEFAULT_OUT = os.path.join(HERE, 'NEV公告数据看板.html')
 DEFAULT_RELEASE_OUT = os.path.join(HERE, 'NEV公告数据看板_发布版.html')
 COPYRIGHT = 'Copyright (c) 2026 David YEAH'
-VER = 'v4.9.67'
+VER = 'v4.9.68'
 CAR_LEN_MASTER = os.path.normpath(os.path.join(HERE, '..', '..', '01_当前数据', '核定底表', 'data', 'car_len_master.json'))
 ARCHIVE = os.path.join(HERE, 'archive')
 SALES_JSON = os.path.join(HERE, 'audit-output', 'sales_linkage_analytics_20261019.json')
@@ -494,7 +494,7 @@ def load_records(path):
             'fp': fp,                              # 前电机功率kW
             'tp': tp,                              # 电机总功率kW（前+后）
             'ft': ft, 'rt': rt,                    # 前/后电机扭矩 Nm
-            'fo': clean_num(cell(row, '综合油耗(L/100km)')),
+            'fo': clean_num(cell(row, 'B状态油耗(L/100km)')) if clean_num(cell(row, 'B状态油耗(L/100km)')) is not None else clean_num(cell(row, '综合油耗(L/100km)')),
             'dv': clean_num(cell(row, '发动机排量(mL)')),
             'ep': clean_num(cell(row, '发动机功率(kW)')),
             'lg': clean_num(cell(row, '车长(mm)')),
@@ -1195,7 +1195,7 @@ body.show-gaps .card.gap-hidden-note{display:none}
     <div class="card c-s6"><div class="c-h"><div class="c-t">发动机排量分布</div><div class="c-s">PHEV/EREV 车型</div></div><div class="chart" id="chDv"></div></div>
     <div class="card c-s6"><div class="c-h"><div class="c-t">排量 × 功率 散点</div><div class="c-s">点击点看详情 · 图例可开关趋势线</div></div><div class="chart" id="chDvEp"></div></div>
     <div class="card c-s6"><div class="c-h"><div class="c-t">发动机供应商 Top 12</div><div class="c-s">已填报口径</div></div><div class="chart" id="chEsTop"></div></div>
-    <div class="card c-s6"><div class="c-h"><div class="c-t">综合油耗分布</div><div class="c-s">PHEV/EREV 亏电油耗 L/100km</div></div><div class="chart" id="chFo"></div></div>
+    <div class="card c-s6"><div class="c-h"><div class="c-t">亏电油耗分布</div><div class="c-s">PHEV/EREV 亏电油耗 L/100km（优先 B 状态油耗，源：yhgscx.miit.gov.cn）</div></div><div class="chart" id="chFo"></div></div>
     <div class="card c-s12"><div class="c-h"><div class="c-t">发动机参数批次趋势</div><div class="c-s">真实双轴（左：功率 kW / 右：排量 L）</div></div><div class="chart" id="chDvTrend"></div></div>
   </div>
 </section>
@@ -4129,7 +4129,7 @@ function parseImportedSheet(aoa, fname){
       c:jsCleanNum(g(row,'电池容量(kWh)')),ed:jsCleanNum(g(row,'电池能量密度(Wh/kg)')),ec:jsCleanNum(g(row,'百公里电耗(kWh/100km)')),
       fp:kwFirst(g(row,'前电机功率/扭矩')),tp:kwFirst(g(row,'电机总功率/扭矩')),tq:kwSecond(g(row,'电机总功率/扭矩')),
       rp:kwFirst(g(row,'后电机功率/扭矩')),rt2:kwSecond(g(row,'后电机功率/扭矩')),
-      fo:jsCleanNum(g(row,'综合油耗(L/100km)')),dv:jsCleanNum(g(row,'发动机排量(mL)')),ep:jsCleanNum(g(row,'发动机功率(kW)')),
+      fo:(jsCleanNum(g(row,'B状态油耗(L/100km)'))!=null?jsCleanNum(g(row,'B状态油耗(L/100km)')):jsCleanNum(g(row,'综合油耗(L/100km)'))),dv:jsCleanNum(g(row,'发动机排量(mL)')),ep:jsCleanNum(g(row,'发动机功率(kW)')),
       lg:(H['车长(mm)']!=null?jsCleanNum(g(row,'车长(mm)')):null),sn:(H['月销量(辆)']!=null?jsCleanNum(g(row,'月销量(辆)')):null)};
     const val={};
     for(const k in raw){

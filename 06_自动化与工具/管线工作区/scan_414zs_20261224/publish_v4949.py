@@ -82,7 +82,7 @@ def main():
         seg = seg.strip()
         if seg and seg not in parts:
             parts.append(seg)
-    note = "v4.9.67（2026-12-27 · R5）：消化 verify_consistency 残余告警（WARN 226→186，W5 27→0，W4 39→26）并清理 636 格 BEV 残留燃油/发动机值（B状态油耗 610 + 发动机功率 14 + 发动机生产企业 12 → 不适用(BEV)）、13 格 414_doc3 官方 B 状态油耗补缺、31 行 组n=32 假哪吒U共识清理（128 格）；同步升级 verify_consistency W3 回归守卫并全链重刷发布 9 件。"
+    note = "v4.9.68（2026-12-27 · R6）：接入工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn）2026-12-27 最新快照权威同步全量能耗指标，并统一看板/移动版/54表/规则文档口径后重发 9 件。"
     if note not in parts:
         parts.append(note)
     manifest.write_text(json.dumps({
