@@ -557,3 +557,12 @@
 - **实测影响与全链发布**：底表新 SHA `5ddb16f37dcc8234c1a8e5d0f30a37cf9aa24202362189fd0e00d52a7a5d6865`（5,612×45，行序/销量零改动）；全表 `tp` 非空 `5,444→5,445`、均值 **`195.83→205.14 kW`（+9.31 kW，+4.75%）**；`fp` 非空 `4,833→4,849`，`rp` 非空 `2,208→2,345`；销量加权功率 **`215.25→228.49 kW`（+6.15%）**、供给等权 **`219.13→231.80 kW`（+5.78%）**、20–30 万/30–40 万价格带 **`+32.19 / +27.60 kW`**。`link_sales.py --apply --no-suggest` 幂等 0 改动刷新 JSON 指纹与功率指标；54 表 / 双版看板 / 移动版 HTML 重建并经 `publish_v4949.py` 发布 9/9 至 `00_交付总目录/`；`project_manifest.json`、`README.md` 同步 `v4.9.65`。
 - **验证门禁**：`audit_data.py --strict` **PASS**（exit 0）；`verify_consistency.py` **PASS**（CRITICAL 0 / WARN `226` {W2:1, W4:39, W5:27, W6:159}）；`.github/check_release.py` **PASS**（`v4.9.65 · 5,612 行 × 45 列 · 341–414 全正式`，根临时 `audit-output/data_audit_report.*` 已清理）；3 个 HTML 全部通过 `node --check`；双版看板通过 5,612 行回环校验 + 15 项关键车型断言 + 销量等值校验。明细见 `audit-output/v4965_motor_fix_report.json`。
 - **同步说明**：本轮沙箱外 `git fetch origin` 权限被拒绝，改动已提交至本地 `main`，待联网后执行 `git push origin main` 并同步 `origin/gh-pages`。
+
+## 2026-12-27 · v4.9.66（R3 穷尽式迭代 · 伪后电机共识/媒体重复清理与倍增总功率还原）
+- **源表清理（`scan_414zs_20261224/fix_rp_v4966.py`，956 行 / 1,403 格）**：写前备份 `archive/v4.9.66_pre-rp-clean_backup_20261227.xlsx`，逐格写入《变更记录》与《错误纠正台账》，行序 `zip` 差集 **1,403（计划外 0）**。叠加三重多电机排除守卫（`e1102` 含 `/` 或 `:` 跳过 579、`电机型号` 多电机分隔符跳过 85、对账前 `附件1原值 tp > fp + 5` 跳过 4，零误杀）。
+  - **G1（383 行，还原 64 格 `tp`）**：占位键通用名称共识（`组n=416` / `组n=82`，`'纯电动轿车'` 等误灌 `'150/310'`）。
+  - **G2（203 行，还原 194 格 `tp`）**：跨车系车型大类共识（`共识补全` 跨 ≥2 个真实通用名称）。
+  - **G3（189 行，还原 189 格 `tp`）**：`e1102` 唯一单电机确证 `fp=orig_tp=ep` 且 `|rp-fp|<=10` 的同车系自倍增（`C11`/`AION S/Y`/`糯玉米`/`ID.6`/`eQ1`/`BMW i5` 等）。
+  - **G4（181 行，不动 `tp`）**：`e1102` 唯一单电机确证 `fp=tp=ep` 的懂车帝媒体单电机重复填 `rp`（`LS6`/`Hyper GT/HT`/`C16`/`QQ冰淇淋`/`腾势D9` 前驱等）。
+- **实测影响**：底表新 SHA **`6e3e3ad24ce82fe3a45853ad939332207a5139aea5dfc2f4b546349bdd6133c1`**（5,612×45）；`rp` 非空 `2,345→1,389`（`-956`）；**四驱占比 `42.87%→27.24%`（`2,079→1,321` 台，消除 758 行伪四驱）**；全表 `tp` 均值 **`205.14→193.27 kW`（`-11.87 kW`）**。7 组关键车型断言全过（修复 `T03=55/2WD`、`糯玉米=30/2WD`、`C11=200/2WD`、`帝豪EVPRO=150/2WD`、`Hyper GT=180/2WD`；保护真四驱 `红旗E-HS9=405/4WD`、`Model Y=467/4WD`）。
+- **全链发布与门禁**：`link_sales.py --apply --no-suggest` 幂等 0 改动刷新 JSON 契约；54 表 / 双版看板 / 移动版 HTML 重建经 `publish_v4949.py` 发布 9/9（SHA 全核）；`node --check` 3/3 HTML 全过；`verify_consistency.py` **PASS**（CRITICAL 0 / W1 0 / WARN 226）；`audit_data.py --strict` + `.github/check_release.py` **PASS**（`v4.9.66 · 5,612 行 × 45 列 · 341–414 全正式`）；`origin/gh-pages` 升级至 **`v4.9.66`（`1269962`）**。明细见 `audit-output/v4966_rp_clean_report.json`。
