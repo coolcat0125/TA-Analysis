@@ -20,7 +20,7 @@ from build_deliverables_v4923 import load_records, load_sales
 OUT = 'NEV公告车型行业分析_移动版.html'
 YEARS = [2021, 2022, 2023, 2024, 2025, 2026]
 ECHARTS = 'echarts.min.js'
-VER = 'v4.9.64'
+VER = 'v4.9.65'
 ARCHIVE = 'archive'
 _NCOL_CACHE = {}
 

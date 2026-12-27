@@ -82,7 +82,7 @@ def main():
         seg = seg.strip()
         if seg and seg not in parts:
             parts.append(seg)
-    note = "v4.9.64（2026-12-27 · R1）：电机总功率标签/单位解析修复（+18 行）、移动版全正式公告与销量口径对齐、清单规则去重重发。"
+    note = "v4.9.65（2026-12-27 · R2）：官方能耗库20261102核实修补电机功率 569 格/232 行（M1多电机汇总227+M2拆解纠偏332+M3专项9+M4扭矩唯一冲突清除1），全链重算同步发布。"
     if note not in parts:
         parts.append(note)
     manifest.write_text(json.dumps({

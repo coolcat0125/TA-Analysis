@@ -12,7 +12,7 @@
   "sales_source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "base_rows": 5612,
-  "base_table_sha256": "7124672dff62bd83c9f0725a22a9a9c30553223ccad4a3de54d50d577a55ff4e",
+  "base_table_sha256": "5ddb16f37dcc8234c1a8e5d0f30a37cf9aa24202362189fd0e00d52a7a5d6865",
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
   "dry_run": false,
@@ -45,7 +45,7 @@
    "40": "销量覆盖状态"
   },
   "note": "多候选一律 HOLD（未匹配-命名待锚定），严禁硬填；占位符通用名称不参与匹配（无车系身份）；未匹配一律留空，禁止写 0",
-  "base_table_sha256_prewrite": "0402ae6fc35e6e188845e98c2c0caf5152ca7cdfe4b92b07934288eb17406138",
+  "base_table_sha256_prewrite": "5ddb16f37dcc8234c1a8e5d0f30a37cf9aa24202362189fd0e00d52a7a5d6865",
   "base_table_sha256_note": "**落盘后**工作簿 sha256（小写 hex）；base_table_sha256_prewrite 为本次运行读取时的 sha；apply 需带 --expect-sha <prewrite 值>"
  },
  "summary": {
@@ -154,12 +154,12 @@
    "2026-09": 411
   },
   "union_series": 507,
-  "ledger_rows": 348,
-  "ledger_per_cell": 340,
-  "ledger_aggregate": 8,
-  "new_col_cells": 259,
-  "ledger_rows_canonical": 7205,
-  "ledger_per_cell_canonical": 7197,
+  "ledger_rows": 0,
+  "ledger_per_cell": 0,
+  "ledger_aggregate": 0,
+  "new_col_cells": 0,
+  "ledger_rows_canonical": 7157,
+  "ledger_per_cell_canonical": 7149,
   "ledger_aggregate_canonical": 8,
   "new_col_cells_canonical": 8429,
   "ledger_canonical_note": "状态无关口径：按 row_plan 应写入的格数/台账条数（首次 apply 时的值）；`changed_cells`/`ledger_rows` 是本次运行相对当前工作簿的增量，幂等重跑时为 0（Lead m01097 5 项 meta 对齐）",

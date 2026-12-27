@@ -21,7 +21,7 @@
    "无候选": "底表无痕迹，或痕迹候选品牌签名不通过（跨品牌误配风险）"
   },
   "base_rows": 5612,
-  "base_table_sha256": "0402ae6fc35e6e188845e98c2c0caf5152ca7cdfe4b92b07934288eb17406138",
+  "base_table_sha256": "5ddb16f37dcc8234c1a8e5d0f30a37cf9aa24202362189fd0e00d52a7a5d6865",
   "dry_run": false
  },
  "verdict_counts": {
