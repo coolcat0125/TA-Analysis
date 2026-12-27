@@ -77,9 +77,17 @@ def main():
 
     manifest = OUT / "03_核查与台账" / "发布清单.json"
     old = json.loads(manifest.read_text(encoding="utf-8"))
+    parts = []
+    for seg in (old.get("rule", "") or "").split("｜"):
+        seg = seg.strip()
+        if seg and seg not in parts:
+            parts.append(seg)
+    note = "v4.9.64（2026-12-27 · R1）：电机总功率标签/单位解析修复（+18 行）、移动版全正式公告与销量口径对齐、清单规则去重重发。"
+    if note not in parts:
+        parts.append(note)
     manifest.write_text(json.dumps({
         "generated_at": ts.isoformat(timespec="seconds"),
-        "rule": old.get("rule", "") + "｜v4.9.49（2026-12-24）：414 正式公告（2026-12-16，2026年第37号）对齐定稿＋购置税38批/车船税93批 101 行 567 格补全（+link_sales 261 格）后全链重生成发布。",
+        "rule": "｜".join(parts),
         "count": len(items),
         "items": items,
     }, ensure_ascii=False, indent=1), encoding="utf-8")

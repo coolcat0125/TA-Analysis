@@ -20,7 +20,7 @@ from build_deliverables_v4923 import load_records, load_sales
 OUT = 'NEV公告车型行业分析_移动版.html'
 YEARS = [2021, 2022, 2023, 2024, 2025, 2026]
 ECHARTS = 'echarts.min.js'
-VER = 'v4.9.24'
+VER = 'v4.9.64'
 ARCHIVE = 'archive'
 _NCOL_CACHE = {}
 
@@ -54,17 +54,20 @@ def main():
     _bs = [int(str(r['批次']).strip()) for r in recs
            if r.get('批次') is not None and str(r['批次']).strip().isdigit()]
     _bmin, _bmax = (min(_bs), max(_bs)) if _bs else ('?', '?')
-    brange = f'第 {_bmin}~{_bmax} 批' + ('（含 412 批公示口径）' if isinstance(_bmax, int) and _bmax >= 412 else '')
+    # §3 裁决（Lead 2026-10-19）：公告年度未定的公示行单列披露（行≠款）
+    _pub = [r for r in recs if not r['年']]
+    n_pub = len(_pub)
+    _pub_b = sorted({r['批次'] for r in _pub})
+    if n_pub > 0:
+        brange = f'第 {_bmin}~{_bmax} 批（含 {"/".join(map(str, _pub_b))} 批公示口径）'
+    else:
+        brange = f'第 {_bmin}~{_bmax} 批（全正式公告）'
     nb = sum(1 for r in recs if r['组'] == 'BEV')
     nph = total - nb
     yr_cnt = {g: {y: sum(1 for r in recs if r['组'] == g and r['年'] == y) for y in YEARS}
               for g in ('BEV', 'PHEV')}
     tot_y = {y: yr_cnt['BEV'][y] + yr_cnt['PHEV'][y] for y in YEARS}
     phe_pct = {y: round(yr_cnt['PHEV'][y] / max(1, tot_y[y]) * 100, 1) for y in YEARS}
-    # §3 裁决（Lead 2026-10-19）：公告年度未定的公示行单列披露（行≠款）
-    _pub = [r for r in recs if not r['年']]
-    n_pub = len(_pub)
-    _pub_b = sorted({r['批次'] for r in _pub})
 
     def ymean(g, f, y=None, filt=None):
         rs = [r for r in recs if r['组'] == g and (y is None or r['年'] == y)
@@ -79,7 +82,8 @@ def main():
         ('公告/公示记录总量', f'{total:,}', '条'),
         ('BEV / PHEV', f'{nb:,} / {nph:,}', '条'),
         ('2026 年正式公告', f'{tot_y[2026]}', f'条（BEV {yr_cnt["BEV"][2026]} / PHEV {yr_cnt["PHEV"][2026]}）'),
-        ('412 批公示记录', f'{n_pub}', '条（公告日期未定·单列不计入年度合计）'),
+        (f'{"/".join(map(str, _pub_b))} 批公示记录', f'{n_pub}', '条（公告日期未定·单列不计入年度合计）')
+        if n_pub > 0 else ('覆盖正式批次', f'{len(set(_bs))}', f'个（{_bmin}~{_bmax} 全正式）'),
         ('2025 PHEV 占比', f'{phe_pct[2025]}', '%'),
         ('BEV 平均续航(2026)', f'{ymean("BEV","续航",2026) or "-"}', 'km'),
         ('BEV 平均容量(2026)', f'{ymean("BEV","容量",2026) or "-"}', 'kWh'),
@@ -88,7 +92,7 @@ def main():
         # ---- 销量联动（口径 = 汽车之家·行业综合销量 2026-09，车系级去重）----
         ('销量行级覆盖', f'{scov["row"]["pct"]}', '%'),
         ('在售车系覆盖率', f'{scov["current_board"]["pct"]}', '%'),
-        ('销售额覆盖', f'{sstc["linked_share_of_board_pct"]}', '%'),
+        ('在榜销量占比', f'{sstc["linked_share_of_board_pct"]}', '%'),
     ]
     # 核心发现（全部数据锚定）
     b21, b25 = ymean('BEV', '续航', 2021), ymean('BEV', '续航', 2025)
@@ -263,7 +267,7 @@ __MOT__
 __SALES__
 
 <h2>车型检索</h2>
-<input id="q" class="search" placeholder="输入型号 / 商标 / 企业名检索…">
+<input id="q" class="search" placeholder="输入通用名称 / 商标 / 企业名检索…">
 <div id="hits"></div>
 
 <footer>

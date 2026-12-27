@@ -78,7 +78,7 @@ DEFAULT_IN = os.path.join(HERE, 'NEV公告参数汇总表_合并版（341~412批
 DEFAULT_OUT = os.path.join(HERE, 'NEV公告数据看板.html')
 DEFAULT_RELEASE_OUT = os.path.join(HERE, 'NEV公告数据看板_发布版.html')
 COPYRIGHT = 'Copyright (c) 2026 David YEAH'
-VER = 'v4.9.63'
+VER = 'v4.9.64'
 CAR_LEN_MASTER = os.path.normpath(os.path.join(HERE, '..', '..', '01_当前数据', '核定底表', 'data', 'car_len_master.json'))
 ARCHIVE = os.path.join(HERE, 'archive')
 SALES_JSON = os.path.join(HERE, 'audit-output', 'sales_linkage_analytics_20261019.json')
@@ -133,15 +133,22 @@ def parse_torque(v):
 
 
 def parse_pt(v):
-    """v4.4.0：解析 'P/T' 文本（如 '230/472'、'130'）→ (功率, 扭矩)，缺失段为 None"""
+    """v4.4.0：解析 'P/T' 文本（如 '230/472'、'130'）→ (功率, 扭矩)，缺失段为 None；
+    v4.9.64：兼容 '150kW' 与 '前:150/后:150'、'前/后:255/235'、'A:90B:40' 等官方标签格式"""
     if v is None:
         return None, None
     s = str(v).strip()
     if not s or '不适用' in s:
         return None, None
+    if re.match(r'^(?:前|后|A|B)', s) and ':' in s:
+        nums = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', s)]
+        if nums and all(0 < x <= 2500 for x in nums):
+            return round(sum(nums), 2), None
+        return None, None
     parts = s.split('/')
+    p0 = re.sub(r'\s*kw$', '', parts[0].strip(), flags=re.I)
     try:
-        p = float(parts[0]) if parts[0].strip() else None
+        p = float(p0) if p0 else None
     except (ValueError, TypeError):
         p = None
     try:
@@ -4101,9 +4108,17 @@ function parseImportedSheet(aoa, fname){
   const g=(row,name)=>{ const i=H[name]; return i==null?null:row[i]; };
   const ptOf=v=>{ const s=jsCleanStr(v)||''; return s||'未知'; };
   const kwFirst=v=>{ const s=String(v==null?'':v).trim(); if(!s) return null;
-    const m=s.split('/')[0].match(/^[-+]?\d+(?:\.\d+)?/); return m?parseFloat(m[0]):null; };
+    if(/^(?:前|后|A|B)/.test(s)&&s.includes(':')){
+      const ms=s.match(/\d+(?:\.\d+)?/g);
+      if(!ms) return null;
+      const nums=ms.map(Number);
+      return nums.every(x=>x>0&&x<=2500)?Math.round(nums.reduce((a,b)=>a+b,0)*100)/100:null;
+    }
+    const p0=s.split('/')[0].trim().replace(/\s*kw$/i,'');
+    const m=p0.match(/^[-+]?\d+(?:\.\d+)?$/); return m?parseFloat(m[0]):null; };
   const kwSecond=v=>{ const s=String(v==null?'':v).trim(); if(!s||s.indexOf('/')<0) return null;
-    const m=s.split('/')[1].match(/^[-+]?\d+(?:\.\d+)?/); return m?parseFloat(m[0]):null; };
+    if(/^(?:前|后|A|B)/.test(s)&&s.includes(':')) return null;
+    const m=s.split('/')[1].trim().match(/^[-+]?\d+(?:\.\d+)?/); return m?parseFloat(m[0]):null; };
   for(let i=hrow+1;i<aoa.length;i++){
     const row=aoa[i];
     if(!row||row[0]==null) continue;
