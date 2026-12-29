@@ -64,8 +64,8 @@ DOCX_PATH = WS / "NEV公告车型行业分析报告.docx"
 PPTX_PATH = WS / "NEV公告车型行业分析_演示文稿.pptx"
 ARCHIVE_DIR = WS / "archive"
 
-VER = "v4.9.66"
-TODAY_STR = "2026-12-27"
+VER = "v4.9.69"
+TODAY_STR = "2026-12-29"
 SNAPSHOT_ID = "20261019"
 YEARS = [2021, 2022, 2023, 2024, 2025, 2026]
 YS = [str(y) for y in YEARS]
@@ -415,7 +415,7 @@ def align_docx(ctx):
     bev_pct_2026 = by_y[2026]["bev"] / by_y[2026]["tot"] * 100
     set_para_text(
         d.paragraphs[120],
-        f"展望：2026 年（截至第 {bhi} 批正式公告）共公告 {by_y[2026]['tot']:,} 款（2025 全年 {by_y[2025]['tot']:,} 款），BEV 占比 {bev_pct_2026:.1f}%、插混/增程占比 {phev_pct_2026:.1f}%。技术侧，2026 年 BEV 平均续航达 {by_y[2026]['bev_rng']:.1f} km、平均容量 {by_y[2026]['bev_cap']:.1f} kWh、平均总功率 {by_y[2026]['bev_pw']:.1f} kW；PHEV 平均纯电续航升至 {by_y[2026]['phev_rng']:.1f} km、平均容量 {by_y[2026]['phev_cap']:.1f} kWh。能效与插混亏电油耗将成为下一阶段竞争焦点。本展望基于公告口径的参数统计，不构成销量预测。",
+        f"展望：2026 年（截至第 {bhi} 批正式公告）共收录 {by_y[2026]['tot']:,} 条公告记录（2025 全年 {by_y[2025]['tot']:,} 条），BEV 占比 {bev_pct_2026:.1f}%、插混/增程占比 {phev_pct_2026:.1f}%。技术侧，2026 年 BEV 平均续航达 {by_y[2026]['bev_rng']:.1f} km、平均容量 {by_y[2026]['bev_cap']:.1f} kWh、平均总功率 {by_y[2026]['bev_pw']:.1f} kW；PHEV 平均纯电续航升至 {by_y[2026]['phev_rng']:.1f} km、平均容量 {by_y[2026]['phev_cap']:.1f} kWh。能效与插混亏电油耗将成为下一阶段竞争焦点。本展望基于公告口径的参数统计，不构成销量预测。",
         "docx_P120",
     )
 
@@ -442,9 +442,9 @@ def align_docx(ctx):
     set_para_text(
         d.paragraphs[127],
         f'数据源为汽车之家「行业综合销量」新能源榜车系级月度零售量，快照月 {snap}（抓取日 {fetch_d}），官方提示"每月 10 日左右更新"。'
-        f'本期沿用全列统一口径（易车 2026-08 旧值 806 格已统一替换为汽车之家 {snap}：757 格更替、49 格清空、0 格保留），并在 {VER} 完成品牌括号归一与逐行防串匹配修复（{cb["linked_series"]} / {cb["board_series"]} 在榜车系锚定，较早期 282 系净增 25 系）。'
+        f'本期沿用全列统一口径（易车 2026-08 旧值 806 格已统一替换为汽车之家 {snap}：757 格更替、49 格清空、0 格保留），已按品牌归一和逐行匹配规则复核（{cb["linked_series"]} / {cb["board_series"]} 在榜车系锚定，较早期 282 系净增 25 系）。'
         f'三条口径铁律：一是车系级去重（底表行不等于车型，同车系跨批次多行共享同一销量值，行级不可加总）；二是未匹配一律留空而非填写零值；三是多候选一律挂起待锚定而非硬猜。'
-        f'覆盖率同时报告全部口径——行级 {row_pct:.2f}%（{matched:,}/{tot:,}）、当期在榜车系级 {cb["pct"]:.2f}%（{cb["linked_series"]}/{cb["board_series"]}，销售额覆盖 {cb["sales_pct"]:.2f}%）、车系级去重通用名称 {cov["series"]["generic_names_pct"]:.2f}%（{cov["series"]["generic_names_matched"]}/{cov["series"]["generic_names_total"]}）。'
+        f'覆盖率同时报告全部口径——行级 {row_pct:.2f}%（{matched:,}/{tot:,}）、当期在榜车系级 {cb["pct"]:.2f}%（{cb["linked_series"]}/{cb["board_series"]}，销量覆盖 {cb["sales_pct"]:.2f}%）、车系级去重通用名称 {cov["series"]["generic_names_pct"]:.2f}%（{cov["series"]["generic_names_matched"]}/{cov["series"]["generic_names_total"]}）。'
         f'动力归类披露：同车系同时提供多动力版本者按公告行级标签众数（R1）归类，涉及 {mix["series"]} 个混合动力家族、{mix["sales"]:,} 辆、占已锚定销量 {mix["pct_of_linked"]:.2f}%（其中含 EREV 的混合家族 {mix_e["series"]} 个 / {mix_e["sales"]:,} 辆 / {mix_e["pct_of_linked"]:.2f}%）；若改用被否决的 R2（任一行含增程即整系归增程）将翻转 {r2f["series"]} 个车系、{r2f["sales"]:,} 辆（占已锚定 {r2f["pct_of_linked"]:.2f}%）。'
         f'未覆盖部分按四类分桶互斥披露（合计 {tot - matched:,} 行）；行级「未匹配-命名待锚定」共 {cov["buckets"]["未匹配-命名待锚定"]:,} 行（对应 {cd["pending_naming_total"]} 个通用名称），主动挂起不猜。'
         f'设计使然澄清：「未匹配-已停产或未上量」{cov["buckets"]["未匹配-已停产或未上量"]:,} 行中有 {ctx["anc_unc"]:,} 行已锚定车系ID（在 10 个月并集内、不在 {snap} 当期榜），故「车系ID」非空数（{ctx["col39"]:,}）大于「月销量」非空数（{ctx["col35"]:,}）。'
@@ -915,6 +915,8 @@ def align_pptx(ctx):
         for sh in sl.shapes:
             if not sh.has_text_frame:
                 continue
+            replace_in_shape(sh, "v4.9.66", VER, f"S{si}_ver")
+            replace_in_shape(sh, "2026-12-27", TODAY_STR, f"S{si}_dt")
             replace_in_shape(sh, "权威底表 v4.9.47", f"权威底表 {VER}", f"S{si}_ver")
             replace_in_shape(sh, "权威底表 v4.9.50", f"权威底表 {VER}", f"S{si}_ver")
             replace_in_shape(sh, "交付物版本 v4.9.50", f"交付物版本 {VER}", f"S{si}_ver")
@@ -1056,7 +1058,7 @@ def align_pptx(ctx):
                     ["覆盖率口径", "分子 / 分母", "比例", "含义与使用限制"],
                     ["① 行级（公告记录）", f"{matched:,} / {tot:,}", f"{row_pct:.2f}%", '已填销量的公告记录占比；不得当作"在售车型覆盖率"'],
                     ["② 当期在榜车系级", f"{cb['linked_series']} / {cb['board_series']}", f"{cb['pct']:.2f}%", '对外主张"在售覆盖"的唯一合法数字'],
-                    ["其中 销售额覆盖", f"{cb['linked_sales']:,} / {cb['board_sales']:,}", f"{cb['sales_pct']:.2f}%", "已锚定车系贡献的销量份额（辆口径）"],
+                    ["其中 销量覆盖", f"{cb['linked_sales']:,} / {cb['board_sales']:,}", f"{cb['sales_pct']:.2f}%", "已锚定车系贡献的销量份额（辆口径）"],
                     [f"③ 车系级（去重通用名称，剔无身份 {cd['generic_names_no_identity']} 个）",
                      f"{cov['series']['generic_names_matched']} / {cov['series']['generic_names_total']}",
                      f"{cov['series']['generic_names_pct']:.2f}%", '公告侧可锚定比例；分母已剔除"无车系身份"格'],

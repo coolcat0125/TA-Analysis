@@ -180,7 +180,7 @@
   },
   "source_meta": {
    "source_kind": "official",
-   "source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
+   "source_path": "audit-output/sales_autohome_series_monthly_20261019.json",
    "source_tag": "ws1_official",
    "has_rank_fields": true
   },
@@ -1889,7 +1889,7 @@
    ],
    "consequence": "未锚定的在榜/待锚定车系一律 HOLD，不做推测性补名（保守设计）"
   },
-  "base_table_sha256": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392",
+  "base_table_sha256": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d",
   "dry_run": false,
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
@@ -1904,7 +1904,7 @@
   ],
   "batch_count": 74,
   "batch_range_note": "批次范围 341~414（全正式公告定稿）",
-  "base_table_sha256_prewrite": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392"
+  "base_table_sha256_prewrite": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d"
  },
  "coverage": {
   "row": {
@@ -8520,7 +8520,7 @@
   "weighted": {
    "续航": 420.052,
    "容量": 54.522,
-   "电耗": 14.872,
+   "电耗": 14.871,
    "整备": 1959.546,
    "功率": 222.006,
    "能量密度": 147.083
@@ -8528,7 +8528,7 @@
   "unweighted": {
    "续航": 404.857,
    "容量": 57.585,
-   "电耗": 16.025,
+   "电耗": 16.01,
    "整备": 2099.511,
    "功率": 223.99,
    "能量密度": 148.322

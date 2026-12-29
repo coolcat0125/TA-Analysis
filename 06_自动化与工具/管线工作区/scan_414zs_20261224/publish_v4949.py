@@ -82,7 +82,7 @@ def main():
         seg = seg.strip()
         if seg and seg not in parts:
             parts.append(seg)
-    note = "v4.9.68（2026-12-27 · R6）：接入工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn）2026-12-27 最新快照权威同步全量能耗指标，并统一看板/移动版/54表/规则文档口径后重发 9 件。"
+    note = "v4.9.69（2026-12-29）复核第414批正式公告与两项目录，按同批次、同企业、同型号和同工况补入能耗备案。重算54表、报告、演示稿和三版看板，保留两份历史快照。"
     if note not in parts:
         parts.append(note)
     manifest.write_text(json.dumps({

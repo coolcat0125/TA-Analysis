@@ -125,7 +125,7 @@ def vals_equal(a, b) -> bool:
 
 def post_api(ep: str, payload: dict, timeout: int = 90):
     p = subprocess.run(
-        ["curl.exe", "-s", "--http1.1", "--max-time", str(timeout), "-A", UA,
+        [shutil.which("curl") or "curl.exe", "-s", "--http1.1", "--max-time", str(timeout), "-A", UA,
          "-H", "Content-Type: application/json;charset=UTF-8",
          "-H", "Referer: https://yhgscx.miit.gov.cn/fuel-consumption-web/mainPage",
          "-H", "Origin: https://yhgscx.miit.gov.cn",
@@ -222,7 +222,8 @@ def do_build():
             s(r.get("enterpriseName")), s(r.get("usualName")), s(r.get("vehicleModel")),
             VT.get(s(r.get("vehicleType")), ""), num(r.get("displacement")),
             s(r.get("driveMotorPeakPower")), TT.get(s(r.get("transmissionType")), ""),
-            num(r.get("electricDrivingRange")), num(r.get("electricEnergyConsumption")),
+            num(r.get("drivingRange") if str(r.get("energyType")) == "8" else r.get("electricDrivingRange")),
+            num(r.get("electricEnergyConsumption")),
             num(r.get("oilElectricFuelConsumption")), s(r.get("enableDate")),
         ]
 

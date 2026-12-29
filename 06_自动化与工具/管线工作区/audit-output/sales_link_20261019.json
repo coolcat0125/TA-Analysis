@@ -9,10 +9,10 @@
   "source": "汽车之家·行业综合销量（车系级月度零售量，新能源榜 typeid=9&subranktypeid=2305）",
   "contract": "Update/销量联动JSON契约_20261019.md v1.1",
   "sales_source_kind": "official",
-  "sales_source_path": "D:\\#AI\\00 Project\\17 TA analysis\\01-主仓库\\TA-Analysis\\06_自动化与工具\\管线工作区\\audit-output\\sales_autohome_series_monthly_20261019.json",
+  "sales_source_path": "audit-output/sales_autohome_series_monthly_20261019.json",
   "base_table_path": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
   "base_rows": 5612,
-  "base_table_sha256": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392",
+  "base_table_sha256": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d",
   "base_table_columns": 45,
   "base_table_columns_pre": 45,
   "dry_run": false,
@@ -45,7 +45,7 @@
    "40": "销量覆盖状态"
   },
   "note": "多候选一律 HOLD（未匹配-命名待锚定），严禁硬填；占位符通用名称不参与匹配（无车系身份）；未匹配一律留空，禁止写 0",
-  "base_table_sha256_prewrite": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392",
+  "base_table_sha256_prewrite": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d",
   "base_table_sha256_note": "**落盘后**工作簿 sha256（小写 hex）；base_table_sha256_prewrite 为本次运行读取时的 sha；apply 需带 --expect-sha <prewrite 值>"
  },
  "summary": {
@@ -24761,6 +24761,6 @@
  "lead_prewrite_crosscheck": {
   "path": "audit-output/_lead_prewrite_fingerprint_20261019.json",
   "available": false,
-  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\#AI\\\\00 Project\\\\17 TA analysis\\\\01-主仓库\\\\TA-Analysis\\\\06_自动化与工具\\\\管线工作区\\\\audit-output\\\\_lead_prewrite_fingerprint_20261019.json'"
+  "error": "FileNotFoundError: [Errno 2] No such file or directory: 'audit-output/_lead_prewrite_fingerprint_20261019.json'"
  }
 }

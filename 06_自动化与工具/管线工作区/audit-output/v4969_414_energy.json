@@ -1,0 +1,1854 @@
+{
+  "version": "v4.9.69",
+  "date": "20261229",
+  "batch": 414,
+  "announcement": "https://www.miit.gov.cn/jgsj/zbys/wjfb/art/2026/art_cd9da5b9f109497c93a37bc5a7c41a23.html",
+  "source": "https://yhgscx.miit.gov.cn/fuel-consumption-center/fuel-consumption-center/fcSearchCtr/queryNewList",
+  "raw": 34292,
+  "live": 32759,
+  "unique_models": 11167,
+  "pre_sha256": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392",
+  "matched_models": 32,
+  "rows_touched": 23,
+  "total_edits": 56,
+  "by_column": {
+    "CLTC续航(km)": 16,
+    "测试循环": 12,
+    "WLTC续航(km)": 2,
+    "续航工况证据": 12,
+    "百公里电耗(kWh/100km)": 7,
+    "B状态油耗(L/100km)": 2,
+    "纯电续航里程(km)": 5
+  },
+  "post_sha256": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d",
+  "snapshot_sha256": "a6c16969e020915236742b44ee5d3fc26f9eca7add68d832598c21dc49abf7f5",
+  "edits": [
+    {
+      "row": 5485,
+      "model": "SQR7001BEVM1FA",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 560,
+      "filings": [
+        "GD20261224141610009",
+        "GD20261224141610010"
+      ]
+    },
+    {
+      "row": 5498,
+      "model": "AHC6510SHEVX0D",
+      "field": "测试循环",
+      "old": null,
+      "new": "WLTC",
+      "filings": [
+        "GH20261228095410001",
+        "GH20261228095410002"
+      ]
+    },
+    {
+      "row": 5498,
+      "model": "AHC6510SHEVX0D",
+      "field": "WLTC续航(km)",
+      "old": null,
+      "new": 270,
+      "filings": [
+        "GH20261228095410001",
+        "GH20261228095410002"
+      ]
+    },
+    {
+      "row": 5498,
+      "model": "AHC6510SHEVX0D",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GH20261228095410001,GH20261228095410002)",
+      "filings": [
+        "GH20261228095410001",
+        "GH20261228095410002"
+      ]
+    },
+    {
+      "row": 5498,
+      "model": "AHC6510SHEVX0D",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 20.5,
+      "filings": [
+        "GH20261228095410001",
+        "GH20261228095410002"
+      ]
+    },
+    {
+      "row": 5498,
+      "model": "AHC6510SHEVX0D",
+      "field": "B状态油耗(L/100km)",
+      "old": null,
+      "new": 5.75,
+      "filings": [
+        "GH20261228095410001",
+        "GH20261228095410002"
+      ]
+    },
+    {
+      "row": 5503,
+      "model": "BJ6496VLBEV",
+      "field": "纯电续航里程(km)",
+      "old": null,
+      "new": 550,
+      "filings": [
+        "GD20261224134810001"
+      ]
+    },
+    {
+      "row": 5503,
+      "model": "BJ6496VLBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 550,
+      "filings": [
+        "GD20261224134810001"
+      ]
+    },
+    {
+      "row": 5511,
+      "model": "BJ6480A50SEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 650,
+      "filings": [
+        "GD20261224111610001"
+      ]
+    },
+    {
+      "row": 5513,
+      "model": "AHC6510BEVX0B",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261224142810005",
+        "GD20261224142810006",
+        "GD20261224142810007",
+        "GD20261224142810008"
+      ]
+    },
+    {
+      "row": 5513,
+      "model": "AHC6510BEVX0B",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261224142810005,GD20261224142810006,GD20261224142810007,GD20261224142810008)",
+      "filings": [
+        "GD20261224142810005",
+        "GD20261224142810006",
+        "GD20261224142810007",
+        "GD20261224142810008"
+      ]
+    },
+    {
+      "row": 5517,
+      "model": "AHC6510BEVX0D",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261224142810013",
+        "GD20261224142810014",
+        "GD20261224142810015",
+        "GD20261224142810016"
+      ]
+    },
+    {
+      "row": 5517,
+      "model": "AHC6510BEVX0D",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261224142810013,GD20261224142810014,GD20261224142810015,GD20261224142810016)",
+      "filings": [
+        "GD20261224142810013",
+        "GD20261224142810014",
+        "GD20261224142810015",
+        "GD20261224142810016"
+      ]
+    },
+    {
+      "row": 5518,
+      "model": "AHC6510BEVX0C",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261224142810009",
+        "GD20261224142810010",
+        "GD20261224142810011",
+        "GD20261224142810012"
+      ]
+    },
+    {
+      "row": 5518,
+      "model": "AHC6510BEVX0C",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261224142810009,GD20261224142810010,GD20261224142810011,GD20261224142810012)",
+      "filings": [
+        "GD20261224142810009",
+        "GD20261224142810010",
+        "GD20261224142810011",
+        "GD20261224142810012"
+      ]
+    },
+    {
+      "row": 5534,
+      "model": "BMW6517BMBEV",
+      "field": "纯电续航里程(km)",
+      "old": null,
+      "new": 1005,
+      "filings": [
+        "GD20261224111810001"
+      ]
+    },
+    {
+      "row": 5534,
+      "model": "BMW6517BMBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 1005,
+      "filings": [
+        "GD20261224111810001"
+      ]
+    },
+    {
+      "row": 5535,
+      "model": "BJ7001A51SEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 730,
+      "filings": [
+        "GD20261224181110001"
+      ]
+    },
+    {
+      "row": 5539,
+      "model": "BMW6517AMBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 921,
+      "filings": [
+        "GD20261224111310001"
+      ]
+    },
+    {
+      "row": 5545,
+      "model": "GTM64616MGBEV",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261225145110003"
+      ]
+    },
+    {
+      "row": 5545,
+      "model": "GTM64616MGBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 520,
+      "filings": [
+        "GD20261225145110003"
+      ]
+    },
+    {
+      "row": 5545,
+      "model": "GTM64616MGBEV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261225145110003)",
+      "filings": [
+        "GD20261225145110003"
+      ]
+    },
+    {
+      "row": 5545,
+      "model": "GTM64616MGBEV",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 11.8,
+      "filings": [
+        "GD20261225145110003"
+      ]
+    },
+    {
+      "row": 5546,
+      "model": "GTM64616PFBEV",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261225145110004",
+        "GD20261225145110005"
+      ]
+    },
+    {
+      "row": 5546,
+      "model": "GTM64616PFBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 640,
+      "filings": [
+        "GD20261225145110004",
+        "GD20261225145110005"
+      ]
+    },
+    {
+      "row": 5546,
+      "model": "GTM64616PFBEV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261225145110004,GD20261225145110005)",
+      "filings": [
+        "GD20261225145110004",
+        "GD20261225145110005"
+      ]
+    },
+    {
+      "row": 5546,
+      "model": "GTM64616PFBEV",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 12.2,
+      "filings": [
+        "GD20261225145110004",
+        "GD20261225145110005"
+      ]
+    },
+    {
+      "row": 5547,
+      "model": "GTM64616HGBEV",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261225145110001"
+      ]
+    },
+    {
+      "row": 5547,
+      "model": "GTM64616HGBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 520,
+      "filings": [
+        "GD20261225145110001"
+      ]
+    },
+    {
+      "row": 5547,
+      "model": "GTM64616HGBEV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261225145110001)",
+      "filings": [
+        "GD20261225145110001"
+      ]
+    },
+    {
+      "row": 5547,
+      "model": "GTM64616HGBEV",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 11.8,
+      "filings": [
+        "GD20261225145110001"
+      ]
+    },
+    {
+      "row": 5548,
+      "model": "GTM64616LGBEV",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261225145110002"
+      ]
+    },
+    {
+      "row": 5548,
+      "model": "GTM64616LGBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 520,
+      "filings": [
+        "GD20261225145110002"
+      ]
+    },
+    {
+      "row": 5548,
+      "model": "GTM64616LGBEV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261225145110002)",
+      "filings": [
+        "GD20261225145110002"
+      ]
+    },
+    {
+      "row": 5548,
+      "model": "GTM64616LGBEV",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 11.8,
+      "filings": [
+        "GD20261225145110002"
+      ]
+    },
+    {
+      "row": 5557,
+      "model": "SVW651211CRV",
+      "field": "测试循环",
+      "old": null,
+      "new": "WLTC",
+      "filings": [
+        "GH20261228153910001",
+        "GH20261228153910002",
+        "GH20261228153910003"
+      ]
+    },
+    {
+      "row": 5557,
+      "model": "SVW651211CRV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GH20261228153910001,GH20261228153910002,GH20261228153910003)",
+      "filings": [
+        "GH20261228153910001",
+        "GH20261228153910002",
+        "GH20261228153910003"
+      ]
+    },
+    {
+      "row": 5569,
+      "model": "AHC6510BEVX0A",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261224142810001",
+        "GD20261224142810002",
+        "GD20261224142810003",
+        "GD20261224142810004"
+      ]
+    },
+    {
+      "row": 5569,
+      "model": "AHC6510BEVX0A",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261224142810001,GD20261224142810002,GD20261224142810003,GD20261224142810004)",
+      "filings": [
+        "GD20261224142810001",
+        "GD20261224142810002",
+        "GD20261224142810003",
+        "GD20261224142810004"
+      ]
+    },
+    {
+      "row": 5573,
+      "model": "AHC6510SHEVX0E",
+      "field": "测试循环",
+      "old": null,
+      "new": "WLTC",
+      "filings": [
+        "GH20261228095410003",
+        "GH20261228095410004"
+      ]
+    },
+    {
+      "row": 5573,
+      "model": "AHC6510SHEVX0E",
+      "field": "WLTC续航(km)",
+      "old": null,
+      "new": 260,
+      "filings": [
+        "GH20261228095410003",
+        "GH20261228095410004"
+      ]
+    },
+    {
+      "row": 5573,
+      "model": "AHC6510SHEVX0E",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GH20261228095410003,GH20261228095410004)",
+      "filings": [
+        "GH20261228095410003",
+        "GH20261228095410004"
+      ]
+    },
+    {
+      "row": 5573,
+      "model": "AHC6510SHEVX0E",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 21,
+      "filings": [
+        "GH20261228095410003",
+        "GH20261228095410004"
+      ]
+    },
+    {
+      "row": 5573,
+      "model": "AHC6510SHEVX0E",
+      "field": "B状态油耗(L/100km)",
+      "old": null,
+      "new": 6.05,
+      "filings": [
+        "GH20261228095410003",
+        "GH20261228095410004"
+      ]
+    },
+    {
+      "row": 5581,
+      "model": "YZ6540BEV",
+      "field": "纯电续航里程(km)",
+      "old": null,
+      "new": 490,
+      "filings": [
+        "GD20261224165010001",
+        "GD20261224165110001"
+      ]
+    },
+    {
+      "row": 5581,
+      "model": "YZ6540BEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 490,
+      "filings": [
+        "GD20261224165010001",
+        "GD20261224165110001"
+      ]
+    },
+    {
+      "row": 5582,
+      "model": "YZ6511BEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 370,
+      "filings": [
+        "GD20261224170210001"
+      ]
+    },
+    {
+      "row": 5585,
+      "model": "BMW7000BCBEV",
+      "field": "纯电续航里程(km)",
+      "old": null,
+      "new": 1028,
+      "filings": [
+        "GD20261224131310001"
+      ]
+    },
+    {
+      "row": 5585,
+      "model": "BMW7000BCBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 1028,
+      "filings": [
+        "GD20261224131310001"
+      ]
+    },
+    {
+      "row": 5586,
+      "model": "BMW7000BBBEV",
+      "field": "纯电续航里程(km)",
+      "old": null,
+      "new": 708,
+      "filings": [
+        "GD20261224130610001"
+      ]
+    },
+    {
+      "row": 5586,
+      "model": "BMW7000BBBEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 708,
+      "filings": [
+        "GD20261224130610001"
+      ]
+    },
+    {
+      "row": 5587,
+      "model": "DFM7001S1F9BEV",
+      "field": "测试循环",
+      "old": null,
+      "new": "CLTC",
+      "filings": [
+        "GD20261228101010001"
+      ]
+    },
+    {
+      "row": 5587,
+      "model": "DFM7001S1F9BEV",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 515,
+      "filings": [
+        "GD20261228101010001"
+      ]
+    },
+    {
+      "row": 5587,
+      "model": "DFM7001S1F9BEV",
+      "field": "续航工况证据",
+      "old": null,
+      "new": "yhgscx.miit.gov.cn(GD20261228101010001)",
+      "filings": [
+        "GD20261228101010001"
+      ]
+    },
+    {
+      "row": 5587,
+      "model": "DFM7001S1F9BEV",
+      "field": "百公里电耗(kWh/100km)",
+      "old": null,
+      "new": 11.4,
+      "filings": [
+        "GD20261228101010001"
+      ]
+    },
+    {
+      "row": 5593,
+      "model": "SQR7000BEVM1FA",
+      "field": "CLTC续航(km)",
+      "old": null,
+      "new": 560,
+      "filings": [
+        "GD20261224141610001",
+        "GD20261224141610002",
+        "GD20261224141610003",
+        "GD20261224141610004",
+        "GD20261224141610005",
+        "GD20261224141610006",
+        "GD20261224141610007",
+        "GD20261224141610008"
+      ]
+    }
+  ],
+  "held": [
+    [
+      "AHC6510BEVX0B",
+      "纯电续航里程(km)",
+      [
+        "670",
+        "700"
+      ]
+    ],
+    [
+      "AHC6510BEVX0B",
+      "百公里电耗(kWh/100km)",
+      [
+        "15.8",
+        "16.5"
+      ]
+    ],
+    [
+      "AHC6510BEVX0D",
+      "纯电续航里程(km)",
+      [
+        "620",
+        "650"
+      ]
+    ],
+    [
+      "AHC6510BEVX0D",
+      "百公里电耗(kWh/100km)",
+      [
+        "14.5",
+        "15.2"
+      ]
+    ],
+    [
+      "AHC6510BEVX0C",
+      "纯电续航里程(km)",
+      [
+        "620",
+        "650"
+      ]
+    ],
+    [
+      "AHC6510BEVX0C",
+      "百公里电耗(kWh/100km)",
+      [
+        "14.5",
+        "15.2"
+      ]
+    ],
+    [
+      "XMA7001MBEVA8",
+      "纯电续航里程(km)",
+      [
+        "475",
+        "506",
+        "530",
+        "555",
+        "616",
+        "630"
+      ]
+    ],
+    [
+      "XMA7001MBEVA8",
+      "百公里电耗(kWh/100km)",
+      [
+        "16.5",
+        "16.9",
+        "18.5",
+        "19.4",
+        "19.8",
+        "21.1"
+      ]
+    ],
+    [
+      "SVW651211CRV",
+      "纯电续航里程(km)",
+      [
+        "305",
+        "318"
+      ]
+    ],
+    [
+      "SVW651211CRV",
+      "百公里电耗(kWh/100km)",
+      [
+        "21.9",
+        "22.6"
+      ]
+    ],
+    [
+      "SVW651211CRV",
+      "B状态油耗(L/100km)",
+      [
+        "6.49",
+        "6.74"
+      ]
+    ],
+    [
+      "AHC6510BEVX0A",
+      "纯电续航里程(km)",
+      [
+        "730",
+        "760"
+      ]
+    ],
+    [
+      "AHC6510BEVX0A",
+      "百公里电耗(kWh/100km)",
+      [
+        "14.5",
+        "15.2"
+      ]
+    ]
+  ],
+  "evidence": {
+    "SQR7001BEVM1FA": [
+      {
+        "recordNumber": "GD20261224141610010",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7001BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1699",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610009",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7001BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1650",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "SAL7001AC01ABEV": [
+      {
+        "recordNumber": "GD20261224094110001",
+        "announcementBatch": "414",
+        "enterpriseName": "光束汽车有限公司",
+        "vehicleModel": "SAL7001AC01ABEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1740",
+        "enableDate": "2026-12-24",
+        "drivingRange": "476",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "JX6460EUHBEV": [
+      {
+        "recordNumber": "GD20261224151910001",
+        "announcementBatch": "414",
+        "enterpriseName": "江西江铃集团新能源汽车有限公司",
+        "vehicleModel": "JX6460EUHBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1700",
+        "enableDate": "2026-12-24",
+        "drivingRange": "480",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510SHEVX0D": [
+      {
+        "recordNumber": "GH20261228095410001",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510SHEVX0D",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2525",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "270",
+        "electricEnergyConsumption": "20.5",
+        "lackPowerFuelConsumption": "5.75",
+        "synthesisFuelConsumption": "0.24"
+      },
+      {
+        "recordNumber": "GH20261228095410002",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510SHEVX0D",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2565",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "270",
+        "electricEnergyConsumption": "20.5",
+        "lackPowerFuelConsumption": "5.75",
+        "synthesisFuelConsumption": "0.24"
+      }
+    ],
+    "HSE6460BEVM3E": [
+      {
+        "recordNumber": "GD20261228102210002",
+        "announcementBatch": "414",
+        "enterpriseName": "河南森源电动汽车有限公司",
+        "vehicleModel": "HSE6460BEVM3E",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1550",
+        "enableDate": "2026-12-28",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261228102010001",
+        "announcementBatch": "414",
+        "enterpriseName": "河南森源电动汽车有限公司",
+        "vehicleModel": "HSE6460BEVM3E",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1520",
+        "enableDate": "2026-12-28",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BJ6496VLBEV": [
+      {
+        "recordNumber": "GD20261224134810001",
+        "announcementBatch": "414",
+        "enterpriseName": "北京奔驰汽车有限公司",
+        "vehicleModel": "BJ6496VLBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2430",
+        "enableDate": "2026-12-26",
+        "drivingRange": "550",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.9",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BJ6480A50SEV": [
+      {
+        "recordNumber": "GD20261224111610001",
+        "announcementBatch": "414",
+        "enterpriseName": "北汽蓝谷麦格纳汽车有限公司",
+        "vehicleModel": "BJ6480A50SEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2005",
+        "enableDate": "2026-12-24",
+        "drivingRange": "650",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510BEVX0B": [
+      {
+        "recordNumber": "GD20261224142810005",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0B",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2600",
+        "enableDate": "2026-12-28",
+        "drivingRange": "700",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810006",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0B",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2645",
+        "enableDate": "2026-12-28",
+        "drivingRange": "700",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810008",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0B",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2645",
+        "enableDate": "2026-12-28",
+        "drivingRange": "670",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "16.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810007",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0B",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2600",
+        "enableDate": "2026-12-28",
+        "drivingRange": "670",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "16.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510BEVX0D": [
+      {
+        "recordNumber": "GD20261224142810015",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0D",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "620",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810013",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0D",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "650",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810014",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0D",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "650",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810016",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0D",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "620",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510BEVX0C": [
+      {
+        "recordNumber": "GD20261224142810009",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0C",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "650",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810011",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0C",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "620",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810010",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0C",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "650",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810012",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0C",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "620",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "XMA7001MBEVA8": [
+      {
+        "recordNumber": "GD20261224181010002",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2380",
+        "enableDate": "2026-12-25",
+        "drivingRange": "616",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "16.9",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224181010003",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2375",
+        "enableDate": "2026-12-25",
+        "drivingRange": "475",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "21.1",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224181010005",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2380",
+        "enableDate": "2026-12-25",
+        "drivingRange": "530",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "19.4",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224181010001",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2380",
+        "enableDate": "2026-12-25",
+        "drivingRange": "555",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "18.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224181010004",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2375",
+        "enableDate": "2026-12-25",
+        "drivingRange": "506",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "19.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224180910001",
+        "announcementBatch": "414",
+        "enterpriseName": "小米汽车科技有限公司",
+        "vehicleModel": "XMA7001MBEVA8",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2380",
+        "enableDate": "2026-12-25",
+        "drivingRange": "630",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "16.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BMW6517BMBEV": [
+      {
+        "recordNumber": "GD20261224111810001",
+        "announcementBatch": "414",
+        "enterpriseName": "华晨宝马汽车有限公司",
+        "vehicleModel": "BMW6517BMBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2917",
+        "enableDate": "2026-12-24",
+        "drivingRange": "1005",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "16.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BJ7001A51SEV": [
+      {
+        "recordNumber": "GD20261224181110001",
+        "announcementBatch": "414",
+        "enterpriseName": "北汽蓝谷麦格纳汽车有限公司",
+        "vehicleModel": "BJ7001A51SEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1950",
+        "enableDate": "2026-12-24",
+        "drivingRange": "730",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "SAL7001AC00ABEV": [
+      {
+        "recordNumber": "GD20261224093910001",
+        "announcementBatch": "414",
+        "enterpriseName": "光束汽车有限公司",
+        "vehicleModel": "SAL7001AC00ABEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1730",
+        "enableDate": "2026-12-24",
+        "drivingRange": "483",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.7",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BMW6517AMBEV": [
+      {
+        "recordNumber": "GD20261224111310001",
+        "announcementBatch": "414",
+        "enterpriseName": "华晨宝马汽车有限公司",
+        "vehicleModel": "BMW6517AMBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2917",
+        "enableDate": "2026-12-24",
+        "drivingRange": "921",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "18.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "HSE7001BEVG5C": [
+      {
+        "recordNumber": "GD20261224160710001",
+        "announcementBatch": "414",
+        "enterpriseName": "河南森源电动汽车有限公司",
+        "vehicleModel": "HSE7001BEVG5C",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "890",
+        "enableDate": "2026-12-25",
+        "drivingRange": "220",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "9.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "GTM64616MGBEV": [
+      {
+        "recordNumber": "GD20261225145110003",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽丰田汽车有限公司",
+        "vehicleModel": "GTM64616MGBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1750",
+        "enableDate": "2026-12-28",
+        "drivingRange": "520",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "GTM64616PFBEV": [
+      {
+        "recordNumber": "GD20261225145110005",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽丰田汽车有限公司",
+        "vehicleModel": "GTM64616PFBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1820",
+        "enableDate": "2026-12-28",
+        "drivingRange": "640",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261225145110004",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽丰田汽车有限公司",
+        "vehicleModel": "GTM64616PFBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1845",
+        "enableDate": "2026-12-28",
+        "drivingRange": "640",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "GTM64616HGBEV": [
+      {
+        "recordNumber": "GD20261225145110001",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽丰田汽车有限公司",
+        "vehicleModel": "GTM64616HGBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1695",
+        "enableDate": "2026-12-28",
+        "drivingRange": "520",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "GTM64616LGBEV": [
+      {
+        "recordNumber": "GD20261225145110002",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽丰田汽车有限公司",
+        "vehicleModel": "GTM64616LGBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1740",
+        "enableDate": "2026-12-28",
+        "drivingRange": "520",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.8",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "JKC6470B0C5BEV": [
+      {
+        "recordNumber": "GD20261224103710004",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1785",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224103710003",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1730",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224103710006",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1785",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224103710002",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1785",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224103710001",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1730",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224103710005",
+        "announcementBatch": "414",
+        "enterpriseName": "鑫源汽车有限公司",
+        "vehicleModel": "JKC6470B0C5BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1730",
+        "enableDate": "2026-12-24",
+        "drivingRange": "450",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "13.0",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "SVW651211CRV": [
+      {
+        "recordNumber": "GH20261228153910001",
+        "announcementBatch": "414",
+        "enterpriseName": "上汽大众汽车有限公司",
+        "vehicleModel": "SVW651211CRV",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2560",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "318",
+        "electricEnergyConsumption": "21.9",
+        "lackPowerFuelConsumption": "6.49",
+        "synthesisFuelConsumption": "0.17"
+      },
+      {
+        "recordNumber": "GH20261228153910003",
+        "announcementBatch": "414",
+        "enterpriseName": "上汽大众汽车有限公司",
+        "vehicleModel": "SVW651211CRV",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2590",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "305",
+        "electricEnergyConsumption": "22.6",
+        "lackPowerFuelConsumption": "6.74",
+        "synthesisFuelConsumption": "0.21"
+      },
+      {
+        "recordNumber": "GH20261228153910002",
+        "announcementBatch": "414",
+        "enterpriseName": "上汽大众汽车有限公司",
+        "vehicleModel": "SVW651211CRV",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2590",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "318",
+        "electricEnergyConsumption": "21.9",
+        "lackPowerFuelConsumption": "6.49",
+        "synthesisFuelConsumption": "0.17"
+      }
+    ],
+    "CC6500DL01HCBEV": [
+      {
+        "recordNumber": "GD20261225141810001",
+        "announcementBatch": "414",
+        "enterpriseName": "长城汽车股份有限公司",
+        "vehicleModel": "CC6500DL01HCBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2445",
+        "enableDate": "2026-12-25",
+        "drivingRange": "740",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510BEVX0A": [
+      {
+        "recordNumber": "GD20261224142810001",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0A",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "760",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810003",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0A",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2470",
+        "enableDate": "2026-12-28",
+        "drivingRange": "730",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810004",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0A",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "730",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "15.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224142810002",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510BEVX0A",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2510",
+        "enableDate": "2026-12-28",
+        "drivingRange": "760",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "AHC6510SHEVX0E": [
+      {
+        "recordNumber": "GH20261228095410004",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510SHEVX0E",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2680",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "260",
+        "electricEnergyConsumption": "21.0",
+        "lackPowerFuelConsumption": "6.05",
+        "synthesisFuelConsumption": "0.39"
+      },
+      {
+        "recordNumber": "GH20261228095410003",
+        "announcementBatch": "414",
+        "enterpriseName": "广汽埃安新能源汽车股份有限公司",
+        "vehicleModel": "AHC6510SHEVX0E",
+        "energyType": "6",
+        "testBasisStandard": "2",
+        "completeVehicleQuality": "2635",
+        "enableDate": "2026-12-28",
+        "drivingRange": null,
+        "electricDrivingRange": "260",
+        "electricEnergyConsumption": "21.0",
+        "lackPowerFuelConsumption": "6.05",
+        "synthesisFuelConsumption": "0.39"
+      }
+    ],
+    "SAL7001AB00ABEV": [
+      {
+        "recordNumber": "GD20261224093710001",
+        "announcementBatch": "414",
+        "enterpriseName": "光束汽车有限公司",
+        "vehicleModel": "SAL7001AB00ABEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1630",
+        "enableDate": "2026-12-24",
+        "drivingRange": "490",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "YZ6540BEV": [
+      {
+        "recordNumber": "GD20261224165110001",
+        "announcementBatch": "414",
+        "enterpriseName": "重汽（重庆）轻型汽车有限公司",
+        "vehicleModel": "YZ6540BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2430",
+        "enableDate": "2026-12-25",
+        "drivingRange": "490",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "17.7",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224165010001",
+        "announcementBatch": "414",
+        "enterpriseName": "重汽（重庆）轻型汽车有限公司",
+        "vehicleModel": "YZ6540BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2380",
+        "enableDate": "2026-12-25",
+        "drivingRange": "490",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "17.7",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "YZ6511BEV": [
+      {
+        "recordNumber": "GD20261224170210001",
+        "announcementBatch": "414",
+        "enterpriseName": "重汽（重庆）轻型汽车有限公司",
+        "vehicleModel": "YZ6511BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1830",
+        "enableDate": "2026-12-25",
+        "drivingRange": "370",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "14.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BMW7000BCBEV": [
+      {
+        "recordNumber": "GD20261224131310001",
+        "announcementBatch": "414",
+        "enterpriseName": "华晨宝马汽车有限公司",
+        "vehicleModel": "BMW7000BCBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2175",
+        "enableDate": "2026-12-24",
+        "drivingRange": "1028",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.2",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "BMW7000BBBEV": [
+      {
+        "recordNumber": "GD20261224130610001",
+        "announcementBatch": "414",
+        "enterpriseName": "华晨宝马汽车有限公司",
+        "vehicleModel": "BMW7000BBBEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "2155",
+        "enableDate": "2026-12-24",
+        "drivingRange": "708",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.5",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "DFM7001S1F9BEV": [
+      {
+        "recordNumber": "GD20261228101010001",
+        "announcementBatch": "414",
+        "enterpriseName": "东风汽车集团有限公司",
+        "vehicleModel": "DFM7001S1F9BEV",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1634",
+        "enableDate": "2026-12-28",
+        "drivingRange": "515",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "11.4",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ],
+    "SQR7000BEVM1FA": [
+      {
+        "recordNumber": "GD20261224141610003",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1650",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610004",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1650",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610008",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1699",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610007",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1699",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610001",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1650",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610006",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1699",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610005",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1699",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      },
+      {
+        "recordNumber": "GD20261224141610002",
+        "announcementBatch": "414",
+        "enterpriseName": "奇瑞汽车股份有限公司",
+        "vehicleModel": "SQR7000BEVM1FA",
+        "energyType": "8",
+        "testBasisStandard": "5",
+        "completeVehicleQuality": "1650",
+        "enableDate": "2026-12-24",
+        "drivingRange": "560",
+        "electricDrivingRange": null,
+        "electricEnergyConsumption": "12.3",
+        "lackPowerFuelConsumption": null,
+        "synthesisFuelConsumption": null
+      }
+    ]
+  }
+}

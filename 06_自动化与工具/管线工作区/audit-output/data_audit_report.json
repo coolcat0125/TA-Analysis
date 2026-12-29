@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0.0",
   "copyright": "Copyright © 2026 David YE",
-  "generated_at_utc": "2026-12-27T08:54:19+00:00",
+  "generated_at_utc": "2026-12-29T14:12:18+00:00",
   "input": {
     "filename": "NEV公告参数汇总表_合并版（341~412批）.xlsx",
-    "sha256": "0086837f4642796d4b1d344150766dcab156bedd556350b28833a0a553132392",
+    "sha256": "a45267efa554b54702bacf49c1b688929ed5415f26767cc59f20c51a6724f75d",
     "worksheet": "NEV公告参数汇总"
   },
   "dataset": {
@@ -143,9 +143,9 @@
     },
     "纯电续航": {
       "header": "纯电续航里程(km)",
-      "populated": 5520,
-      "coverage": 0.983607,
-      "missing": 92
+      "populated": 5525,
+      "coverage": 0.984498,
+      "missing": 87
     },
     "电池容量": {
       "header": "电池容量(kWh)",
@@ -161,9 +161,9 @@
     },
     "百公里电耗": {
       "header": "百公里电耗(kWh/100km)",
-      "populated": 5318,
-      "coverage": 0.947612,
-      "missing": 294
+      "populated": 5325,
+      "coverage": 0.94886,
+      "missing": 287
     },
     "前电机功率": {
       "header": "前电机功率/扭矩",
@@ -205,7 +205,7 @@
         5.0,
         2000.0
       ],
-      "numeric_values": 5520,
+      "numeric_values": 5525,
       "outliers": 0,
       "sample_outliers": []
     },
@@ -232,7 +232,7 @@
         3.0,
         40.0
       ],
-      "numeric_values": 5318,
+      "numeric_values": 5325,
       "outliers": 0,
       "sample_outliers": []
     },

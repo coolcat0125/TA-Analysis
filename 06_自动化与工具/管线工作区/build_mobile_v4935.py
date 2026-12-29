@@ -20,7 +20,7 @@ from build_deliverables_v4923 import load_records, load_sales
 OUT = 'NEV公告车型行业分析_移动版.html'
 YEARS = [2021, 2022, 2023, 2024, 2025, 2026]
 ECHARTS = 'echarts.min.js'
-VER = 'v4.9.68'
+VER = 'v4.9.69'
 ARCHIVE = 'archive'
 _NCOL_CACHE = {}
 
@@ -254,7 +254,7 @@ __FIND__
 <tr><th>年份</th><th>BEV</th><th>PHEV</th><th>合计</th><th>PHEV占比</th><th>BEV续航</th><th>BEV容量</th></tr>
 __YEARROWS__
 </table>
-<div class="sub" style="margin-top:6px">续航 km / 容量 kWh · 均值口径 · 能耗指标以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-27 快照）为准</div>
+<div class="sub" style="margin-top:6px">续航 km / 容量 kWh · 均值口径 · 能耗指标以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-29 快照）为准</div>
 
 <h2>供应商 Top 5</h2>
 <div class="sub" style="margin:0 0 8px">电芯供应商（有值子集）</div>

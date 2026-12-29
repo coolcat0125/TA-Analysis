@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""build_deliverables_v4923.py — 下游交付①·54表分析底表重建（v4.9.23 口径，可复跑）
+"""build_deliverables_v4923.py — 下游交付①·54表分析底表重建（v4.9.69 口径，可复跑）
 
 源：NEV公告参数汇总表_合并版（341~412批）.xlsx（权威底表·行数/批次范围一律实读，禁止硬编码）
 旧版基线快照（v4.3.6 口径 4,613 行）：audit-output/old_deliverable_45sheets_snapshot_20260927.json
@@ -14,7 +14,7 @@ v4.9.24（2026-10-19 销量口径统一轮）新增：
 口径要点：
   · 动力分组 BEV=纯电/换电；PHEV=插电/增程（与看板一致）
   · 年度=批次公告日期年份（批次时间表·官方精确日期）
-  · 能耗指标=工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-27 快照）权威对齐值
+  · 能耗指标=工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-29 快照）权威对齐值
   · 电机功率取「电机总功率/扭矩」首值；仅乘用车纯净口径（GB/T 3730.1）
   · 各表样本=该表所需字段均有值的行（有值子集），与旧版一致
   · 销量表统计单元=车系（规范 §4 铁律：禁止对底表行 SUM 月销量；已按 seriesid/通用名称去重）
@@ -47,7 +47,7 @@ def _base_ncols():
         _wb.close()
     return _NCOL_CACHE['n']
 OUT = 'NEV公告车型行业分析_数据底表.xlsx'
-VER = 'v4.9.23'
+VER = 'v4.9.69'
 
 THIN = Side(style='thin', color='B0B7C3')
 BORDER = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
@@ -391,12 +391,15 @@ def build(recs, S):
             return None
     _bs = [x for x in (_bnum(r.get('批次')) for r in recs) if x is not None]
     bmin, bmax = (min(_bs), max(_bs)) if _bs else ('?', '?')
-    # 412 批为公示口径（无正式发文字号，AGENTS 2026-09-10/09-12）
-    _pub_note = '（412 批为公示口径·无正式发文字号）' if isinstance(bmax, int) and bmax >= 412 else ''
+
     # §3 裁决（Lead 2026-10-19）：公告年度未定的公示行单列披露，绝不静默丢弃
     _pub = [r for r in recs if not r['年']]
     _pub_b = sorted({r['批次'] for r in _pub})
     n_pub, n_formal = len(_pub), total - len(_pub)
+    pub_batches = "/".join(map(str, _pub_b))
+    _pub_note = f'（含第 {pub_batches} 批公示）' if n_pub else ' · 全正式'
+    scope = (f'{n_formal:,} 条正式公告，另有第 {pub_batches} 批公示 {n_pub:,} 条，单列且不计入年度合计。'
+             if n_pub else f'{n_formal:,} 条记录均为正式公告，按公告年份统计。')
     # 销量联动取数（契约 v1.1+；全部数字来自 JSON，禁止手写）
     cov, sstc = S['coverage'], S['structure']
     smeta, smon, stech = S['meta'], S['trend'], S['tech_sales']
@@ -410,7 +413,7 @@ def build(recs, S):
     ws['B4'] = (f'口径版本 {VER} · {total:,} 条公告/公示记录 × {_base_ncols()} 列'
                 f'（第 {bmin}~{bmax} 批{_pub_note} · 纯乘用车）')
     ws['B5'] = f'生成日期 {today} · 权威源 NEV公告参数汇总表_合并版（341~412批）.xlsx'
-    ws['B6'] = (f'能耗指标以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-27 快照）为准 · '
+    ws['B6'] = (f'能耗指标以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-29 快照）为准 · '
                 f'销量=汽车之家·行业综合销量（车系级月零售）{ssnap} 快照')
     ws['B7'] = '分析表均由权威底表程序化重算（生成器 build_deliverables_v4923.py，可复跑）'
     ws['B8'] = (f'销量联动 8 表源自 audit-output/sales_linkage_analytics_20261019.json（契约 v1.1），'
@@ -438,32 +441,17 @@ def build(recs, S):
 
     # ---------- 3 数据补充说明 ----------
     ws = b.sheet('数据补充说明', '数据补充说明')
-    # 2026 年度构成分解（实读 conversion.by_batch + by_year_undated，Lead 2026-10-19 统一说法）
-    _bb = S['conversion']['by_batch']
-    _y26_other = sorted([r for r in _bb if r[1] == 2026 and int(str(r[0])) != 411],
-                        key=lambda r: int(str(r[0])))
-    _y26_411 = [r for r in _bb if int(str(r[0])) == 411]
-    _und = (S['conversion'].get('by_year_undated') or [{}])[0]
-    _y26n = sum(r[1] for r in S['conversion']['by_year'] if str(r[0]) == '2026') or 0
-    _cmp2026 = ''
-    if _y26_other and _y26_411:
-        _lo, _hi = int(str(_y26_other[0][0])), int(str(_y26_other[-1][0]))
-        _cmp2026 = (
-            f'2026 年度合计 {_y26n:,} 条 = {_lo}~{_hi} 批（{len(_y26_other)} 批）'
-            f'{sum(r[2] for r in _y26_other):,} 条 + {_y26_411[0][0]} 批 '
-            f'{sum(r[2] for r in _y26_411):,} 条；{_und.get("batch")} 批 '
-            f'{_und.get("models")} 条公告年度为 null（公示批，批次时间表无公告年月），'
-            f'已由 conversion.by_year_undated 单列'
-            f'（当期销量 {_und.get("sales", 0):,} 辆），不计入 2026 合计。')
+    _y26n = sum(r['年'] == 2026 for r in recs)
+    sales_y26 = sum(r[1] for r in S['conversion']['by_year'] if str(r[0]) == '2026')
+    if _y26n != sales_y26:
+        raise ValueError('2026 正式公告记录数与销量联动表不一致')
     notes = [
         '① 口径双原则：仅乘用车（GB/T 3730.1 M1 类）；仅主流车企品牌。',
         '② 动力分组：BEV=纯电动/换电式纯电动；PHEV=插电式混合动力/插电式增程（与看板一致）。',
         f'③ 年度=批次《公告》发布日期年份（批次时间表·官方精确日期）；批次范围 {bmin}~{bmax} 批'
-        f'（实读，规范 §11.4）。411 批为正式公告（计入 2026）'
-        + ('；412 批为公示口径（公示日期 2026-10-17，无正式发文字号），58 条单列、'
-           '不计入 2026 正式公告年度合计 776。' if isinstance(bmax, int) and bmax >= 412 else '。'),
-        '④ 能耗指标口径：以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-27 快照）为准；',
-        '    工况按动力类型推定：BEV=CLTC，PHEV/EREV=WLTC；单元格不再保留工况标注。',
+        f'。{scope}',
+        '④ 能耗指标口径：以工信部汽车能源消耗量查询系统（yhgscx.miit.gov.cn，2026-12-29 快照）为准；',
+        '    工况以总表测试循环及备案证据为准。多配置数值按首值统计，未知工况不按动力类型推定。',
         '⑤ 电机功率取「电机总功率/扭矩」首值（kW）；功率质量比/整车能量密度为逐行比值均值（有值子集）。',
         '⑥ 各表样本=该表所需字段均有值的行；样本数随底表覆盖率滚动变化。',
         '⑦ 销量口径：汽车之家·行业综合销量（车系级月零售，主宇宙 typeid=9&subranktypeid=2305）；'
@@ -490,13 +478,8 @@ def build(recs, S):
         '⑮ 销量联动分析表（#47~#54）与既有 46 表同源同批。「公告-市场转化」表中'
         f'「当期销量（{ssnap} 快照）」= 该批次公告车型在 {ssnap} 的车系级快照销量合计，'
         f'用于公告存量（第 {bmin}~{bmax} 批累积）× 当期市场表现的转化率表现，不等于批次发布当月的实际销量。',
-        f'⑯ 口径构成（唯一表述）：{total:,} 条 = {n_formal:,} 条正式公告 + {n_pub} 条公示批次记录'
-        f'（{_pub_b[-1] if _pub_b else "—"} 批，公示日期 2026-10-17）。'
-        f'注意「行 ≠ 款」：本底表统计单元是「记录」（一条公告/公示记录），不是「款」。'
-        f'公示批无正式发文字号，其公告年度未定，故在年度类表中单列一行，不计入正式公告年度合计。'
-        + ('　' + _cmp2026 if _cmp2026 else ''),
-        '⑰ 底表「批次」列存在 122 行字符串型值（\'361\'×11、\'409\'×111），'
-        '消费端须强转 int（int(float(x))）；已登记 CR，下轮修复。',
+        f'⑯ 公告记录按行统计，同一车系可以有多条记录。{scope}',
+        '⑰ 批次列可能含文本型数字，统计前统一转成整数。',
     ]
     for i, t in enumerate(notes, 3):
         ws.cell(i, 1, t)
@@ -518,8 +501,8 @@ def build(recs, S):
         ['公告/公示记录总量', total, '条', f'BEV {n_bev:,} / PHEV {n_phev:,}（行≠款）'],
         [f'{yy}年正式公告记录', len(bev_y) + len(phev_y), '条',
          f'BEV {len(bev_y)} / PHEV {len(phev_y)}；不含公示批'],
-        [f'{_pub_b[-1] if _pub_b else "—"} 批公示记录', n_pub, '条',
-         f'公告日期未定，单列不计入 {yy} 正式公告年度合计'],
+        [f'第 {pub_batches} 批公示记录' if n_pub else '公示记录', n_pub, '条',
+         '公告日期未定，年度合计单列' if n_pub else '本期均为正式公告'],
         [f'{yy}年PHEV占比', round(len(phev_y) / max(1, len(bev_y) + len(phev_y)) * 100, 1), '%',
          '插混/增程持续放量'],
         [f'BEV平均续航({yy})', mean(bev_y, '续航'), 'km',
@@ -570,8 +553,7 @@ def build(recs, S):
 
     # ---------- 6 年度分布 ----------
     ws = b.sheet('年度分布', '年度记录数量分布（公告年度；公示批单列）')
-    ws.cell(3, 1, f'注：{_pub_b[-1] if _pub_b else "—"} 批 {n_pub} 行为公示口径，'
-                  '公告日期未定，单列不计入正式公告年度合计。')
+    ws.cell(3, 1, '注：' + scope)
     b.table(ws, 4, ['年份', 'BEV(条)', 'PHEV(条)', '合计(条)', 'PHEV占比%'], yr_rows,
             widths=[22, 10, 10, 10, 12])
     ws.cell(5 + len(yr_rows), 1,
@@ -918,9 +900,7 @@ def build(recs, S):
         rows.append(row)
     b.table(ws, 3, hdr, rows, widths=[8] + [11] * 10)
     ws.cell(4 + len(rows), 1,
-            f'注：本表按正式公告年度分组，覆盖 {n_formal:,} 条；'
-            f'{_pub_b[-1] if _pub_b else "—"} 批 {n_pub} 行为公示口径（公告日期未定），'
-            '未参与年度分组，单列于「年度分布」表。')
+            '注：' + scope)
 
     # ---------- 46 月销量分析（车系级去重 Top20 + 旧版行级对照块） ----------
     ws = b.sheet('月销量分析', f'月销量 Top20（车系级去重 · 汽车之家·行业综合销量 {ssnap}）')
@@ -958,11 +938,7 @@ def build(recs, S):
         f'数据源：{smeta["source"]}；{smeta["source_tip"]}。',
         f'范围：{smeta["scope"]}；接口 typeid=9 & subranktypeid=2305；'
         f'快照月 {ssnap}，抓取日 {smeta["fetch_date"]}。',
-        # ⑤ Lead 2026-10-19 裁决：#47 必须披露 412 批公示构成（行 ≠ 款）
-        f'构成：全表 {total:,} 条 = {n_formal:,} 条正式公告 + {n_pub} 条公示批次记录'
-        f'（412 批，公示日期 2026-10-17，无正式发文字号）；年度口径分母取 {n_formal:,}，'
-        f'2026 年 = 776，公示批单列不并入（规范 §12）。'
-        + (f'「行 ≠ 款」：统计单元是「记录」，不是「款」。' if n_pub else ''),
+        f'全表 {total:,} 条。{scope}2026 年正式公告 {_y26n:,} 条。公告量按记录计，销量按车系去重。',
         f'参考源：{_REF_SRC}。',
         f'防重复计数铁律：{smeta["dedup_rule"]}。所有销量表统计单元=车系；底表行级值不可加总。',
         f'快照覆盖 {len(smeta["months"])} 个月：{"、".join(smeta["months"])}；'
@@ -1356,9 +1332,7 @@ def build(recs, S):
             [list(row) for row in S['conversion']['by_year']],
             widths=[10, 14, 16])
     ws.cell(r1 + 3 + len(S['conversion']['by_year']), 1,
-            f'注：上表为正式公告口径（合计 {sum(x[1] for x in S["conversion"]["by_year"]):,} 条，不含公示批）。'
-            f'{_pub_b[-1] if _pub_b else "—"} 批 {n_pub} 行为公示口径，公告日期未定，'
-            '单列于本表上方「按批次」明细，不计入正式公告年度合计。')
+            '注：' + scope)
     r2 = r1 + 2 + len(S['conversion']['by_year']) + 1
     ws.cell(r2, 1, f'分品牌转化率（按当期销量降序 Top20 / 共 {len(S["conversion"]["rate_table"])} 品牌）').font = HFONT
     _rt = sorted(S['conversion']['rate_table'], key=lambda x: -x[3])[:20]
